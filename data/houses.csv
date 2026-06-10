@@ -1,0 +1,3001 @@
+area,rooms,year_built,location,lot_size,condition,garage,dist_center,price
+113,4,2012,Wien Innere Stadt,601,Gut,0,7.6,793000
+89,4,2002,Innsbruck,172,Sanierungsfall,0,3.3,211000
+64,2,1981,Salzburg Stadt,196,Gut,0,20.7,204000
+53,2,2022,Graz Umland,78,Gut,0,7.2,131000
+108,4,1978,Graz Umland,342,Renovierungsbeduerftig,1,2.8,222000
+89,4,1986,Klagenfurt,437,Gut,1,7.1,264000
+79,2,1939,Wien Innere Stadt,170,Renovierungsbeduerftig,0,20.4,234000
+180,6,1953,Salzburg Stadt,684,Gut,1,1.6,729000
+106,6,2014,Wien Floridsdorf,146,Neuwertig,0,0.3,344000
+167,6,1972,Wien Innere Stadt,920,Renovierungsbeduerftig,1,5.7,1000000
+86,2,1973,Linz Zentrum,442,Neuwertig,1,1.5,332000
+121,4,2005,Land / Dorf,450,Neuwertig,0,9.0,290000
+108,2,1954,Innsbruck,495,Gut,1,9.5,441000
+34,1,1947,Innsbruck,58,Renovierungsbeduerftig,1,8.6,82000
+174,7,1920,Innsbruck,915,Renovierungsbeduerftig,0,1.7,568000
+104,3,1944,Innsbruck,482,Gut,0,11.9,351000
+144,5,1973,Linz Zentrum,256,Neuwertig,1,13.0,444000
+76,3,1996,Wien Wieden,449,Sanierungsfall,0,16.5,275000
+103,2,1954,Klagenfurt,135,Neuwertig,0,8.1,200000
+71,1,1966,Graz Umland,299,Neuwertig,0,9.3,192000
+166,6,1943,Linz Zentrum,336,Gut,1,0.3,398000
+124,4,2005,Graz Zentrum,577,Gut,0,19.7,429000
+127,4,1975,Wien Wieden,195,Renovierungsbeduerftig,1,3.3,437000
+171,5,1935,Land / Dorf,272,Renovierungsbeduerftig,0,7.3,190000
+162,6,1984,Innsbruck,557,Renovierungsbeduerftig,0,3.9,587000
+144,5,1955,Salzburg Stadt,860,Neuwertig,1,2.6,724000
+46,2,2010,Graz Umland,116,Gut,0,19.0,99000
+79,3,1948,Klagenfurt,327,Gut,1,2.9,172000
+65,2,2010,Linz Zentrum,240,Neuwertig,0,2.0,258000
+143,4,1993,Graz Umland,750,Gut,1,4.4,502000
+118,5,1934,Graz Umland,305,Gut,0,0.5,257000
+47,1,1999,Wien Floridsdorf,182,Neuwertig,1,0.5,172000
+102,4,1995,Wien Innere Stadt,588,Gut,0,4.4,640000
+43,2,1967,Linz Zentrum,120,Renovierungsbeduerftig,1,5.6,95000
+108,3,1936,Klagenfurt,357,Neuwertig,0,11.3,214000
+36,2,1970,Wien Innere Stadt,197,Gut,0,3.8,241000
+134,6,1983,Klagenfurt,375,Renovierungsbeduerftig,1,5.0,263000
+127,5,1933,Klagenfurt,384,Renovierungsbeduerftig,0,13.2,183000
+196,6,1955,Wien Floridsdorf,521,Renovierungsbeduerftig,1,13.8,367000
+148,4,1993,Salzburg Stadt,753,Gut,1,1.5,783000
+91,4,1978,Wien Wieden,516,Renovierungsbeduerftig,1,5.2,407000
+147,5,2024,Innsbruck,622,Neuwertig,1,4.2,748000
+47,1,1942,Innsbruck,197,Gut,1,3.8,171000
+67,3,2001,Graz Zentrum,206,Neuwertig,1,3.3,339000
+125,4,1964,Wien Innere Stadt,157,Gut,0,1.2,643000
+30,1,1943,Land / Dorf,61,Gut,1,13.3,47000
+108,4,2019,Graz Umland,206,Neuwertig,0,1.3,285000
+64,1,1985,Klagenfurt,112,Renovierungsbeduerftig,0,1.9,116000
+115,4,1976,Salzburg Stadt,499,Gut,0,0.4,494000
+62,3,1950,Innsbruck,115,Gut,0,3.8,204000
+129,5,2012,Innsbruck,208,Neuwertig,0,10.0,570000
+111,5,1923,Wien Wieden,337,Gut,0,0.2,419000
+173,7,1932,Graz Zentrum,414,Gut,1,0.3,473000
+110,4,1938,Graz Umland,209,Gut,1,5.7,207000
+75,1,1988,Graz Umland,143,Neuwertig,1,0.9,223000
+99,3,1930,Wien Innere Stadt,241,Renovierungsbeduerftig,0,2.1,392000
+50,2,2003,Linz Zentrum,189,Sanierungsfall,0,3.4,128000
+128,3,1940,Wien Wieden,619,Gut,1,2.5,573000
+137,5,1991,Innsbruck,725,Gut,0,1.0,642000
+221,8,2003,Salzburg Stadt,1062,Renovierungsbeduerftig,0,0.2,974000
+82,4,2012,Land / Dorf,346,Sanierungsfall,1,8.8,134000
+98,3,1950,Innsbruck,545,Gut,1,7.5,419000
+84,2,1927,Graz Zentrum,310,Renovierungsbeduerftig,0,6.5,209000
+120,4,1999,Land / Dorf,509,Sanierungsfall,1,0.7,190000
+127,5,1967,Graz Umland,403,Renovierungsbeduerftig,1,0.5,275000
+108,4,2019,Graz Zentrum,299,Gut,1,0.7,412000
+159,7,1939,Land / Dorf,444,Neuwertig,0,19.9,220000
+82,2,1980,Graz Zentrum,157,Neuwertig,1,0.7,325000
+154,6,1932,Wien Innere Stadt,774,Gut,1,7.4,785000
+134,5,1970,Graz Umland,196,Gut,0,5.1,304000
+109,4,1920,Innsbruck,484,Gut,1,16.9,341000
+96,4,1998,Wien Wieden,514,Gut,1,14.0,508000
+219,8,1983,Graz Umland,786,Gut,0,1.9,616000
+73,3,1930,Wien Wieden,112,Renovierungsbeduerftig,1,2.5,216000
+123,5,1972,Salzburg Stadt,401,Neuwertig,0,4.7,532000
+76,3,1964,Graz Umland,216,Neuwertig,1,26.1,164000
+190,6,1990,Graz Zentrum,1127,Renovierungsbeduerftig,0,32.5,568000
+150,5,1972,Wien Floridsdorf,678,Renovierungsbeduerftig,1,1.5,367000
+79,4,1968,Linz Zentrum,368,Sanierungsfall,0,1.7,228000
+133,5,2007,Salzburg Stadt,489,Renovierungsbeduerftig,1,19.3,541000
+122,4,1974,Land / Dorf,562,Renovierungsbeduerftig,1,5.5,228000
+87,3,2005,Graz Umland,406,Gut,1,0.5,294000
+144,3,2012,Wien Wieden,219,Gut,1,3.5,670000
+128,4,2009,Klagenfurt,290,Gut,0,0.3,319000
+120,5,2020,Salzburg Stadt,151,Gut,0,9.6,461000
+108,4,1993,Innsbruck,394,Sanierungsfall,1,1.0,359000
+129,5,1978,Wien Innere Stadt,697,Gut,0,10.3,720000
+120,2,1975,Graz Zentrum,495,Gut,1,14.6,363000
+113,4,1941,Innsbruck,407,Gut,1,8.7,374000
+81,3,2006,Klagenfurt,457,Neuwertig,1,7.7,280000
+186,7,1992,Graz Umland,377,Neuwertig,0,2.5,483000
+63,3,2011,Klagenfurt,98,Neuwertig,1,7.1,167000
+129,4,1993,Klagenfurt,723,Sanierungsfall,0,5.6,269000
+96,3,1970,Graz Zentrum,531,Gut,1,9.0,337000
+189,6,1951,Klagenfurt,846,Renovierungsbeduerftig,1,0.2,328000
+69,2,2023,Wien Floridsdorf,164,Gut,1,5.1,205000
+77,2,1997,Wien Floridsdorf,451,Neuwertig,1,0.4,331000
+66,1,2011,Salzburg Stadt,322,Neuwertig,0,4.5,375000
+125,4,1981,Salzburg Stadt,554,Renovierungsbeduerftig,1,2.6,516000
+48,3,1973,Wien Wieden,109,Gut,1,2.5,214000
+88,3,1923,Klagenfurt,322,Sanierungsfall,0,6.1,122000
+30,1,1927,Wien Wieden,154,Neuwertig,1,2.7,134000
+121,4,1994,Klagenfurt,645,Gut,1,7.9,352000
+87,2,1943,Wien Innere Stadt,339,Renovierungsbeduerftig,1,6.0,380000
+43,2,1928,Innsbruck,160,Neuwertig,1,0.7,182000
+159,4,2001,Innsbruck,723,Gut,0,5.2,716000
+51,1,1985,Innsbruck,191,Sanierungsfall,1,0.5,171000
+146,5,1931,Salzburg Stadt,468,Gut,0,5.0,482000
+78,3,1972,Graz Umland,126,Gut,1,5.8,189000
+182,6,1969,Innsbruck,329,Gut,0,11.1,653000
+144,4,1920,Wien Floridsdorf,698,Gut,1,2.6,399000
+65,2,1983,Innsbruck,86,Renovierungsbeduerftig,0,2.6,191000
+69,2,1961,Linz Zentrum,100,Renovierungsbeduerftig,0,8.2,131000
+137,4,2012,Graz Umland,759,Gut,0,6.4,456000
+98,4,1932,Linz Zentrum,449,Renovierungsbeduerftig,1,12.3,266000
+102,3,2008,Linz Zentrum,124,Neuwertig,0,4.2,338000
+167,6,1920,Wien Innere Stadt,451,Neuwertig,0,1.7,859000
+76,3,2000,Wien Wieden,370,Gut,0,1.6,412000
+114,5,2002,Wien Floridsdorf,365,Sanierungsfall,0,2.1,263000
+153,5,1962,Wien Wieden,528,Neuwertig,1,12.3,720000
+146,6,1949,Graz Umland,497,Neuwertig,1,8.1,389000
+103,4,1934,Salzburg Stadt,224,Gut,0,2.6,334000
+97,4,1955,Salzburg Stadt,452,Renovierungsbeduerftig,0,11.0,354000
+32,1,1990,Graz Umland,54,Neuwertig,0,1.1,96000
+62,1,1996,Klagenfurt,225,Gut,0,15.8,135000
+124,5,1939,Linz Zentrum,250,Renovierungsbeduerftig,0,0.7,270000
+104,4,1921,Wien Innere Stadt,148,Gut,0,13.0,310000
+113,4,1978,Innsbruck,213,Neuwertig,0,1.7,478000
+157,5,1980,Linz Zentrum,844,Neuwertig,0,8.2,667000
+57,3,2022,Salzburg Stadt,117,Gut,1,0.6,264000
+99,3,1999,Linz Zentrum,251,Gut,0,2.3,329000
+118,5,1977,Linz Zentrum,220,Renovierungsbeduerftig,1,1.2,295000
+78,3,1982,Wien Innere Stadt,369,Gut,1,14.0,439000
+174,8,1987,Linz Zentrum,581,Gut,1,1.3,627000
+151,5,1967,Innsbruck,865,Sanierungsfall,0,2.9,465000
+123,4,1991,Graz Zentrum,540,Gut,1,0.5,494000
+191,6,1940,Salzburg Stadt,716,Gut,1,4.5,675000
+43,3,2007,Wien Innere Stadt,187,Sanierungsfall,1,29.3,172000
+110,4,2010,Graz Zentrum,153,Neuwertig,1,2.3,454000
+126,5,1965,Graz Umland,726,Renovierungsbeduerftig,0,27.4,248000
+69,5,1967,Land / Dorf,400,Renovierungsbeduerftig,1,5.6,130000
+124,5,1972,Wien Floridsdorf,313,Neuwertig,1,2.5,392000
+60,1,2005,Wien Floridsdorf,253,Gut,0,7.7,211000
+141,5,1938,Graz Umland,306,Neuwertig,0,0.3,318000
+158,5,1955,Land / Dorf,605,Neuwertig,1,8.7,323000
+122,4,1984,Klagenfurt,598,Gut,0,4.8,308000
+30,1,1992,Wien Innere Stadt,171,Gut,1,3.3,223000
+66,2,1951,Wien Floridsdorf,187,Renovierungsbeduerftig,0,7.5,150000
+135,4,1932,Klagenfurt,611,Sanierungsfall,1,2.4,251000
+111,5,1973,Wien Innere Stadt,515,Renovierungsbeduerftig,0,7.3,626000
+30,1,1987,Klagenfurt,68,Gut,1,12.2,67000
+166,6,2000,Wien Floridsdorf,700,Gut,1,1.1,641000
+116,5,1920,Land / Dorf,504,Gut,1,2.9,225000
+73,3,1921,Wien Floridsdorf,355,Neuwertig,0,8.8,189000
+155,6,1960,Graz Umland,930,Sanierungsfall,0,0.7,325000
+80,3,1979,Salzburg Stadt,111,Gut,0,1.6,261000
+79,3,1920,Wien Wieden,172,Neuwertig,0,2.9,314000
+126,5,1938,Linz Zentrum,239,Renovierungsbeduerftig,1,1.8,242000
+190,7,1963,Linz Zentrum,369,Gut,0,3.6,450000
+183,7,1949,Innsbruck,619,Neuwertig,0,8.3,628000
+126,4,1994,Land / Dorf,683,Neuwertig,1,9.4,260000
+131,6,1923,Salzburg Stadt,439,Gut,0,19.4,395000
+146,5,2013,Graz Umland,644,Renovierungsbeduerftig,0,2.6,345000
+53,2,1937,Graz Umland,159,Neuwertig,1,1.6,116000
+139,5,1966,Graz Umland,380,Sanierungsfall,0,1.2,231000
+77,2,2023,Klagenfurt,401,Renovierungsbeduerftig,1,2.9,208000
+124,4,1989,Graz Zentrum,539,Renovierungsbeduerftig,1,3.3,355000
+100,3,2024,Wien Wieden,288,Neuwertig,0,12.3,474000
+133,4,1922,Graz Zentrum,743,Neuwertig,1,3.1,499000
+115,3,1995,Wien Innere Stadt,413,Renovierungsbeduerftig,1,0.9,596000
+30,1,1927,Wien Wieden,63,Gut,0,1.8,99000
+118,4,1984,Wien Innere Stadt,415,Gut,1,0.2,797000
+139,6,1954,Innsbruck,617,Renovierungsbeduerftig,0,8.3,525000
+130,5,2001,Innsbruck,385,Neuwertig,1,1.5,614000
+105,2,1933,Salzburg Stadt,551,Renovierungsbeduerftig,1,0.2,347000
+184,7,2014,Graz Umland,692,Sanierungsfall,0,1.4,379000
+124,4,1970,Innsbruck,427,Renovierungsbeduerftig,1,4.7,413000
+130,5,1974,Wien Wieden,692,Gut,0,2.7,648000
+157,6,1979,Land / Dorf,537,Renovierungsbeduerftig,1,5.7,267000
+126,4,1923,Linz Zentrum,402,Gut,1,3.4,397000
+70,2,1952,Land / Dorf,119,Renovierungsbeduerftig,0,2.6,76000
+30,1,1994,Wien Wieden,88,Renovierungsbeduerftig,0,4.8,108000
+89,4,2020,Graz Umland,276,Renovierungsbeduerftig,1,9.2,234000
+144,5,2023,Salzburg Stadt,298,Gut,0,0.6,627000
+94,4,1976,Graz Umland,378,Neuwertig,0,2.5,298000
+146,6,1947,Graz Umland,276,Neuwertig,0,1.2,364000
+117,5,1970,Wien Wieden,266,Gut,1,11.3,491000
+168,5,1968,Graz Zentrum,654,Gut,0,2.5,680000
+97,4,1961,Wien Floridsdorf,242,Gut,1,5.3,266000
+131,4,1957,Graz Zentrum,559,Gut,1,2.1,405000
+133,5,2011,Salzburg Stadt,600,Renovierungsbeduerftig,0,1.1,539000
+178,6,1960,Salzburg Stadt,471,Sanierungsfall,1,1.0,568000
+33,1,1923,Salzburg Stadt,53,Neuwertig,0,4.4,96000
+89,5,1995,Graz Zentrum,316,Renovierungsbeduerftig,0,1.7,300000
+148,5,1989,Land / Dorf,244,Gut,1,4.1,210000
+180,7,1959,Wien Innere Stadt,661,Gut,0,6.7,846000
+121,4,1986,Graz Zentrum,567,Neuwertig,1,3.2,576000
+97,3,2018,Wien Wieden,405,Renovierungsbeduerftig,1,1.8,450000
+144,5,2017,Graz Zentrum,483,Sanierungsfall,0,4.8,377000
+149,4,2002,Land / Dorf,855,Renovierungsbeduerftig,1,1.7,288000
+94,3,1981,Graz Zentrum,159,Sanierungsfall,1,8.7,161000
+125,4,1922,Land / Dorf,678,Sanierungsfall,0,1.5,183000
+163,6,1973,Graz Umland,822,Gut,1,5.4,451000
+195,8,2005,Salzburg Stadt,627,Gut,1,7.7,766000
+143,5,2008,Graz Umland,277,Gut,0,35.8,247000
+112,3,2001,Wien Floridsdorf,218,Sanierungsfall,0,3.6,226000
+108,5,2023,Innsbruck,607,Neuwertig,1,11.5,571000
+135,5,1974,Land / Dorf,313,Gut,0,2.2,238000
+105,3,1931,Wien Floridsdorf,567,Renovierungsbeduerftig,0,0.2,273000
+119,5,1972,Innsbruck,430,Gut,1,0.2,466000
+62,2,1953,Wien Floridsdorf,212,Renovierungsbeduerftig,1,3.6,148000
+168,5,2007,Innsbruck,701,Gut,1,4.3,807000
+59,4,2001,Innsbruck,132,Sanierungsfall,0,3.2,171000
+91,3,1964,Graz Umland,296,Renovierungsbeduerftig,0,1.8,201000
+114,4,1960,Innsbruck,650,Gut,0,5.2,455000
+200,7,1936,Wien Floridsdorf,469,Renovierungsbeduerftig,0,0.9,425000
+91,4,1924,Wien Innere Stadt,512,Gut,1,13.5,493000
+80,2,1952,Wien Innere Stadt,478,Gut,0,1.3,470000
+85,2,1945,Graz Umland,123,Gut,1,13.9,145000
+185,6,1947,Land / Dorf,694,Renovierungsbeduerftig,1,6.9,288000
+30,2,2024,Wien Wieden,61,Neuwertig,1,4.0,184000
+65,3,1991,Graz Umland,272,Neuwertig,1,0.2,185000
+233,8,1977,Innsbruck,1386,Renovierungsbeduerftig,1,6.5,1041000
+137,6,1938,Wien Floridsdorf,754,Gut,1,6.1,454000
+60,3,2008,Innsbruck,338,Gut,1,0.4,315000
+108,4,1987,Graz Zentrum,240,Neuwertig,1,16.9,351000
+113,4,1974,Klagenfurt,430,Gut,0,3.1,287000
+148,6,1968,Linz Zentrum,344,Renovierungsbeduerftig,0,0.2,352000
+193,6,1978,Linz Zentrum,1065,Neuwertig,1,4.6,782000
+127,5,2008,Wien Wieden,269,Gut,0,6.4,490000
+86,3,1995,Graz Umland,167,Sanierungsfall,1,11.2,116000
+145,4,1970,Klagenfurt,182,Neuwertig,0,8.8,365000
+79,3,1990,Wien Innere Stadt,164,Renovierungsbeduerftig,1,6.2,356000
+63,2,2017,Innsbruck,133,Gut,0,2.1,263000
+31,2,1954,Graz Umland,49,Renovierungsbeduerftig,1,0.2,56000
+40,1,2014,Innsbruck,215,Renovierungsbeduerftig,0,1.9,158000
+70,2,1983,Salzburg Stadt,346,Renovierungsbeduerftig,0,2.6,275000
+57,2,1939,Graz Umland,138,Neuwertig,1,2.6,139000
+124,5,2021,Graz Zentrum,615,Gut,0,6.9,517000
+56,2,1992,Salzburg Stadt,181,Renovierungsbeduerftig,0,23.6,155000
+30,3,1960,Wien Wieden,148,Neuwertig,1,1.6,169000
+63,3,1942,Linz Zentrum,173,Neuwertig,1,40.0,140000
+89,3,2016,Wien Innere Stadt,348,Neuwertig,0,12.9,607000
+83,3,2006,Salzburg Stadt,252,Sanierungsfall,1,0.7,285000
+178,6,1924,Salzburg Stadt,374,Renovierungsbeduerftig,0,12.1,415000
+82,4,1986,Wien Innere Stadt,329,Gut,0,2.3,498000
+150,4,1932,Innsbruck,721,Renovierungsbeduerftig,1,7.0,531000
+109,3,1950,Graz Umland,525,Gut,0,6.0,252000
+108,4,1979,Innsbruck,314,Gut,1,13.9,322000
+72,4,1946,Wien Innere Stadt,266,Gut,0,9.4,372000
+107,2,1973,Wien Wieden,521,Gut,1,4.1,493000
+76,4,1965,Graz Umland,111,Neuwertig,1,3.4,175000
+118,4,1981,Wien Wieden,182,Renovierungsbeduerftig,0,2.1,415000
+99,2,2004,Graz Zentrum,298,Renovierungsbeduerftig,1,3.7,309000
+67,1,1936,Salzburg Stadt,152,Gut,1,6.1,197000
+155,4,2003,Wien Wieden,465,Gut,0,1.2,847000
+129,5,1943,Salzburg Stadt,213,Neuwertig,1,0.7,436000
+90,3,1923,Wien Wieden,364,Sanierungsfall,0,4.5,252000
+117,5,1966,Wien Wieden,518,Sanierungsfall,0,15.1,304000
+106,3,1951,Linz Zentrum,530,Sanierungsfall,0,2.9,266000
+71,2,1939,Innsbruck,307,Gut,0,3.6,245000
+113,4,1964,Wien Wieden,351,Neuwertig,1,0.8,592000
+82,3,2011,Wien Floridsdorf,466,Neuwertig,1,2.0,352000
+67,3,1981,Land / Dorf,314,Neuwertig,1,8.2,168000
+37,1,1996,Land / Dorf,138,Neuwertig,0,14.5,72000
+94,4,1935,Linz Zentrum,206,Neuwertig,0,3.5,233000
+136,4,1927,Graz Umland,587,Sanierungsfall,0,0.3,240000
+79,2,1955,Graz Zentrum,319,Neuwertig,0,1.0,296000
+223,8,2001,Salzburg Stadt,999,Neuwertig,1,0.4,1076000
+150,6,2012,Linz Zentrum,742,Renovierungsbeduerftig,1,4.6,470000
+169,6,1930,Wien Floridsdorf,945,Gut,1,20.0,416000
+146,5,1970,Wien Innere Stadt,840,Renovierungsbeduerftig,1,2.9,937000
+193,8,1961,Wien Wieden,815,Gut,0,5.6,896000
+75,4,1998,Land / Dorf,438,Renovierungsbeduerftig,0,0.3,151000
+30,1,1941,Graz Umland,167,Gut,0,2.9,82000
+90,4,1970,Graz Umland,109,Gut,1,3.5,166000
+135,6,2009,Graz Umland,575,Renovierungsbeduerftig,0,2.8,329000
+117,4,1968,Innsbruck,241,Gut,0,0.2,428000
+122,4,2002,Wien Innere Stadt,319,Gut,1,7.3,709000
+169,5,1985,Wien Innere Stadt,444,Gut,0,19.2,739000
+127,4,1982,Wien Floridsdorf,447,Neuwertig,1,5.7,429000
+146,5,1947,Graz Umland,183,Renovierungsbeduerftig,0,4.3,236000
+68,2,2024,Salzburg Stadt,159,Gut,1,1.8,321000
+61,2,1946,Graz Umland,82,Neuwertig,0,8.7,135000
+183,6,2017,Graz Umland,791,Neuwertig,1,5.7,638000
+115,5,2023,Land / Dorf,629,Renovierungsbeduerftig,1,10.2,242000
+82,3,1973,Wien Wieden,491,Gut,0,9.1,457000
+82,1,2011,Linz Zentrum,275,Gut,1,8.6,301000
+81,2,1995,Linz Zentrum,198,Renovierungsbeduerftig,1,1.1,258000
+78,2,1997,Graz Umland,413,Neuwertig,1,13.3,231000
+52,2,1927,Klagenfurt,91,Renovierungsbeduerftig,1,2.5,69000
+42,2,1934,Wien Floridsdorf,247,Gut,1,1.7,131000
+101,4,1927,Land / Dorf,468,Neuwertig,0,12.9,174000
+83,2,1923,Graz Zentrum,300,Gut,0,2.3,272000
+160,6,2007,Linz Zentrum,266,Sanierungsfall,0,2.6,309000
+123,4,1938,Linz Zentrum,158,Gut,1,9.3,278000
+122,3,1920,Klagenfurt,465,Gut,1,0.7,267000
+77,3,2018,Graz Umland,245,Gut,1,11.7,210000
+105,4,1949,Wien Floridsdorf,551,Gut,0,1.2,322000
+126,5,2005,Wien Innere Stadt,540,Gut,1,7.8,833000
+142,5,2020,Graz Zentrum,465,Gut,1,4.9,619000
+106,5,1974,Klagenfurt,242,Gut,0,1.1,273000
+159,5,2017,Wien Innere Stadt,557,Neuwertig,1,4.5,1162000
+110,4,2021,Klagenfurt,218,Gut,0,5.1,256000
+146,5,1935,Linz Zentrum,643,Gut,1,8.0,485000
+88,3,1935,Wien Wieden,361,Gut,1,18.8,288000
+30,1,1958,Graz Zentrum,153,Neuwertig,1,7.1,138000
+122,4,1978,Linz Zentrum,410,Gut,0,0.7,446000
+143,5,2002,Graz Zentrum,363,Gut,0,4.1,567000
+136,5,1939,Wien Wieden,709,Neuwertig,1,2.0,725000
+129,6,1940,Salzburg Stadt,583,Neuwertig,1,12.5,448000
+94,2,1952,Salzburg Stadt,432,Gut,0,1.8,360000
+74,2,1948,Wien Wieden,276,Renovierungsbeduerftig,0,11.0,248000
+135,4,2018,Wien Floridsdorf,730,Neuwertig,1,2.2,548000
+129,4,1961,Wien Floridsdorf,296,Renovierungsbeduerftig,1,1.8,283000
+85,4,2011,Salzburg Stadt,266,Gut,0,7.7,391000
+160,7,1925,Innsbruck,804,Renovierungsbeduerftig,0,9.5,485000
+70,2,1930,Innsbruck,129,Gut,1,2.4,190000
+84,2,2004,Land / Dorf,427,Gut,1,5.0,204000
+184,6,1946,Innsbruck,532,Gut,1,1.6,675000
+149,6,1928,Graz Zentrum,269,Sanierungsfall,1,10.0,248000
+94,4,1982,Wien Wieden,149,Gut,0,5.9,385000
+123,4,1935,Salzburg Stadt,645,Gut,1,2.7,524000
+117,3,1926,Land / Dorf,578,Gut,0,9.5,215000
+30,1,1962,Land / Dorf,77,Renovierungsbeduerftig,1,10.4,41000
+69,3,1977,Wien Floridsdorf,121,Neuwertig,0,0.8,234000
+108,4,1975,Wien Floridsdorf,258,Gut,0,5.3,247000
+94,2,1981,Wien Innere Stadt,209,Gut,0,5.1,499000
+121,4,1922,Wien Wieden,571,Sanierungsfall,0,1.5,359000
+161,7,1950,Linz Zentrum,360,Gut,0,6.3,395000
+96,3,1956,Linz Zentrum,215,Gut,1,2.4,300000
+62,3,1950,Graz Zentrum,84,Sanierungsfall,1,10.5,115000
+125,5,1978,Graz Zentrum,508,Gut,1,7.2,383000
+95,3,1944,Klagenfurt,428,Neuwertig,1,12.3,244000
+103,3,1986,Graz Umland,447,Neuwertig,0,5.7,325000
+97,3,2018,Klagenfurt,381,Neuwertig,1,10.3,276000
+211,7,1989,Land / Dorf,1232,Neuwertig,0,0.7,500000
+30,1,1960,Graz Zentrum,104,Gut,0,1.8,88000
+93,5,1965,Wien Floridsdorf,496,Renovierungsbeduerftig,0,3.3,255000
+110,3,1981,Land / Dorf,473,Renovierungsbeduerftig,0,0.2,191000
+75,4,1996,Salzburg Stadt,120,Neuwertig,1,21.0,297000
+150,5,1951,Wien Floridsdorf,763,Gut,0,5.3,457000
+147,5,1924,Salzburg Stadt,589,Neuwertig,0,12.0,495000
+108,4,1993,Linz Zentrum,468,Sanierungsfall,1,0.7,298000
+98,3,1989,Land / Dorf,202,Neuwertig,0,3.0,193000
+105,4,1930,Wien Floridsdorf,346,Gut,1,12.8,227000
+105,2,1985,Land / Dorf,570,Gut,0,2.3,200000
+106,4,1927,Land / Dorf,237,Gut,1,0.9,169000
+102,2,1987,Wien Wieden,122,Gut,1,5.7,412000
+121,4,1998,Wien Wieden,295,Renovierungsbeduerftig,0,4.0,464000
+144,6,1921,Linz Zentrum,510,Neuwertig,1,1.1,424000
+55,2,1996,Wien Innere Stadt,283,Sanierungsfall,0,10.5,257000
+63,1,1932,Wien Floridsdorf,270,Gut,0,6.8,146000
+31,1,1947,Graz Umland,174,Renovierungsbeduerftig,1,24.7,57000
+149,5,1994,Land / Dorf,505,Renovierungsbeduerftig,1,1.9,260000
+121,4,1957,Land / Dorf,372,Sanierungsfall,0,9.1,142000
+133,3,2022,Wien Wieden,307,Neuwertig,0,11.5,558000
+46,2,2020,Klagenfurt,103,Gut,0,10.1,101000
+190,7,2023,Wien Innere Stadt,899,Gut,1,5.4,1305000
+83,3,1930,Innsbruck,132,Gut,1,10.7,241000
+118,5,1938,Klagenfurt,279,Gut,0,3.5,216000
+148,5,1939,Klagenfurt,807,Sanierungsfall,1,3.1,284000
+66,2,1981,Wien Floridsdorf,262,Sanierungsfall,0,2.0,151000
+85,1,1965,Klagenfurt,121,Gut,1,7.4,162000
+118,4,1998,Wien Wieden,540,Gut,1,34.1,455000
+239,8,1949,Linz Zentrum,868,Renovierungsbeduerftig,1,5.2,546000
+124,4,1940,Graz Umland,657,Sanierungsfall,0,3.0,228000
+182,7,1988,Graz Zentrum,815,Neuwertig,0,0.2,901000
+164,7,1984,Wien Innere Stadt,200,Gut,0,2.7,926000
+127,5,1992,Innsbruck,278,Renovierungsbeduerftig,1,1.9,447000
+65,3,1952,Graz Zentrum,158,Gut,1,10.6,203000
+158,4,1975,Salzburg Stadt,722,Gut,0,5.3,585000
+43,2,2017,Graz Umland,157,Sanierungsfall,0,1.0,84000
+182,6,1984,Graz Zentrum,871,Sanierungsfall,0,6.0,493000
+119,5,2017,Klagenfurt,436,Sanierungsfall,1,5.0,282000
+30,1,1965,Wien Innere Stadt,83,Renovierungsbeduerftig,1,0.2,135000
+95,3,1924,Innsbruck,161,Gut,0,0.6,287000
+139,6,1999,Innsbruck,302,Gut,1,10.7,531000
+99,3,1968,Graz Zentrum,309,Gut,0,0.5,347000
+142,4,1924,Wien Floridsdorf,546,Gut,1,0.9,375000
+72,5,1934,Wien Innere Stadt,411,Gut,0,5.3,373000
+51,1,1952,Land / Dorf,120,Gut,0,13.7,57000
+107,4,1940,Land / Dorf,471,Gut,1,1.8,219000
+111,4,1991,Wien Floridsdorf,214,Renovierungsbeduerftig,1,4.5,250000
+94,4,1984,Wien Innere Stadt,435,Gut,0,6.9,485000
+165,6,1954,Wien Wieden,207,Gut,1,2.3,621000
+72,2,1928,Wien Innere Stadt,313,Neuwertig,1,8.8,408000
+124,4,1928,Klagenfurt,246,Neuwertig,0,10.3,246000
+113,3,2019,Klagenfurt,233,Renovierungsbeduerftig,1,5.0,259000
+40,3,1956,Wien Wieden,155,Gut,1,19.0,141000
+51,2,1931,Innsbruck,153,Neuwertig,0,0.9,174000
+111,4,1994,Wien Wieden,384,Renovierungsbeduerftig,1,9.0,418000
+199,7,2011,Graz Zentrum,534,Gut,1,2.0,824000
+136,5,1932,Linz Zentrum,786,Neuwertig,0,12.1,376000
+32,1,2019,Innsbruck,83,Gut,1,4.5,139000
+30,1,1996,Klagenfurt,114,Neuwertig,0,5.9,92000
+143,5,1946,Wien Innere Stadt,758,Gut,1,0.5,932000
+106,3,2001,Wien Wieden,465,Gut,1,6.4,565000
+161,7,1964,Wien Floridsdorf,443,Neuwertig,0,1.2,546000
+70,2,1986,Graz Zentrum,270,Neuwertig,1,10.4,215000
+126,4,1933,Land / Dorf,201,Gut,0,6.0,191000
+148,5,1945,Innsbruck,565,Neuwertig,1,1.6,634000
+90,4,2001,Graz Zentrum,294,Renovierungsbeduerftig,1,4.6,320000
+91,3,2004,Land / Dorf,440,Neuwertig,0,9.8,191000
+111,4,1921,Graz Umland,585,Gut,1,3.9,235000
+134,6,1942,Linz Zentrum,289,Gut,0,13.7,358000
+109,4,1983,Graz Umland,173,Gut,1,3.9,238000
+154,4,2015,Wien Wieden,473,Neuwertig,1,0.2,868000
+89,2,1990,Land / Dorf,335,Renovierungsbeduerftig,1,6.7,156000
+50,2,1994,Wien Innere Stadt,150,Renovierungsbeduerftig,0,1.8,263000
+199,6,1960,Wien Wieden,839,Neuwertig,1,9.0,1026000
+83,3,1925,Wien Floridsdorf,301,Neuwertig,1,2.8,242000
+84,3,2000,Wien Floridsdorf,478,Sanierungsfall,1,14.8,193000
+107,4,2003,Wien Wieden,339,Gut,1,1.9,562000
+113,4,1966,Wien Innere Stadt,180,Neuwertig,1,8.1,631000
+93,3,1973,Salzburg Stadt,246,Neuwertig,0,7.5,332000
+109,3,1944,Land / Dorf,448,Gut,0,1.9,216000
+108,4,1967,Wien Wieden,262,Renovierungsbeduerftig,1,8.1,285000
+118,4,1945,Wien Floridsdorf,294,Gut,0,0.6,324000
+30,1,1964,Linz Zentrum,85,Sanierungsfall,1,2.6,61000
+195,7,1934,Land / Dorf,932,Gut,1,11.3,354000
+103,3,1983,Salzburg Stadt,588,Gut,1,0.7,548000
+136,5,1945,Innsbruck,392,Gut,1,6.5,455000
+48,3,1996,Linz Zentrum,103,Gut,1,0.5,169000
+89,3,1974,Graz Umland,286,Neuwertig,1,2.7,256000
+80,4,2014,Wien Wieden,231,Neuwertig,1,6.9,460000
+176,6,1943,Klagenfurt,1048,Gut,0,1.0,539000
+84,4,1948,Klagenfurt,288,Renovierungsbeduerftig,0,6.2,138000
+144,4,1945,Wien Innere Stadt,642,Neuwertig,0,0.3,658000
+81,3,1986,Innsbruck,452,Gut,1,0.2,379000
+90,4,1931,Wien Innere Stadt,380,Gut,0,2.5,448000
+99,3,1992,Innsbruck,237,Gut,1,0.2,390000
+168,7,2005,Klagenfurt,691,Renovierungsbeduerftig,1,4.4,373000
+30,1,1990,Wien Wieden,94,Renovierungsbeduerftig,0,2.8,123000
+51,3,1934,Graz Umland,165,Renovierungsbeduerftig,1,1.6,88000
+30,3,1971,Wien Wieden,177,Neuwertig,0,2.3,178000
+61,2,1976,Linz Zentrum,155,Gut,1,2.2,203000
+73,3,1961,Land / Dorf,252,Gut,1,0.5,142000
+37,2,1968,Wien Innere Stadt,73,Neuwertig,0,1.1,221000
+77,2,2000,Graz Zentrum,158,Neuwertig,0,1.6,326000
+30,1,2007,Land / Dorf,123,Neuwertig,1,3.2,75000
+64,3,1951,Graz Zentrum,308,Gut,0,8.4,211000
+164,6,1954,Wien Wieden,698,Gut,1,10.9,713000
+128,4,1941,Graz Umland,356,Neuwertig,1,3.6,330000
+118,4,1962,Linz Zentrum,175,Renovierungsbeduerftig,0,2.2,279000
+65,1,1977,Salzburg Stadt,225,Sanierungsfall,0,2.4,166000
+41,1,1994,Graz Zentrum,148,Neuwertig,0,6.1,163000
+59,2,1948,Land / Dorf,289,Sanierungsfall,1,1.5,79000
+108,5,1942,Linz Zentrum,462,Neuwertig,1,13.0,359000
+149,6,1923,Wien Floridsdorf,802,Sanierungsfall,0,12.2,323000
+151,6,1929,Land / Dorf,749,Sanierungsfall,1,23.6,175000
+138,5,1925,Land / Dorf,408,Neuwertig,1,1.6,229000
+77,2,1941,Graz Umland,326,Renovierungsbeduerftig,1,10.0,161000
+111,4,1992,Wien Innere Stadt,531,Sanierungsfall,0,29.2,412000
+96,4,2001,Linz Zentrum,556,Sanierungsfall,0,4.0,315000
+101,5,2022,Linz Zentrum,326,Sanierungsfall,0,4.5,292000
+202,9,1977,Wien Wieden,871,Gut,1,0.2,1102000
+31,1,1967,Salzburg Stadt,96,Neuwertig,1,19.9,120000
+99,3,2014,Klagenfurt,469,Renovierungsbeduerftig,0,3.5,282000
+165,5,1935,Wien Wieden,920,Gut,0,40.0,572000
+44,2,1986,Innsbruck,247,Gut,1,0.5,205000
+81,3,2005,Wien Wieden,158,Gut,0,7.8,322000
+86,3,1972,Innsbruck,187,Gut,1,0.4,304000
+100,4,1947,Graz Umland,482,Neuwertig,0,2.9,282000
+38,1,1985,Wien Innere Stadt,161,Renovierungsbeduerftig,0,5.5,201000
+137,4,2024,Land / Dorf,760,Neuwertig,1,6.7,325000
+140,4,1944,Wien Wieden,379,Renovierungsbeduerftig,0,1.6,431000
+133,4,1979,Linz Zentrum,701,Renovierungsbeduerftig,1,3.3,435000
+71,2,1925,Wien Wieden,318,Gut,0,4.8,294000
+114,4,1944,Land / Dorf,244,Gut,0,4.5,171000
+70,2,2000,Innsbruck,127,Gut,1,3.2,278000
+95,3,1972,Klagenfurt,434,Sanierungsfall,0,0.6,163000
+207,8,1940,Graz Umland,406,Renovierungsbeduerftig,1,10.8,307000
+114,4,1955,Graz Umland,571,Gut,1,0.6,315000
+57,3,1932,Salzburg Stadt,221,Neuwertig,1,12.9,229000
+118,4,2001,Innsbruck,412,Neuwertig,0,25.2,442000
+49,2,2019,Klagenfurt,124,Gut,0,1.1,122000
+56,2,1931,Wien Innere Stadt,332,Sanierungsfall,0,3.8,242000
+63,2,1944,Salzburg Stadt,294,Renovierungsbeduerftig,1,0.6,260000
+90,4,2009,Wien Wieden,444,Neuwertig,0,7.4,539000
+152,5,2012,Wien Floridsdorf,743,Renovierungsbeduerftig,0,3.3,459000
+136,5,2000,Klagenfurt,544,Gut,1,9.7,326000
+134,4,1995,Wien Floridsdorf,765,Renovierungsbeduerftig,0,1.1,396000
+61,3,2010,Innsbruck,244,Neuwertig,1,1.8,321000
+86,3,1959,Graz Umland,318,Gut,1,8.6,211000
+122,5,2013,Wien Floridsdorf,307,Sanierungsfall,1,0.5,289000
+82,3,2013,Graz Zentrum,209,Gut,1,2.4,327000
+97,5,1944,Linz Zentrum,459,Gut,0,4.4,299000
+130,4,1927,Innsbruck,365,Sanierungsfall,1,2.7,283000
+94,2,1974,Salzburg Stadt,442,Neuwertig,1,7.0,535000
+120,4,1999,Land / Dorf,693,Neuwertig,0,3.0,293000
+182,5,2009,Klagenfurt,602,Gut,1,3.3,442000
+102,3,1934,Innsbruck,170,Gut,1,9.0,248000
+163,6,1959,Salzburg Stadt,717,Neuwertig,1,18.4,653000
+135,5,2000,Wien Floridsdorf,168,Gut,1,0.2,429000
+44,1,1926,Graz Umland,219,Renovierungsbeduerftig,0,10.3,83000
+60,2,1995,Wien Wieden,223,Gut,0,7.7,308000
+72,2,1950,Graz Zentrum,256,Gut,0,13.2,210000
+72,4,1922,Land / Dorf,283,Renovierungsbeduerftig,0,1.2,112000
+106,3,1945,Graz Umland,390,Gut,0,7.9,222000
+138,4,1997,Wien Wieden,380,Renovierungsbeduerftig,0,3.1,489000
+166,7,2011,Salzburg Stadt,424,Gut,0,4.9,729000
+124,4,1928,Land / Dorf,396,Sanierungsfall,1,1.2,150000
+90,5,1968,Klagenfurt,495,Gut,0,3.0,242000
+30,1,1941,Wien Floridsdorf,55,Neuwertig,1,11.4,75000
+113,5,1991,Graz Umland,312,Renovierungsbeduerftig,1,10.5,245000
+111,5,2001,Linz Zentrum,236,Gut,1,3.2,329000
+118,4,2021,Wien Floridsdorf,384,Neuwertig,0,10.7,398000
+205,7,1957,Wien Floridsdorf,377,Neuwertig,1,8.8,528000
+166,7,1951,Wien Floridsdorf,805,Gut,1,4.7,489000
+145,6,1952,Land / Dorf,246,Neuwertig,1,9.2,250000
+67,1,1999,Innsbruck,294,Gut,0,11.6,261000
+87,2,1966,Klagenfurt,216,Neuwertig,0,0.2,183000
+106,2,1922,Klagenfurt,367,Gut,1,3.7,210000
+75,3,2019,Land / Dorf,162,Gut,0,1.4,139000
+133,5,1930,Wien Wieden,626,Gut,1,3.3,590000
+126,4,2017,Klagenfurt,725,Gut,1,4.6,423000
+61,1,1936,Wien Innere Stadt,138,Neuwertig,1,2.3,261000
+164,5,1976,Graz Umland,947,Gut,1,10.0,438000
+115,4,1952,Linz Zentrum,318,Gut,1,0.2,355000
+32,1,1992,Graz Zentrum,124,Gut,1,10.4,103000
+108,4,1962,Wien Wieden,493,Neuwertig,1,10.2,559000
+123,5,1958,Wien Wieden,265,Neuwertig,0,3.5,571000
+154,7,1970,Klagenfurt,514,Neuwertig,1,2.1,422000
+95,3,2021,Graz Zentrum,145,Gut,1,20.9,262000
+147,6,1945,Graz Zentrum,668,Gut,1,1.2,429000
+118,4,1943,Land / Dorf,378,Renovierungsbeduerftig,0,0.5,180000
+51,1,1926,Wien Wieden,279,Gut,0,2.6,256000
+46,1,1997,Land / Dorf,116,Gut,1,3.0,103000
+161,4,1991,Land / Dorf,907,Gut,0,9.0,335000
+164,6,1983,Linz Zentrum,308,Neuwertig,1,2.1,526000
+125,4,1922,Wien Wieden,514,Gut,1,8.1,505000
+177,5,2003,Wien Wieden,474,Gut,0,1.1,815000
+158,7,2004,Wien Floridsdorf,327,Gut,0,1.6,499000
+141,5,2019,Linz Zentrum,233,Neuwertig,1,2.5,563000
+69,1,2017,Wien Wieden,300,Renovierungsbeduerftig,0,5.6,303000
+188,7,1947,Graz Umland,436,Sanierungsfall,1,5.8,301000
+134,4,1994,Wien Wieden,529,Neuwertig,1,5.0,791000
+93,4,1962,Linz Zentrum,549,Gut,1,4.0,330000
+80,2,1982,Wien Innere Stadt,217,Renovierungsbeduerftig,0,16.3,295000
+122,4,1954,Innsbruck,167,Gut,0,3.2,300000
+35,2,1988,Wien Innere Stadt,66,Renovierungsbeduerftig,1,0.2,160000
+141,6,2020,Wien Wieden,250,Gut,0,1.9,603000
+67,3,1988,Wien Wieden,229,Sanierungsfall,0,2.6,227000
+127,4,2016,Klagenfurt,606,Sanierungsfall,1,0.4,274000
+87,4,2017,Wien Innere Stadt,228,Neuwertig,0,5.8,574000
+98,4,1932,Graz Umland,186,Gut,0,6.3,195000
+76,3,2021,Linz Zentrum,325,Gut,1,5.8,307000
+103,4,2005,Linz Zentrum,273,Neuwertig,0,4.7,381000
+195,6,1964,Salzburg Stadt,772,Gut,0,0.9,932000
+172,7,1983,Klagenfurt,977,Sanierungsfall,0,5.2,381000
+126,5,1984,Graz Zentrum,327,Neuwertig,1,1.5,490000
+109,4,2002,Klagenfurt,399,Gut,1,16.5,253000
+148,6,2004,Graz Zentrum,751,Renovierungsbeduerftig,1,1.7,591000
+161,5,1930,Land / Dorf,728,Gut,1,0.5,297000
+73,4,1920,Linz Zentrum,351,Gut,0,3.6,196000
+107,4,1945,Innsbruck,525,Sanierungsfall,1,1.1,345000
+30,1,1975,Klagenfurt,114,Gut,0,17.8,70000
+161,5,2009,Innsbruck,607,Neuwertig,1,8.6,841000
+203,6,1988,Klagenfurt,944,Neuwertig,1,13.9,629000
+114,4,1934,Linz Zentrum,519,Sanierungsfall,0,11.1,282000
+30,1,1995,Wien Innere Stadt,132,Gut,1,0.7,229000
+137,5,1969,Graz Umland,416,Gut,1,3.6,351000
+69,2,1958,Wien Wieden,357,Neuwertig,0,0.3,358000
+80,1,2001,Klagenfurt,187,Gut,1,3.8,168000
+138,4,1951,Wien Floridsdorf,269,Sanierungsfall,1,9.6,219000
+121,6,1984,Wien Floridsdorf,346,Gut,0,11.5,342000
+88,2,1939,Wien Floridsdorf,213,Sanierungsfall,0,1.4,149000
+81,4,1960,Salzburg Stadt,355,Gut,1,5.4,295000
+116,3,1978,Linz Zentrum,268,Gut,0,0.2,348000
+92,3,1985,Land / Dorf,400,Renovierungsbeduerftig,0,2.6,170000
+60,3,2016,Graz Umland,220,Gut,1,3.8,166000
+95,3,1950,Wien Floridsdorf,184,Gut,1,8.5,226000
+125,6,2014,Wien Innere Stadt,305,Renovierungsbeduerftig,0,0.7,666000
+102,4,2005,Wien Innere Stadt,378,Gut,0,4.5,691000
+46,2,1957,Graz Zentrum,217,Gut,1,0.2,198000
+155,5,1934,Land / Dorf,482,Sanierungsfall,1,8.5,166000
+30,2,1947,Linz Zentrum,70,Neuwertig,1,8.1,91000
+90,4,1989,Klagenfurt,235,Gut,1,1.8,231000
+82,3,2002,Wien Wieden,136,Neuwertig,0,4.8,412000
+117,6,1984,Wien Innere Stadt,155,Gut,1,10.2,591000
+135,4,1996,Klagenfurt,793,Neuwertig,1,2.4,507000
+161,6,1930,Wien Wieden,268,Gut,1,1.6,448000
+78,3,1973,Wien Innere Stadt,140,Neuwertig,0,3.1,454000
+136,4,2011,Graz Umland,732,Gut,0,10.5,418000
+119,4,1960,Land / Dorf,522,Gut,1,16.2,202000
+33,1,2014,Salzburg Stadt,109,Gut,1,26.1,100000
+196,6,1932,Wien Innere Stadt,846,Gut,1,0.2,1056000
+45,2,2022,Klagenfurt,256,Renovierungsbeduerftig,0,0.9,117000
+129,5,2002,Klagenfurt,216,Gut,1,3.2,356000
+128,5,1985,Klagenfurt,303,Gut,0,5.1,301000
+122,4,1984,Land / Dorf,650,Renovierungsbeduerftig,1,1.7,221000
+88,3,2018,Wien Floridsdorf,435,Gut,1,6.6,268000
+147,5,1959,Land / Dorf,878,Neuwertig,1,2.1,366000
+40,2,1937,Graz Zentrum,108,Sanierungsfall,0,4.7,85000
+107,3,2016,Klagenfurt,614,Gut,1,0.3,343000
+85,5,1930,Linz Zentrum,242,Neuwertig,0,6.1,256000
+80,2,1989,Innsbruck,371,Gut,1,5.6,341000
+129,4,1947,Salzburg Stadt,701,Neuwertig,1,5.1,670000
+158,5,2017,Salzburg Stadt,319,Neuwertig,1,8.2,812000
+95,5,2022,Salzburg Stadt,208,Renovierungsbeduerftig,1,2.2,321000
+145,4,1969,Innsbruck,578,Neuwertig,1,4.1,573000
+112,4,1975,Innsbruck,588,Renovierungsbeduerftig,0,5.1,483000
+70,3,1967,Wien Wieden,111,Sanierungsfall,0,17.5,162000
+98,4,1964,Klagenfurt,518,Gut,1,6.6,231000
+97,4,2018,Linz Zentrum,276,Renovierungsbeduerftig,1,8.1,247000
+79,4,1950,Graz Zentrum,249,Renovierungsbeduerftig,1,2.6,223000
+129,4,2020,Linz Zentrum,365,Sanierungsfall,0,5.4,279000
+121,4,1988,Land / Dorf,675,Gut,0,4.7,259000
+38,1,2020,Klagenfurt,69,Neuwertig,1,11.5,101000
+36,1,1984,Klagenfurt,142,Gut,1,1.9,95000
+129,4,2005,Graz Umland,247,Gut,1,2.5,370000
+73,2,1971,Innsbruck,413,Neuwertig,1,0.4,426000
+124,3,1968,Graz Zentrum,624,Gut,0,3.6,445000
+145,6,1947,Salzburg Stadt,337,Neuwertig,0,24.2,403000
+53,1,1942,Salzburg Stadt,139,Sanierungsfall,0,8.4,126000
+46,2,1923,Wien Floridsdorf,139,Gut,1,3.3,127000
+185,6,1960,Wien Floridsdorf,582,Neuwertig,0,0.4,561000
+126,4,2023,Wien Innere Stadt,646,Neuwertig,0,1.7,1079000
+91,4,2018,Wien Wieden,356,Neuwertig,1,1.9,517000
+68,3,1992,Graz Umland,221,Gut,0,14.3,162000
+87,4,1958,Graz Umland,405,Neuwertig,1,0.2,242000
+56,3,1974,Wien Wieden,190,Gut,0,4.1,246000
+150,5,1999,Graz Umland,272,Neuwertig,0,1.2,423000
+75,4,1920,Salzburg Stadt,129,Gut,0,1.3,238000
+159,5,2016,Wien Floridsdorf,440,Gut,1,34.0,411000
+92,4,2011,Graz Zentrum,377,Gut,1,1.5,380000
+63,2,2021,Graz Zentrum,116,Gut,1,10.6,182000
+91,3,1929,Linz Zentrum,349,Neuwertig,1,14.6,257000
+30,2,2019,Graz Zentrum,75,Neuwertig,0,4.8,129000
+105,5,1984,Innsbruck,476,Neuwertig,1,36.4,377000
+102,4,1978,Graz Zentrum,136,Renovierungsbeduerftig,0,3.4,250000
+147,5,1938,Graz Umland,507,Sanierungsfall,1,2.4,274000
+30,1,1971,Graz Zentrum,44,Sanierungsfall,1,1.7,63000
+162,6,1958,Wien Wieden,451,Gut,0,2.8,644000
+147,5,2023,Salzburg Stadt,187,Gut,1,5.8,581000
+166,6,1955,Wien Floridsdorf,573,Gut,1,6.8,392000
+108,4,1942,Wien Floridsdorf,527,Renovierungsbeduerftig,0,3.2,280000
+156,6,2019,Innsbruck,262,Renovierungsbeduerftig,0,13.4,466000
+44,1,1939,Land / Dorf,208,Renovierungsbeduerftig,1,0.2,66000
+142,5,2014,Salzburg Stadt,569,Renovierungsbeduerftig,1,6.9,576000
+75,2,2021,Land / Dorf,272,Gut,0,8.0,153000
+36,2,1952,Klagenfurt,147,Renovierungsbeduerftig,1,11.5,66000
+59,3,1992,Graz Umland,166,Renovierungsbeduerftig,0,7.3,115000
+110,4,2003,Innsbruck,507,Gut,1,10.6,496000
+73,3,1976,Graz Zentrum,361,Sanierungsfall,0,1.7,205000
+127,5,1993,Graz Umland,627,Neuwertig,1,3.3,408000
+30,1,1933,Linz Zentrum,75,Sanierungsfall,1,5.1,51000
+30,1,1974,Land / Dorf,130,Renovierungsbeduerftig,1,4.0,51000
+172,6,1973,Klagenfurt,329,Neuwertig,1,1.3,473000
+151,3,1979,Graz Umland,540,Gut,1,5.4,396000
+63,1,2019,Salzburg Stadt,76,Neuwertig,0,23.7,219000
+110,5,2006,Wien Floridsdorf,234,Renovierungsbeduerftig,0,4.8,277000
+156,6,1983,Klagenfurt,660,Renovierungsbeduerftig,1,1.3,403000
+129,5,1962,Linz Zentrum,696,Gut,0,2.8,473000
+117,5,1962,Linz Zentrum,168,Renovierungsbeduerftig,1,4.0,269000
+159,6,1922,Innsbruck,617,Neuwertig,0,0.7,630000
+77,3,1977,Salzburg Stadt,328,Gut,1,1.5,351000
+111,4,1946,Wien Innere Stadt,630,Gut,1,10.9,644000
+109,4,2013,Wien Floridsdorf,474,Neuwertig,1,1.9,426000
+98,3,2001,Wien Wieden,166,Gut,0,25.1,278000
+92,4,2015,Innsbruck,175,Gut,1,5.7,382000
+113,5,2024,Wien Innere Stadt,480,Gut,1,11.2,761000
+112,5,1962,Wien Floridsdorf,250,Gut,1,4.0,292000
+63,2,1964,Linz Zentrum,356,Renovierungsbeduerftig,1,28.4,175000
+146,4,1983,Salzburg Stadt,820,Gut,0,1.5,674000
+66,3,1965,Linz Zentrum,380,Renovierungsbeduerftig,0,1.8,180000
+100,4,1949,Klagenfurt,261,Gut,0,3.7,196000
+97,4,1994,Land / Dorf,450,Gut,1,1.0,192000
+126,4,1967,Wien Wieden,552,Gut,1,2.5,613000
+30,1,2018,Land / Dorf,41,Gut,0,1.9,54000
+150,4,1943,Salzburg Stadt,371,Gut,1,4.3,564000
+80,3,1966,Salzburg Stadt,175,Gut,0,1.2,325000
+165,7,1975,Wien Innere Stadt,492,Neuwertig,1,4.8,957000
+88,4,2015,Salzburg Stadt,508,Gut,1,2.1,460000
+108,4,1980,Innsbruck,568,Gut,0,0.5,511000
+196,6,1927,Linz Zentrum,511,Gut,0,4.2,526000
+98,4,1955,Wien Innere Stadt,367,Renovierungsbeduerftig,1,7.7,374000
+166,8,2013,Linz Zentrum,352,Gut,1,9.1,558000
+112,3,1948,Land / Dorf,284,Sanierungsfall,0,2.5,103000
+129,5,1955,Innsbruck,195,Renovierungsbeduerftig,1,6.8,318000
+113,5,1935,Wien Wieden,484,Sanierungsfall,1,1.2,388000
+148,6,1995,Land / Dorf,644,Renovierungsbeduerftig,0,2.5,334000
+79,5,1934,Land / Dorf,413,Neuwertig,1,3.4,164000
+66,2,1958,Wien Wieden,355,Gut,0,6.0,275000
+81,2,1994,Klagenfurt,159,Neuwertig,1,13.1,187000
+114,5,2014,Graz Umland,543,Renovierungsbeduerftig,1,9.7,295000
+100,3,1943,Linz Zentrum,185,Gut,0,7.5,228000
+142,5,1954,Graz Umland,425,Gut,1,8.5,295000
+169,6,1932,Innsbruck,621,Sanierungsfall,0,8.8,387000
+66,3,1965,Land / Dorf,95,Neuwertig,1,1.2,128000
+77,3,2024,Innsbruck,150,Gut,1,9.6,302000
+45,2,1951,Land / Dorf,113,Renovierungsbeduerftig,0,2.5,57000
+201,7,1947,Land / Dorf,364,Neuwertig,1,0.7,341000
+124,5,1961,Wien Innere Stadt,705,Gut,0,6.7,727000
+132,8,2014,Wien Floridsdorf,341,Renovierungsbeduerftig,1,6.0,328000
+50,2,1977,Innsbruck,180,Neuwertig,1,13.0,194000
+110,4,1983,Linz Zentrum,658,Gut,1,3.7,456000
+133,4,2001,Wien Innere Stadt,521,Gut,1,2.1,850000
+99,3,1995,Wien Innere Stadt,314,Gut,1,11.9,471000
+158,5,1982,Linz Zentrum,895,Neuwertig,0,0.7,723000
+214,7,1978,Salzburg Stadt,485,Sanierungsfall,0,1.1,592000
+67,2,1975,Wien Wieden,138,Renovierungsbeduerftig,1,4.8,201000
+64,4,1938,Wien Wieden,241,Neuwertig,0,0.2,286000
+71,4,1963,Wien Wieden,231,Gut,0,3.7,281000
+182,6,2008,Linz Zentrum,915,Gut,0,6.7,723000
+157,5,1924,Wien Innere Stadt,220,Renovierungsbeduerftig,1,2.5,512000
+104,5,2006,Linz Zentrum,433,Gut,1,10.4,371000
+112,4,1979,Graz Umland,516,Neuwertig,0,0.6,348000
+73,1,1956,Graz Umland,428,Neuwertig,0,2.2,197000
+150,6,1931,Salzburg Stadt,285,Sanierungsfall,1,3.8,368000
+93,4,2000,Linz Zentrum,222,Gut,0,7.1,307000
+98,2,1920,Innsbruck,556,Renovierungsbeduerftig,1,0.7,315000
+137,4,1977,Innsbruck,579,Gut,1,12.5,536000
+102,4,1937,Land / Dorf,141,Sanierungsfall,1,3.1,105000
+99,4,2015,Innsbruck,156,Neuwertig,0,16.7,375000
+110,4,1939,Linz Zentrum,547,Neuwertig,1,3.7,441000
+146,5,2004,Graz Umland,573,Sanierungsfall,1,5.9,367000
+184,7,1980,Wien Floridsdorf,720,Sanierungsfall,0,9.3,384000
+136,4,1924,Linz Zentrum,738,Gut,1,1.9,415000
+146,6,1995,Wien Wieden,344,Gut,0,6.3,575000
+101,3,2012,Land / Dorf,199,Gut,1,4.9,161000
+78,2,1943,Klagenfurt,323,Gut,1,0.6,204000
+139,6,2021,Wien Wieden,756,Neuwertig,0,10.1,802000
+118,4,2003,Innsbruck,292,Renovierungsbeduerftig,1,0.3,445000
+46,2,1997,Wien Wieden,206,Gut,0,10.5,236000
+95,3,1955,Innsbruck,183,Renovierungsbeduerftig,0,1.6,237000
+106,3,1932,Wien Innere Stadt,215,Neuwertig,1,8.3,461000
+87,4,1965,Graz Umland,481,Neuwertig,0,6.5,301000
+177,5,2004,Salzburg Stadt,313,Gut,1,16.5,628000
+132,6,1981,Innsbruck,174,Gut,0,4.8,424000
+172,7,1987,Graz Umland,846,Gut,1,9.6,446000
+122,5,2002,Land / Dorf,359,Neuwertig,1,7.6,266000
+114,4,1955,Innsbruck,354,Sanierungsfall,1,1.2,334000
+68,2,1923,Wien Floridsdorf,343,Renovierungsbeduerftig,1,5.8,173000
+111,4,2012,Salzburg Stadt,229,Renovierungsbeduerftig,1,3.2,412000
+111,3,1984,Innsbruck,480,Neuwertig,1,4.3,595000
+48,1,1979,Graz Zentrum,130,Gut,1,1.6,187000
+86,4,1980,Innsbruck,146,Gut,0,0.4,321000
+95,4,2009,Klagenfurt,427,Gut,0,2.2,336000
+129,4,2000,Klagenfurt,352,Gut,0,7.0,302000
+131,5,1990,Innsbruck,702,Neuwertig,1,0.9,759000
+84,3,2002,Salzburg Stadt,471,Gut,1,1.5,435000
+131,6,1950,Wien Floridsdorf,691,Gut,1,15.4,401000
+102,4,1994,Innsbruck,280,Gut,1,29.3,299000
+30,2,2022,Graz Zentrum,70,Neuwertig,0,2.6,134000
+88,4,1944,Linz Zentrum,483,Gut,1,1.3,366000
+159,6,1979,Graz Zentrum,536,Gut,0,1.8,611000
+34,1,1991,Graz Zentrum,156,Gut,0,8.3,132000
+115,4,1974,Wien Wieden,595,Gut,1,0.2,560000
+181,6,2021,Land / Dorf,458,Gut,0,7.2,358000
+76,3,1962,Wien Wieden,135,Renovierungsbeduerftig,1,5.6,219000
+110,4,1942,Wien Innere Stadt,462,Gut,1,0.4,660000
+51,2,1934,Land / Dorf,206,Gut,1,15.9,85000
+183,7,2009,Linz Zentrum,457,Sanierungsfall,0,3.6,414000
+106,4,1992,Graz Umland,425,Gut,0,2.3,338000
+112,3,1980,Innsbruck,559,Sanierungsfall,0,2.1,402000
+171,7,1965,Graz Zentrum,492,Renovierungsbeduerftig,1,5.8,477000
+140,5,1963,Wien Wieden,331,Neuwertig,0,19.3,537000
+71,2,2018,Innsbruck,332,Gut,0,7.2,309000
+81,3,1991,Wien Wieden,403,Gut,1,3.0,418000
+132,3,2021,Linz Zentrum,763,Sanierungsfall,1,5.6,370000
+82,3,2004,Land / Dorf,156,Gut,1,1.5,155000
+30,1,2000,Land / Dorf,164,Neuwertig,0,14.5,67000
+108,3,1978,Graz Zentrum,526,Gut,1,27.7,289000
+43,3,1945,Innsbruck,196,Neuwertig,0,5.0,187000
+183,6,1988,Salzburg Stadt,495,Renovierungsbeduerftig,0,2.0,689000
+118,5,1995,Graz Umland,154,Gut,0,1.1,286000
+69,4,1974,Wien Wieden,251,Renovierungsbeduerftig,1,30.6,160000
+79,4,1922,Graz Zentrum,203,Renovierungsbeduerftig,1,13.6,164000
+30,1,2020,Salzburg Stadt,78,Gut,0,15.7,105000
+61,1,2006,Land / Dorf,345,Gut,1,0.2,142000
+156,4,1956,Wien Innere Stadt,302,Renovierungsbeduerftig,1,4.7,685000
+210,7,1971,Innsbruck,1194,Renovierungsbeduerftig,0,6.9,628000
+143,5,1932,Klagenfurt,517,Renovierungsbeduerftig,1,14.2,224000
+106,3,2018,Land / Dorf,554,Neuwertig,0,10.7,274000
+91,3,1944,Graz Umland,233,Gut,0,1.4,187000
+67,2,1959,Wien Wieden,284,Neuwertig,1,9.0,299000
+203,8,1964,Wien Floridsdorf,786,Renovierungsbeduerftig,0,4.0,588000
+102,3,1947,Klagenfurt,575,Gut,1,15.2,247000
+205,7,1986,Klagenfurt,422,Gut,0,1.5,509000
+173,6,2024,Salzburg Stadt,377,Neuwertig,1,11.0,858000
+32,1,2009,Wien Wieden,184,Gut,1,0.2,191000
+80,4,1975,Wien Wieden,134,Renovierungsbeduerftig,1,6.8,285000
+80,3,1933,Graz Umland,340,Neuwertig,1,28.8,188000
+106,2,2010,Linz Zentrum,158,Neuwertig,1,15.0,291000
+107,4,1946,Wien Innere Stadt,168,Renovierungsbeduerftig,0,0.2,400000
+245,9,2015,Salzburg Stadt,996,Renovierungsbeduerftig,0,19.9,857000
+62,2,1961,Linz Zentrum,238,Neuwertig,1,5.9,210000
+120,3,1974,Wien Innere Stadt,474,Gut,1,1.2,781000
+138,6,1965,Wien Innere Stadt,479,Sanierungsfall,0,1.6,558000
+110,3,1967,Graz Umland,524,Renovierungsbeduerftig,1,5.0,297000
+115,5,1937,Innsbruck,686,Gut,0,1.7,517000
+63,2,1978,Klagenfurt,159,Gut,0,14.3,141000
+115,5,1962,Graz Umland,317,Gut,1,7.7,240000
+133,6,2009,Wien Floridsdorf,366,Neuwertig,1,16.8,393000
+125,5,1970,Land / Dorf,608,Renovierungsbeduerftig,1,6.0,207000
+136,4,2021,Graz Umland,390,Neuwertig,0,8.7,448000
+174,7,1951,Graz Zentrum,774,Neuwertig,0,2.1,621000
+152,5,1954,Graz Umland,508,Renovierungsbeduerftig,1,2.2,291000
+113,4,1923,Wien Innere Stadt,465,Sanierungsfall,0,2.2,378000
+57,1,1997,Graz Zentrum,295,Renovierungsbeduerftig,1,1.0,257000
+83,2,1927,Linz Zentrum,304,Gut,0,1.0,229000
+100,4,1949,Land / Dorf,348,Gut,0,7.7,173000
+121,5,2015,Innsbruck,300,Gut,0,1.0,469000
+88,2,1984,Innsbruck,324,Gut,0,2.0,386000
+68,3,1978,Linz Zentrum,167,Gut,0,6.7,172000
+57,1,2004,Wien Wieden,299,Gut,1,0.7,295000
+36,2,2001,Graz Zentrum,110,Gut,1,3.2,130000
+99,3,2013,Land / Dorf,180,Renovierungsbeduerftig,0,0.3,162000
+44,1,1989,Wien Innere Stadt,103,Sanierungsfall,1,5.5,154000
+65,2,1967,Klagenfurt,245,Neuwertig,0,0.2,200000
+92,3,1933,Salzburg Stadt,515,Gut,0,0.2,410000
+50,3,1958,Wien Floridsdorf,132,Neuwertig,1,5.3,142000
+127,5,1994,Innsbruck,314,Gut,1,10.2,511000
+143,5,1946,Klagenfurt,451,Gut,1,0.5,313000
+85,4,1990,Wien Innere Stadt,497,Neuwertig,0,8.7,582000
+90,2,1934,Wien Wieden,473,Renovierungsbeduerftig,0,7.5,353000
+134,4,1926,Salzburg Stadt,257,Gut,1,1.6,345000
+78,3,1958,Land / Dorf,323,Sanierungsfall,1,2.4,115000
+75,2,1944,Wien Innere Stadt,375,Neuwertig,1,10.5,421000
+164,5,2011,Salzburg Stadt,801,Neuwertig,1,25.1,702000
+150,6,1959,Wien Wieden,532,Gut,0,8.6,699000
+137,5,1963,Salzburg Stadt,646,Neuwertig,1,5.9,633000
+152,4,1962,Salzburg Stadt,608,Gut,1,11.8,635000
+30,1,1953,Wien Innere Stadt,65,Sanierungsfall,0,5.6,98000
+171,5,2016,Salzburg Stadt,251,Neuwertig,0,2.3,833000
+128,6,1997,Klagenfurt,381,Neuwertig,1,7.0,355000
+155,6,1936,Klagenfurt,232,Gut,0,10.3,251000
+127,4,1942,Wien Innere Stadt,393,Gut,1,0.2,736000
+112,4,1928,Wien Floridsdorf,580,Gut,1,9.1,334000
+98,2,1946,Wien Floridsdorf,515,Gut,1,11.6,270000
+127,4,1988,Graz Umland,173,Renovierungsbeduerftig,1,6.4,218000
+96,4,2018,Wien Wieden,147,Neuwertig,1,13.3,429000
+149,6,1970,Klagenfurt,658,Gut,1,11.5,389000
+39,1,1928,Innsbruck,140,Gut,1,7.6,140000
+86,3,1924,Klagenfurt,165,Renovierungsbeduerftig,0,2.8,133000
+202,7,1963,Wien Wieden,1023,Gut,1,0.2,876000
+82,3,1947,Wien Innere Stadt,184,Gut,0,9.4,380000
+99,3,1980,Land / Dorf,156,Neuwertig,0,1.6,210000
+70,2,1932,Wien Floridsdorf,336,Neuwertig,1,7.4,216000
+125,5,1944,Salzburg Stadt,515,Neuwertig,0,12.1,580000
+77,3,1978,Land / Dorf,238,Renovierungsbeduerftig,0,3.1,108000
+102,4,1949,Wien Innere Stadt,462,Gut,0,0.9,612000
+148,4,1958,Wien Innere Stadt,825,Renovierungsbeduerftig,1,2.3,740000
+79,2,1943,Wien Innere Stadt,108,Neuwertig,1,7.6,404000
+145,5,1925,Wien Wieden,611,Renovierungsbeduerftig,0,2.1,521000
+147,6,1956,Wien Innere Stadt,330,Renovierungsbeduerftig,1,0.8,721000
+157,6,1954,Klagenfurt,546,Neuwertig,0,1.6,417000
+116,4,2014,Salzburg Stadt,375,Neuwertig,1,9.7,560000
+256,9,2013,Land / Dorf,786,Neuwertig,0,2.3,574000
+157,5,1965,Klagenfurt,332,Renovierungsbeduerftig,1,3.6,278000
+125,6,1950,Land / Dorf,632,Neuwertig,1,2.1,267000
+71,3,1963,Wien Floridsdorf,215,Gut,1,7.5,215000
+106,3,1983,Wien Floridsdorf,579,Gut,1,7.1,395000
+174,6,1960,Klagenfurt,505,Renovierungsbeduerftig,0,1.0,290000
+187,6,1999,Wien Floridsdorf,978,Gut,1,1.9,686000
+177,7,2021,Wien Innere Stadt,675,Gut,0,0.2,1218000
+145,5,1962,Salzburg Stadt,442,Sanierungsfall,1,5.8,371000
+53,2,1932,Klagenfurt,243,Neuwertig,0,11.7,126000
+132,5,1932,Land / Dorf,657,Renovierungsbeduerftig,0,10.1,220000
+54,1,2011,Land / Dorf,190,Neuwertig,0,5.8,132000
+43,2,1963,Wien Wieden,139,Gut,0,5.4,196000
+121,5,1954,Innsbruck,481,Renovierungsbeduerftig,1,24.5,309000
+134,4,1985,Klagenfurt,537,Gut,1,0.5,365000
+151,6,2020,Salzburg Stadt,490,Gut,0,1.8,681000
+132,5,1964,Klagenfurt,638,Gut,1,9.5,334000
+134,5,1953,Klagenfurt,418,Gut,1,8.5,295000
+66,2,2010,Graz Umland,223,Gut,0,4.7,197000
+105,4,1928,Wien Innere Stadt,431,Gut,0,2.5,587000
+42,3,2008,Graz Umland,249,Gut,1,6.4,145000
+30,1,1974,Wien Floridsdorf,74,Gut,0,7.4,73000
+143,5,1922,Wien Wieden,331,Gut,1,2.5,440000
+76,3,1943,Wien Wieden,156,Gut,0,7.0,271000
+149,6,1991,Salzburg Stadt,672,Gut,0,4.9,771000
+160,6,1999,Linz Zentrum,537,Neuwertig,1,5.6,622000
+82,5,1940,Linz Zentrum,251,Renovierungsbeduerftig,1,3.0,177000
+137,5,1989,Innsbruck,299,Gut,1,8.4,584000
+80,4,2023,Linz Zentrum,438,Neuwertig,0,5.2,379000
+30,1,1992,Salzburg Stadt,100,Gut,1,1.3,139000
+116,3,1993,Wien Innere Stadt,478,Renovierungsbeduerftig,1,3.8,564000
+89,3,1940,Klagenfurt,155,Neuwertig,1,2.6,195000
+90,4,1986,Graz Umland,155,Neuwertig,1,0.2,271000
+199,7,1994,Wien Wieden,303,Neuwertig,1,8.7,941000
+41,2,1931,Klagenfurt,121,Neuwertig,1,1.8,90000
+127,4,1952,Innsbruck,441,Renovierungsbeduerftig,1,2.4,400000
+65,2,2012,Wien Innere Stadt,154,Sanierungsfall,1,0.8,260000
+151,5,2024,Wien Wieden,435,Neuwertig,1,2.7,990000
+123,5,1938,Wien Innere Stadt,151,Renovierungsbeduerftig,1,4.0,460000
+127,5,1996,Wien Floridsdorf,366,Neuwertig,1,5.5,420000
+67,2,1972,Wien Innere Stadt,119,Gut,0,5.5,292000
+76,3,1981,Innsbruck,138,Renovierungsbeduerftig,0,6.3,221000
+152,5,1973,Linz Zentrum,186,Gut,0,1.2,404000
+190,7,2011,Land / Dorf,863,Neuwertig,1,6.5,456000
+132,5,1966,Innsbruck,748,Gut,0,8.5,501000
+70,4,1981,Salzburg Stadt,293,Sanierungsfall,0,2.4,209000
+125,4,1990,Linz Zentrum,208,Gut,1,3.1,391000
+219,8,1978,Wien Innere Stadt,1303,Neuwertig,0,11.2,1457000
+115,5,2012,Wien Innere Stadt,677,Neuwertig,1,8.0,1091000
+176,6,1944,Salzburg Stadt,607,Gut,1,24.7,566000
+77,3,2019,Wien Innere Stadt,132,Gut,0,8.9,380000
+108,4,1991,Wien Innere Stadt,503,Renovierungsbeduerftig,0,0.2,531000
+138,5,2020,Wien Floridsdorf,802,Renovierungsbeduerftig,1,1.0,493000
+128,4,1959,Klagenfurt,632,Renovierungsbeduerftig,1,8.2,265000
+76,4,1970,Graz Umland,319,Renovierungsbeduerftig,1,0.5,201000
+74,2,1924,Innsbruck,306,Neuwertig,0,0.8,290000
+154,6,2017,Graz Umland,908,Gut,1,2.4,446000
+164,6,2005,Wien Wieden,254,Gut,1,6.8,644000
+178,5,1951,Graz Zentrum,341,Gut,1,7.8,468000
+191,7,1925,Wien Innere Stadt,991,Sanierungsfall,0,2.6,810000
+116,3,1993,Innsbruck,220,Gut,1,2.6,407000
+96,4,1990,Wien Wieden,292,Sanierungsfall,1,0.2,324000
+171,6,1975,Graz Zentrum,436,Gut,0,9.3,469000
+142,5,1936,Land / Dorf,336,Gut,1,0.7,226000
+66,1,2016,Linz Zentrum,87,Gut,1,5.4,216000
+63,2,1965,Graz Umland,247,Neuwertig,1,2.3,206000
+132,5,1996,Linz Zentrum,413,Neuwertig,1,11.3,482000
+102,3,2010,Innsbruck,392,Gut,0,1.4,428000
+109,3,1977,Wien Floridsdorf,290,Neuwertig,1,10.0,367000
+158,6,1929,Salzburg Stadt,904,Sanierungsfall,0,2.0,502000
+144,6,2013,Klagenfurt,582,Neuwertig,1,11.0,459000
+170,4,1990,Linz Zentrum,988,Neuwertig,0,3.4,681000
+30,3,2013,Graz Umland,86,Renovierungsbeduerftig,0,2.5,71000
+121,5,1984,Wien Wieden,147,Neuwertig,1,0.2,541000
+141,6,2015,Wien Floridsdorf,698,Sanierungsfall,0,1.9,386000
+41,1,2011,Land / Dorf,212,Renovierungsbeduerftig,1,0.6,91000
+81,1,1942,Linz Zentrum,120,Neuwertig,0,6.6,204000
+72,3,1938,Graz Zentrum,303,Gut,0,5.9,219000
+111,4,1936,Graz Umland,485,Gut,0,3.5,271000
+183,7,2003,Linz Zentrum,348,Renovierungsbeduerftig,0,1.5,459000
+201,7,1945,Linz Zentrum,774,Renovierungsbeduerftig,1,1.3,471000
+73,3,1967,Salzburg Stadt,173,Renovierungsbeduerftig,0,25.7,184000
+134,4,2002,Wien Floridsdorf,171,Gut,1,10.2,350000
+135,6,1965,Salzburg Stadt,724,Gut,1,7.7,606000
+127,4,1926,Graz Umland,452,Gut,0,2.1,288000
+128,6,1957,Land / Dorf,634,Sanierungsfall,0,1.9,199000
+124,6,1929,Wien Wieden,579,Gut,0,2.7,512000
+186,8,1960,Wien Wieden,1110,Gut,0,16.6,755000
+160,7,1997,Graz Umland,528,Gut,0,4.8,409000
+62,2,1974,Linz Zentrum,202,Renovierungsbeduerftig,1,2.3,180000
+146,6,1990,Salzburg Stadt,373,Sanierungsfall,1,0.3,443000
+150,5,1931,Graz Umland,630,Neuwertig,1,9.7,353000
+124,3,1998,Land / Dorf,438,Neuwertig,1,6.9,259000
+161,7,1964,Graz Umland,756,Gut,1,6.2,456000
+118,5,1950,Wien Wieden,344,Gut,0,2.8,458000
+119,4,1988,Wien Wieden,218,Gut,0,3.0,522000
+115,3,1934,Land / Dorf,614,Neuwertig,1,3.7,255000
+30,1,1972,Wien Wieden,155,Gut,0,10.9,134000
+106,2,1964,Land / Dorf,306,Gut,0,0.2,201000
+80,4,1937,Wien Floridsdorf,361,Gut,1,1.0,239000
+57,1,2019,Wien Innere Stadt,203,Gut,0,12.0,342000
+175,6,1958,Graz Zentrum,849,Renovierungsbeduerftig,0,2.3,454000
+133,4,1924,Salzburg Stadt,409,Gut,1,1.7,428000
+109,3,1966,Graz Umland,411,Renovierungsbeduerftig,0,4.0,215000
+85,3,2021,Innsbruck,126,Gut,0,0.4,338000
+123,4,1990,Salzburg Stadt,251,Gut,0,3.8,488000
+155,6,1986,Graz Umland,768,Gut,0,4.7,450000
+73,2,2014,Salzburg Stadt,221,Neuwertig,1,4.3,389000
+110,3,1928,Land / Dorf,151,Gut,1,1.7,144000
+149,3,1977,Graz Umland,299,Gut,1,5.0,363000
+30,1,1953,Wien Wieden,95,Renovierungsbeduerftig,0,10.4,109000
+107,5,1991,Graz Umland,497,Gut,0,15.9,268000
+91,5,2009,Klagenfurt,268,Neuwertig,1,0.2,272000
+104,4,1928,Wien Floridsdorf,497,Gut,0,5.9,266000
+87,2,1936,Land / Dorf,463,Neuwertig,0,9.9,169000
+116,4,2020,Linz Zentrum,329,Renovierungsbeduerftig,1,0.5,349000
+197,8,1971,Salzburg Stadt,993,Renovierungsbeduerftig,1,7.4,663000
+95,3,1953,Graz Zentrum,172,Gut,1,12.8,222000
+123,5,1935,Land / Dorf,393,Gut,1,1.6,224000
+200,7,1957,Wien Innere Stadt,334,Gut,1,7.8,1003000
+85,3,1920,Wien Floridsdorf,123,Gut,1,20.6,163000
+192,6,1943,Graz Umland,290,Renovierungsbeduerftig,1,2.2,327000
+110,4,1939,Graz Umland,187,Renovierungsbeduerftig,0,0.4,169000
+190,6,1928,Graz Umland,990,Gut,0,4.0,446000
+144,6,2021,Wien Wieden,549,Gut,0,9.5,623000
+124,4,2002,Wien Floridsdorf,713,Neuwertig,1,0.6,462000
+107,4,2018,Wien Innere Stadt,405,Neuwertig,1,9.2,776000
+82,4,1945,Linz Zentrum,346,Neuwertig,1,19.5,256000
+113,4,1950,Graz Zentrum,236,Gut,0,26.0,288000
+150,6,1949,Linz Zentrum,569,Sanierungsfall,1,13.4,308000
+109,2,1978,Linz Zentrum,332,Gut,0,10.6,281000
+96,3,1939,Innsbruck,544,Neuwertig,0,1.1,424000
+99,4,1944,Linz Zentrum,563,Neuwertig,1,6.8,358000
+155,7,2022,Salzburg Stadt,334,Gut,1,1.3,706000
+165,4,1956,Linz Zentrum,689,Renovierungsbeduerftig,1,5.9,457000
+80,3,2002,Salzburg Stadt,341,Gut,0,1.9,348000
+80,4,1944,Salzburg Stadt,312,Renovierungsbeduerftig,0,1.3,274000
+127,4,2017,Graz Zentrum,228,Renovierungsbeduerftig,1,21.7,325000
+179,6,1992,Wien Floridsdorf,777,Neuwertig,0,5.3,712000
+162,6,2010,Innsbruck,816,Gut,1,4.9,800000
+54,2,1974,Graz Zentrum,154,Sanierungsfall,0,6.3,132000
+98,5,2015,Linz Zentrum,360,Gut,0,8.7,334000
+68,3,1958,Wien Wieden,120,Neuwertig,0,1.7,282000
+98,5,1970,Graz Umland,555,Sanierungsfall,1,7.5,234000
+182,6,1926,Linz Zentrum,314,Renovierungsbeduerftig,1,11.7,295000
+46,1,1937,Salzburg Stadt,101,Gut,0,1.5,148000
+37,1,2000,Linz Zentrum,97,Gut,0,7.7,127000
+73,2,1954,Graz Zentrum,377,Neuwertig,1,3.5,294000
+123,5,1930,Land / Dorf,561,Renovierungsbeduerftig,1,4.3,185000
+138,5,1950,Linz Zentrum,170,Gut,0,2.2,339000
+130,4,1957,Klagenfurt,271,Neuwertig,0,2.5,304000
+163,6,1995,Innsbruck,783,Gut,1,1.5,834000
+31,1,1929,Linz Zentrum,97,Sanierungsfall,1,1.1,66000
+163,6,1922,Klagenfurt,216,Renovierungsbeduerftig,0,7.3,214000
+96,3,1996,Wien Wieden,559,Gut,0,4.1,561000
+143,6,1934,Land / Dorf,275,Neuwertig,0,0.3,246000
+50,1,1964,Klagenfurt,183,Sanierungsfall,0,2.7,90000
+110,4,1991,Linz Zentrum,263,Sanierungsfall,0,5.5,213000
+121,4,1973,Innsbruck,574,Gut,0,2.4,582000
+162,6,1932,Linz Zentrum,798,Gut,0,17.3,451000
+39,1,1995,Wien Floridsdorf,121,Gut,0,9.9,87000
+111,3,1925,Innsbruck,484,Gut,1,13.4,409000
+61,3,1944,Wien Floridsdorf,339,Neuwertig,1,8.3,203000
+133,5,1931,Graz Zentrum,680,Neuwertig,1,4.2,487000
+145,6,1973,Linz Zentrum,463,Neuwertig,0,6.0,474000
+168,7,1992,Klagenfurt,558,Renovierungsbeduerftig,1,6.3,373000
+86,2,1988,Graz Zentrum,469,Neuwertig,1,3.1,370000
+152,5,1934,Graz Umland,207,Neuwertig,1,2.3,316000
+171,7,1956,Wien Innere Stadt,224,Gut,0,1.6,751000
+36,1,1935,Wien Wieden,79,Neuwertig,0,11.0,126000
+138,6,1955,Wien Innere Stadt,714,Neuwertig,1,2.7,897000
+153,5,1944,Wien Innere Stadt,296,Gut,0,2.3,738000
+98,4,1997,Klagenfurt,252,Gut,0,6.2,238000
+56,2,1998,Klagenfurt,236,Gut,0,0.9,160000
+152,6,2005,Klagenfurt,317,Sanierungsfall,1,2.6,272000
+56,2,1941,Wien Innere Stadt,149,Neuwertig,1,5.8,294000
+102,4,1921,Wien Innere Stadt,351,Sanierungsfall,0,11.9,295000
+108,5,1923,Wien Floridsdorf,248,Sanierungsfall,1,0.2,204000
+142,5,2008,Linz Zentrum,847,Renovierungsbeduerftig,1,8.6,530000
+82,3,2015,Graz Zentrum,163,Gut,0,1.8,339000
+79,3,1942,Graz Umland,417,Gut,0,12.0,206000
+114,4,2012,Wien Wieden,394,Gut,0,1.5,554000
+155,7,1975,Innsbruck,282,Gut,1,6.6,440000
+213,9,1939,Graz Zentrum,377,Neuwertig,1,7.0,584000
+42,2,1952,Wien Innere Stadt,151,Sanierungsfall,1,6.8,167000
+124,5,1947,Innsbruck,359,Gut,1,6.4,418000
+61,2,2000,Land / Dorf,142,Renovierungsbeduerftig,0,8.6,87000
+156,5,1939,Wien Innere Stadt,905,Gut,1,9.4,711000
+68,3,1939,Graz Umland,233,Neuwertig,1,7.1,169000
+80,4,1995,Klagenfurt,453,Gut,1,4.8,219000
+83,4,1951,Innsbruck,165,Gut,1,2.8,262000
+107,3,1946,Klagenfurt,223,Gut,0,3.4,223000
+125,5,2004,Graz Umland,508,Gut,0,0.4,342000
+132,5,2017,Graz Zentrum,329,Neuwertig,0,2.3,521000
+110,3,1978,Innsbruck,230,Gut,1,5.3,400000
+50,3,2006,Wien Wieden,83,Gut,1,6.2,235000
+143,6,2008,Wien Floridsdorf,224,Sanierungsfall,1,10.5,255000
+108,4,1981,Salzburg Stadt,520,Neuwertig,0,0.7,632000
+162,6,2007,Salzburg Stadt,414,Gut,0,12.5,571000
+78,3,1920,Wien Wieden,460,Gut,0,3.0,301000
+38,2,1923,Linz Zentrum,79,Gut,1,2.3,83000
+108,4,2012,Graz Zentrum,313,Gut,1,5.2,359000
+168,5,1934,Linz Zentrum,504,Gut,1,18.2,407000
+117,6,1996,Land / Dorf,421,Sanierungsfall,1,2.8,161000
+101,4,1964,Wien Innere Stadt,543,Gut,1,6.1,554000
+71,2,2002,Land / Dorf,370,Gut,0,14.5,149000
+189,6,1989,Graz Umland,236,Neuwertig,0,0.2,538000
+64,3,1927,Innsbruck,203,Gut,0,3.6,223000
+77,3,1955,Graz Umland,398,Gut,0,3.1,221000
+136,5,1994,Graz Zentrum,163,Neuwertig,1,7.3,450000
+30,2,2016,Innsbruck,113,Gut,0,11.9,127000
+167,6,2004,Salzburg Stadt,408,Gut,1,5.5,748000
+138,4,2013,Wien Wieden,439,Renovierungsbeduerftig,1,21.9,457000
+150,6,2020,Innsbruck,483,Gut,1,16.2,602000
+135,4,2013,Innsbruck,416,Gut,1,5.8,519000
+103,4,1980,Graz Zentrum,565,Gut,0,4.0,392000
+62,1,1955,Land / Dorf,234,Neuwertig,1,1.8,132000
+104,4,1973,Salzburg Stadt,576,Neuwertig,0,0.2,622000
+66,3,2003,Graz Zentrum,309,Gut,1,5.0,300000
+132,5,1964,Wien Innere Stadt,381,Sanierungsfall,1,11.3,485000
+146,5,2007,Salzburg Stadt,521,Neuwertig,0,1.0,775000
+176,5,1993,Wien Floridsdorf,541,Gut,0,3.7,526000
+127,5,1941,Innsbruck,657,Renovierungsbeduerftig,1,0.4,400000
+152,6,2016,Linz Zentrum,319,Renovierungsbeduerftig,1,11.0,376000
+97,4,2008,Graz Umland,552,Gut,1,8.3,287000
+88,3,1982,Wien Wieden,351,Gut,0,0.5,442000
+131,5,1940,Innsbruck,542,Gut,1,0.2,541000
+93,5,1943,Wien Wieden,342,Renovierungsbeduerftig,1,1.4,358000
+122,5,2008,Graz Umland,471,Neuwertig,0,13.2,390000
+62,1,1921,Klagenfurt,273,Sanierungsfall,1,17.3,91000
+70,3,1970,Land / Dorf,304,Neuwertig,1,2.5,146000
+139,7,1985,Land / Dorf,310,Renovierungsbeduerftig,1,7.2,207000
+150,4,1944,Land / Dorf,599,Neuwertig,0,8.3,259000
+66,2,2010,Linz Zentrum,192,Neuwertig,0,4.5,266000
+140,5,1974,Wien Floridsdorf,596,Neuwertig,1,1.9,488000
+86,3,1926,Klagenfurt,329,Gut,1,1.1,187000
+111,4,1953,Klagenfurt,229,Gut,0,4.6,233000
+174,7,1961,Land / Dorf,822,Neuwertig,1,3.9,363000
+146,5,1943,Salzburg Stadt,495,Gut,0,1.0,594000
+146,6,2018,Wien Wieden,562,Gut,1,12.9,632000
+196,7,1957,Linz Zentrum,868,Renovierungsbeduerftig,0,0.3,573000
+78,3,1972,Graz Umland,338,Renovierungsbeduerftig,0,0.2,182000
+66,2,1976,Klagenfurt,316,Gut,1,0.7,195000
+78,1,1943,Graz Zentrum,171,Neuwertig,0,9.0,204000
+99,4,1979,Graz Zentrum,171,Gut,1,0.9,290000
+30,3,1957,Wien Innere Stadt,132,Sanierungsfall,1,0.5,139000
+101,4,1921,Klagenfurt,236,Neuwertig,0,0.2,205000
+85,4,1962,Innsbruck,149,Gut,1,0.2,298000
+145,5,1981,Wien Innere Stadt,265,Sanierungsfall,1,3.3,487000
+126,4,1932,Graz Umland,340,Sanierungsfall,1,1.8,204000
+83,4,2001,Graz Umland,495,Gut,1,12.7,258000
+137,6,1989,Graz Umland,268,Gut,0,1.8,345000
+143,6,1952,Land / Dorf,377,Gut,0,3.5,213000
+75,3,1982,Wien Wieden,421,Renovierungsbeduerftig,0,13.1,322000
+88,3,1951,Graz Zentrum,513,Neuwertig,1,4.4,340000
+30,1,1988,Wien Wieden,69,Neuwertig,0,6.6,132000
+61,2,1936,Wien Floridsdorf,331,Gut,0,17.4,143000
+77,2,1984,Land / Dorf,144,Neuwertig,1,5.7,149000
+113,3,1925,Land / Dorf,549,Gut,0,1.6,216000
+67,2,1921,Wien Innere Stadt,85,Gut,1,0.8,276000
+87,3,1946,Salzburg Stadt,274,Renovierungsbeduerftig,1,0.3,276000
+55,1,1938,Wien Floridsdorf,131,Renovierungsbeduerftig,0,0.6,113000
+118,4,1971,Wien Wieden,540,Gut,0,6.5,543000
+129,4,1937,Wien Floridsdorf,165,Renovierungsbeduerftig,0,3.3,229000
+128,4,1945,Wien Wieden,439,Gut,1,0.7,543000
+111,4,1930,Graz Umland,504,Gut,0,2.1,243000
+41,1,2013,Land / Dorf,58,Neuwertig,1,3.7,89000
+82,2,1997,Linz Zentrum,452,Renovierungsbeduerftig,1,2.9,242000
+92,4,1942,Innsbruck,270,Renovierungsbeduerftig,0,4.3,270000
+92,2,1932,Graz Umland,183,Sanierungsfall,1,0.5,117000
+113,2,2009,Wien Innere Stadt,258,Renovierungsbeduerftig,1,19.1,507000
+174,6,1990,Wien Innere Stadt,492,Sanierungsfall,0,10.5,512000
+147,5,2013,Wien Floridsdorf,316,Neuwertig,1,5.9,577000
+66,3,1938,Wien Floridsdorf,241,Sanierungsfall,0,8.8,105000
+141,5,1957,Klagenfurt,598,Gut,1,24.0,256000
+139,4,1932,Klagenfurt,456,Gut,0,3.1,290000
+74,3,1964,Klagenfurt,240,Gut,1,0.4,189000
+148,5,1937,Salzburg Stadt,733,Gut,1,3.5,601000
+103,5,1920,Linz Zentrum,272,Gut,1,4.0,281000
+47,1,1973,Salzburg Stadt,197,Neuwertig,1,8.4,206000
+130,5,2022,Graz Umland,713,Neuwertig,0,0.3,472000
+120,6,1987,Salzburg Stadt,272,Gut,1,14.8,430000
+100,3,1999,Innsbruck,418,Renovierungsbeduerftig,0,7.4,342000
+108,4,2005,Innsbruck,621,Gut,0,8.8,424000
+78,3,2022,Salzburg Stadt,292,Gut,0,4.7,375000
+137,5,1933,Wien Innere Stadt,807,Gut,1,1.2,818000
+108,4,1946,Innsbruck,290,Gut,1,2.5,405000
+117,4,1984,Graz Zentrum,457,Neuwertig,0,0.8,441000
+126,5,2006,Innsbruck,339,Renovierungsbeduerftig,1,7.1,406000
+58,2,2001,Linz Zentrum,71,Neuwertig,1,4.8,221000
+70,3,1996,Klagenfurt,419,Renovierungsbeduerftig,0,5.7,182000
+30,3,1952,Graz Zentrum,71,Renovierungsbeduerftig,1,4.3,81000
+135,6,1958,Land / Dorf,793,Gut,1,15.1,271000
+55,2,1928,Klagenfurt,238,Renovierungsbeduerftig,1,6.6,108000
+116,5,1952,Graz Zentrum,643,Gut,1,18.5,445000
+127,4,1936,Graz Umland,742,Renovierungsbeduerftig,1,0.2,307000
+137,5,2018,Linz Zentrum,538,Renovierungsbeduerftig,0,6.2,391000
+56,3,1929,Innsbruck,336,Renovierungsbeduerftig,1,0.2,216000
+107,5,1958,Salzburg Stadt,523,Gut,0,1.9,451000
+185,6,2013,Klagenfurt,687,Renovierungsbeduerftig,0,7.8,407000
+187,6,2020,Graz Zentrum,812,Sanierungsfall,0,17.1,509000
+154,7,1959,Linz Zentrum,328,Gut,1,9.3,390000
+125,5,1968,Graz Umland,157,Renovierungsbeduerftig,0,30.5,147000
+65,4,1974,Land / Dorf,158,Renovierungsbeduerftig,0,8.1,95000
+142,5,2006,Graz Zentrum,467,Gut,0,13.2,465000
+103,4,2000,Linz Zentrum,236,Sanierungsfall,1,7.4,241000
+135,5,1975,Wien Wieden,495,Gut,0,23.9,450000
+82,4,1959,Klagenfurt,357,Gut,0,15.2,166000
+102,5,1959,Graz Zentrum,443,Neuwertig,0,6.9,446000
+117,3,1988,Graz Zentrum,642,Neuwertig,1,6.5,461000
+121,4,2007,Linz Zentrum,706,Renovierungsbeduerftig,0,2.2,426000
+132,5,1928,Graz Umland,723,Gut,0,4.2,377000
+84,3,2000,Klagenfurt,351,Gut,1,2.3,238000
+50,1,1970,Linz Zentrum,109,Neuwertig,1,1.6,188000
+183,7,1935,Linz Zentrum,1048,Gut,1,5.9,638000
+222,9,1930,Wien Wieden,453,Renovierungsbeduerftig,1,1.1,662000
+130,4,1955,Wien Innere Stadt,250,Renovierungsbeduerftig,1,9.1,484000
+50,2,1946,Graz Zentrum,136,Neuwertig,1,9.7,134000
+75,2,1930,Land / Dorf,296,Gut,1,4.6,123000
+133,4,1950,Land / Dorf,595,Gut,1,0.4,263000
+170,6,2007,Salzburg Stadt,215,Gut,1,13.2,633000
+55,2,1995,Salzburg Stadt,271,Gut,1,0.2,337000
+104,3,1941,Graz Zentrum,212,Gut,0,5.1,287000
+119,4,1990,Wien Wieden,312,Gut,1,0.9,580000
+149,4,1967,Wien Innere Stadt,409,Gut,1,0.4,893000
+95,4,1998,Graz Zentrum,266,Gut,1,4.4,366000
+40,1,1945,Graz Zentrum,194,Gut,0,0.7,141000
+138,4,1926,Wien Wieden,193,Renovierungsbeduerftig,0,14.9,307000
+161,4,1952,Wien Floridsdorf,345,Renovierungsbeduerftig,1,18.3,279000
+106,4,2024,Wien Innere Stadt,139,Gut,1,11.8,589000
+128,3,1978,Salzburg Stadt,632,Renovierungsbeduerftig,0,7.2,480000
+89,3,1925,Land / Dorf,527,Renovierungsbeduerftig,1,0.8,161000
+72,4,2022,Salzburg Stadt,314,Neuwertig,0,18.5,320000
+156,7,2006,Graz Umland,629,Gut,1,1.5,486000
+127,3,1977,Graz Umland,706,Gut,1,2.0,429000
+132,5,1997,Graz Zentrum,320,Renovierungsbeduerftig,1,5.6,381000
+178,6,1939,Wien Wieden,270,Neuwertig,0,3.5,764000
+63,1,1982,Linz Zentrum,230,Gut,0,9.4,199000
+85,3,2015,Linz Zentrum,208,Gut,0,8.1,275000
+117,5,1966,Wien Innere Stadt,394,Gut,1,7.3,640000
+85,4,1924,Graz Umland,288,Sanierungsfall,1,18.4,115000
+145,5,1999,Wien Floridsdorf,396,Gut,1,10.5,354000
+102,4,1996,Wien Wieden,361,Renovierungsbeduerftig,1,1.7,459000
+65,1,1997,Innsbruck,197,Sanierungsfall,0,13.2,194000
+113,3,1988,Linz Zentrum,197,Renovierungsbeduerftig,0,9.6,267000
+118,4,1934,Salzburg Stadt,633,Neuwertig,1,0.5,585000
+152,5,1932,Innsbruck,694,Renovierungsbeduerftig,1,15.6,435000
+128,4,2003,Land / Dorf,179,Neuwertig,0,4.5,279000
+131,5,2009,Klagenfurt,230,Gut,1,6.4,315000
+124,4,1928,Salzburg Stadt,206,Renovierungsbeduerftig,1,0.9,335000
+102,4,1981,Klagenfurt,153,Gut,0,21.3,154000
+78,3,1972,Graz Umland,116,Gut,0,2.5,165000
+123,5,1956,Land / Dorf,240,Gut,1,4.7,204000
+95,3,1987,Innsbruck,501,Renovierungsbeduerftig,0,5.6,388000
+186,7,2015,Salzburg Stadt,963,Renovierungsbeduerftig,0,5.3,873000
+170,7,2006,Land / Dorf,843,Gut,1,1.8,352000
+138,4,1936,Linz Zentrum,573,Renovierungsbeduerftig,1,0.3,324000
+127,4,1968,Innsbruck,593,Neuwertig,0,7.4,580000
+106,5,2018,Wien Floridsdorf,503,Neuwertig,0,0.8,414000
+53,1,1944,Land / Dorf,290,Gut,1,2.8,113000
+100,5,2009,Salzburg Stadt,472,Sanierungsfall,0,10.0,298000
+115,3,1971,Innsbruck,545,Neuwertig,1,4.3,532000
+120,4,1974,Graz Umland,607,Neuwertig,1,1.5,388000
+131,4,1946,Klagenfurt,507,Neuwertig,0,1.8,343000
+151,7,2016,Wien Innere Stadt,336,Renovierungsbeduerftig,1,4.6,702000
+79,2,1975,Wien Wieden,127,Neuwertig,0,7.2,277000
+79,2,1980,Linz Zentrum,254,Gut,1,2.8,265000
+175,6,1968,Innsbruck,287,Sanierungsfall,1,26.1,321000
+145,5,1929,Klagenfurt,292,Neuwertig,0,5.9,311000
+92,3,2001,Graz Umland,121,Gut,0,7.9,203000
+105,4,1954,Salzburg Stadt,277,Gut,1,9.4,394000
+105,1,1945,Linz Zentrum,615,Renovierungsbeduerftig,1,8.1,317000
+111,4,2002,Land / Dorf,335,Gut,0,1.3,249000
+131,5,1940,Salzburg Stadt,309,Gut,0,7.0,425000
+224,9,1991,Graz Umland,703,Neuwertig,0,14.8,505000
+119,5,1969,Land / Dorf,315,Renovierungsbeduerftig,1,11.9,164000
+140,5,2003,Wien Wieden,621,Renovierungsbeduerftig,0,0.5,630000
+34,2,1925,Land / Dorf,144,Neuwertig,0,1.5,67000
+88,2,2001,Wien Wieden,117,Gut,0,0.2,330000
+165,7,1944,Wien Floridsdorf,603,Renovierungsbeduerftig,1,11.5,355000
+128,4,2011,Klagenfurt,176,Neuwertig,1,2.1,384000
+30,1,1957,Innsbruck,134,Gut,1,3.4,120000
+140,5,1920,Land / Dorf,797,Gut,1,13.1,236000
+196,8,1971,Innsbruck,1089,Gut,1,3.2,1025000
+30,1,1925,Salzburg Stadt,66,Gut,0,4.2,85000
+178,8,1948,Graz Zentrum,848,Gut,0,2.0,697000
+30,1,1995,Wien Innere Stadt,150,Neuwertig,0,9.9,222000
+152,6,1978,Wien Wieden,813,Gut,0,9.8,712000
+110,3,1994,Wien Floridsdorf,269,Renovierungsbeduerftig,1,5.5,268000
+30,1,2012,Wien Innere Stadt,101,Gut,0,0.8,192000
+130,5,1969,Linz Zentrum,294,Neuwertig,1,1.8,453000
+162,6,1977,Innsbruck,213,Renovierungsbeduerftig,0,0.8,437000
+126,5,1926,Land / Dorf,550,Neuwertig,1,11.8,216000
+136,4,1950,Graz Umland,445,Renovierungsbeduerftig,0,6.6,250000
+91,4,1996,Klagenfurt,218,Gut,0,7.2,206000
+30,2,1926,Land / Dorf,158,Renovierungsbeduerftig,0,25.3,39000
+141,5,1957,Klagenfurt,505,Neuwertig,1,6.3,295000
+189,5,1934,Graz Umland,1129,Neuwertig,1,0.2,570000
+161,6,2010,Graz Zentrum,806,Gut,1,4.9,665000
+30,1,1978,Land / Dorf,161,Neuwertig,1,5.8,60000
+42,1,1987,Wien Floridsdorf,206,Neuwertig,1,10.0,146000
+72,3,1991,Graz Umland,123,Renovierungsbeduerftig,1,7.8,135000
+38,1,1943,Wien Innere Stadt,57,Renovierungsbeduerftig,0,1.6,151000
+112,4,1925,Innsbruck,626,Neuwertig,0,2.8,448000
+128,4,1961,Salzburg Stadt,239,Renovierungsbeduerftig,0,0.7,403000
+46,3,1939,Wien Innere Stadt,142,Renovierungsbeduerftig,1,0.6,223000
+145,5,1953,Wien Floridsdorf,598,Renovierungsbeduerftig,1,4.5,344000
+137,4,1953,Linz Zentrum,304,Gut,1,3.2,381000
+85,2,2002,Linz Zentrum,194,Gut,1,1.1,330000
+102,4,1953,Klagenfurt,351,Gut,0,2.6,235000
+30,1,1935,Wien Floridsdorf,88,Gut,1,4.7,77000
+95,2,2020,Land / Dorf,423,Sanierungsfall,1,2.1,153000
+110,4,1925,Graz Umland,172,Neuwertig,1,6.4,237000
+118,5,1941,Klagenfurt,418,Gut,0,13.9,231000
+127,4,1956,Wien Floridsdorf,259,Neuwertig,0,22.2,241000
+121,5,1926,Wien Innere Stadt,498,Sanierungsfall,0,0.6,443000
+98,4,2014,Wien Innere Stadt,172,Gut,1,16.3,450000
+123,5,1957,Graz Zentrum,264,Gut,1,1.7,390000
+155,6,2002,Land / Dorf,784,Renovierungsbeduerftig,0,13.4,254000
+106,2,1934,Wien Innere Stadt,247,Sanierungsfall,1,11.5,320000
+124,4,1974,Graz Zentrum,588,Neuwertig,1,13.4,483000
+102,4,1933,Wien Wieden,256,Renovierungsbeduerftig,1,20.3,237000
+81,3,1944,Land / Dorf,189,Renovierungsbeduerftig,1,6.3,101000
+134,5,1962,Salzburg Stadt,353,Neuwertig,1,0.8,628000
+85,4,2010,Innsbruck,461,Renovierungsbeduerftig,1,0.2,409000
+127,5,1952,Innsbruck,395,Gut,1,8.1,408000
+111,5,1999,Salzburg Stadt,263,Gut,0,4.4,422000
+96,4,1929,Innsbruck,362,Gut,0,0.5,387000
+95,3,1946,Wien Innere Stadt,290,Gut,1,2.0,489000
+87,3,1983,Klagenfurt,434,Neuwertig,1,15.4,241000
+36,1,1969,Innsbruck,214,Neuwertig,1,0.2,175000
+127,4,1972,Innsbruck,473,Neuwertig,1,11.7,531000
+120,3,1991,Graz Zentrum,404,Gut,1,3.4,508000
+148,5,1928,Klagenfurt,421,Gut,0,4.8,289000
+86,3,1993,Graz Zentrum,505,Neuwertig,0,3.8,435000
+195,8,2010,Wien Innere Stadt,686,Gut,0,8.6,1176000
+93,4,2000,Land / Dorf,191,Gut,0,11.5,145000
+71,3,1949,Wien Floridsdorf,416,Gut,0,0.9,218000
+65,4,1956,Wien Wieden,378,Sanierungsfall,1,3.9,223000
+32,1,2020,Salzburg Stadt,105,Gut,0,10.2,143000
+179,5,2002,Wien Floridsdorf,514,Renovierungsbeduerftig,1,5.3,509000
+172,6,2017,Klagenfurt,768,Neuwertig,1,6.7,561000
+137,5,2015,Graz Umland,710,Renovierungsbeduerftig,0,5.3,357000
+70,3,1965,Wien Innere Stadt,252,Sanierungsfall,1,3.3,265000
+192,6,1933,Land / Dorf,535,Renovierungsbeduerftig,1,5.5,257000
+94,3,1943,Linz Zentrum,249,Gut,1,2.2,239000
+98,3,1950,Wien Floridsdorf,271,Gut,1,9.0,222000
+175,6,2007,Salzburg Stadt,309,Gut,0,9.7,717000
+140,6,1949,Linz Zentrum,691,Gut,0,1.0,459000
+209,8,1957,Wien Innere Stadt,356,Renovierungsbeduerftig,1,6.1,789000
+121,5,2009,Innsbruck,377,Sanierungsfall,0,1.2,358000
+92,3,1937,Graz Umland,479,Gut,1,7.5,244000
+82,4,1989,Salzburg Stadt,257,Neuwertig,0,2.9,401000
+30,1,1977,Klagenfurt,78,Gut,1,25.7,51000
+97,2,2023,Salzburg Stadt,558,Neuwertig,1,5.0,553000
+162,5,1971,Salzburg Stadt,293,Neuwertig,0,0.2,674000
+137,5,1974,Wien Floridsdorf,746,Gut,0,4.0,465000
+111,5,2009,Wien Floridsdorf,166,Renovierungsbeduerftig,0,9.3,247000
+65,2,2024,Graz Umland,207,Neuwertig,1,1.3,221000
+120,4,1996,Klagenfurt,508,Neuwertig,1,3.8,371000
+156,5,1993,Linz Zentrum,464,Neuwertig,0,0.3,591000
+129,5,2011,Graz Zentrum,486,Renovierungsbeduerftig,1,6.1,408000
+118,4,2022,Innsbruck,257,Gut,0,1.6,542000
+74,2,1997,Klagenfurt,291,Neuwertig,1,0.4,223000
+149,4,1950,Land / Dorf,275,Neuwertig,1,10.2,244000
+30,1,1987,Wien Floridsdorf,151,Gut,1,20.6,74000
+127,5,1944,Innsbruck,508,Gut,1,38.8,342000
+226,8,1972,Linz Zentrum,794,Gut,0,1.4,671000
+42,1,1966,Graz Umland,61,Gut,0,10.0,76000
+99,5,2023,Graz Zentrum,356,Sanierungsfall,1,4.7,344000
+110,3,1978,Wien Wieden,430,Gut,0,1.5,521000
+89,4,2020,Wien Floridsdorf,220,Gut,0,7.0,301000
+157,7,2004,Linz Zentrum,699,Neuwertig,0,9.9,660000
+131,5,2009,Klagenfurt,205,Sanierungsfall,1,8.7,217000
+117,3,1937,Klagenfurt,258,Sanierungsfall,1,1.3,158000
+146,7,2001,Wien Wieden,692,Renovierungsbeduerftig,1,12.3,699000
+111,4,1946,Salzburg Stadt,212,Gut,0,3.3,395000
+253,9,1980,Wien Innere Stadt,602,Neuwertig,0,0.5,1563000
+117,5,1971,Salzburg Stadt,506,Renovierungsbeduerftig,0,0.2,458000
+119,5,1947,Graz Zentrum,559,Renovierungsbeduerftig,1,1.0,369000
+33,2,2023,Graz Umland,48,Neuwertig,0,3.6,98000
+86,3,2011,Innsbruck,155,Gut,1,8.6,327000
+162,6,1980,Graz Umland,541,Gut,1,0.9,454000
+50,1,1921,Klagenfurt,202,Renovierungsbeduerftig,1,16.1,94000
+30,2,1939,Linz Zentrum,101,Gut,1,0.2,82000
+111,4,1943,Land / Dorf,478,Gut,1,7.9,214000
+172,6,2022,Salzburg Stadt,831,Gut,1,17.0,775000
+112,4,1962,Wien Floridsdorf,645,Gut,0,28.5,322000
+95,3,1924,Innsbruck,274,Gut,1,4.7,290000
+30,1,1981,Graz Umland,59,Neuwertig,1,3.9,84000
+130,5,2019,Linz Zentrum,321,Renovierungsbeduerftig,1,9.4,359000
+140,6,1978,Wien Wieden,268,Gut,0,8.6,460000
+30,1,1966,Wien Wieden,93,Gut,1,2.1,149000
+161,6,1938,Linz Zentrum,868,Neuwertig,1,4.3,541000
+144,5,2012,Wien Wieden,413,Neuwertig,1,2.8,809000
+161,6,1931,Land / Dorf,308,Gut,1,8.5,204000
+136,4,2018,Klagenfurt,504,Neuwertig,1,2.3,393000
+139,4,1943,Innsbruck,829,Neuwertig,0,22.6,518000
+133,4,1934,Innsbruck,280,Renovierungsbeduerftig,1,22.2,267000
+149,4,1956,Linz Zentrum,735,Gut,0,0.5,457000
+30,2,1920,Wien Innere Stadt,155,Gut,1,0.8,166000
+42,2,1921,Graz Zentrum,131,Gut,1,8.0,102000
+77,3,1939,Graz Umland,321,Renovierungsbeduerftig,0,0.8,162000
+104,2,1992,Land / Dorf,341,Gut,0,13.1,180000
+127,3,2005,Wien Floridsdorf,312,Renovierungsbeduerftig,1,4.8,259000
+125,4,1946,Graz Umland,406,Sanierungsfall,1,2.6,200000
+160,7,1987,Graz Zentrum,265,Gut,1,1.1,570000
+162,5,1956,Wien Wieden,744,Gut,0,3.6,660000
+71,3,1965,Wien Wieden,368,Renovierungsbeduerftig,1,5.1,310000
+121,4,1955,Graz Zentrum,324,Gut,0,5.0,378000
+72,3,2013,Wien Innere Stadt,282,Gut,0,8.8,409000
+102,5,1973,Wien Innere Stadt,236,Gut,1,1.0,563000
+124,4,1973,Graz Zentrum,225,Gut,0,5.1,398000
+30,1,2010,Wien Floridsdorf,132,Neuwertig,1,0.8,114000
+219,9,1989,Linz Zentrum,404,Gut,0,2.3,664000
+135,5,1935,Wien Innere Stadt,669,Neuwertig,0,2.1,895000
+83,4,1939,Graz Zentrum,208,Gut,1,1.5,234000
+197,6,1955,Graz Umland,1010,Gut,0,1.0,551000
+94,4,1930,Land / Dorf,279,Sanierungsfall,0,0.2,97000
+116,4,1992,Salzburg Stadt,345,Neuwertig,0,11.3,500000
+88,3,1972,Klagenfurt,423,Gut,0,4.0,236000
+184,7,1924,Graz Zentrum,671,Gut,1,0.6,464000
+105,3,1962,Graz Umland,227,Neuwertig,0,1.5,254000
+117,4,2007,Graz Umland,618,Neuwertig,1,4.1,427000
+164,6,2015,Klagenfurt,465,Neuwertig,1,0.2,527000
+136,6,2020,Land / Dorf,230,Neuwertig,1,7.1,286000
+108,4,2016,Land / Dorf,345,Gut,1,0.6,219000
+160,5,1983,Innsbruck,633,Gut,1,10.4,662000
+224,7,2017,Linz Zentrum,925,Gut,1,12.9,771000
+124,3,2020,Linz Zentrum,646,Neuwertig,0,17.8,499000
+115,5,1986,Land / Dorf,437,Neuwertig,1,10.7,253000
+118,3,1963,Wien Floridsdorf,268,Neuwertig,0,1.0,337000
+169,6,2021,Graz Zentrum,415,Gut,1,11.2,656000
+83,3,1963,Klagenfurt,140,Gut,1,4.6,164000
+97,3,1937,Graz Zentrum,459,Gut,0,7.6,342000
+41,2,1931,Wien Floridsdorf,70,Neuwertig,0,0.9,115000
+57,2,1979,Linz Zentrum,234,Neuwertig,0,1.0,238000
+87,1,1923,Graz Zentrum,354,Sanierungsfall,0,3.7,190000
+107,4,1932,Klagenfurt,532,Neuwertig,1,5.8,330000
+190,7,1945,Land / Dorf,296,Neuwertig,0,3.7,315000
+134,6,1975,Graz Zentrum,291,Neuwertig,1,3.4,512000
+69,4,1970,Linz Zentrum,384,Sanierungsfall,1,2.5,193000
+77,2,1973,Land / Dorf,304,Gut,0,1.2,137000
+172,6,1973,Innsbruck,584,Gut,0,18.2,625000
+161,4,2024,Wien Floridsdorf,771,Sanierungsfall,0,2.3,405000
+111,5,1942,Linz Zentrum,614,Neuwertig,1,3.3,449000
+90,4,1969,Salzburg Stadt,222,Sanierungsfall,0,0.8,265000
+161,6,1984,Salzburg Stadt,890,Neuwertig,0,6.1,883000
+65,2,1948,Wien Innere Stadt,112,Gut,1,0.2,293000
+128,6,1939,Wien Floridsdorf,754,Gut,1,4.0,395000
+212,9,1924,Klagenfurt,422,Gut,0,1.1,306000
+119,5,1954,Wien Floridsdorf,295,Sanierungsfall,1,13.0,197000
+75,3,1946,Wien Floridsdorf,125,Neuwertig,1,5.4,212000
+128,4,1940,Graz Zentrum,647,Sanierungsfall,1,4.2,330000
+89,4,1948,Wien Wieden,527,Gut,0,9.6,386000
+47,2,1993,Wien Wieden,123,Gut,1,6.1,205000
+142,5,2006,Graz Zentrum,392,Sanierungsfall,0,5.4,385000
+160,5,1974,Klagenfurt,406,Neuwertig,1,13.8,369000
+96,4,1926,Wien Innere Stadt,187,Sanierungsfall,0,0.2,326000
+93,5,1997,Wien Floridsdorf,463,Gut,1,19.3,274000
+67,2,1935,Wien Innere Stadt,100,Renovierungsbeduerftig,1,3.1,242000
+103,3,1926,Linz Zentrum,602,Neuwertig,1,11.9,332000
+85,3,1979,Wien Floridsdorf,480,Gut,1,2.7,350000
+65,3,1964,Innsbruck,115,Gut,0,3.1,220000
+195,7,1952,Linz Zentrum,730,Gut,0,1.9,703000
+131,6,2021,Innsbruck,782,Neuwertig,1,3.2,746000
+136,5,1929,Salzburg Stadt,720,Neuwertig,0,3.3,677000
+150,6,1925,Graz Umland,695,Renovierungsbeduerftig,0,0.3,315000
+145,7,1981,Klagenfurt,190,Neuwertig,1,1.1,401000
+91,3,1963,Graz Umland,139,Renovierungsbeduerftig,0,0.3,148000
+122,4,2004,Land / Dorf,611,Sanierungsfall,0,11.4,192000
+98,2,1924,Land / Dorf,295,Neuwertig,1,3.0,154000
+130,5,1964,Linz Zentrum,573,Neuwertig,1,2.7,504000
+125,3,1935,Salzburg Stadt,594,Gut,1,13.0,408000
+93,4,1924,Wien Floridsdorf,300,Neuwertig,0,4.4,246000
+50,2,1968,Klagenfurt,94,Gut,1,27.8,87000
+117,4,1997,Salzburg Stadt,358,Gut,1,9.1,515000
+101,4,1936,Land / Dorf,543,Gut,0,0.9,175000
+30,2,2008,Wien Floridsdorf,84,Gut,1,0.2,86000
+133,4,1974,Innsbruck,200,Gut,1,1.1,491000
+153,6,1970,Graz Umland,888,Gut,1,10.8,484000
+224,9,2016,Wien Wieden,1001,Neuwertig,0,6.6,1193000
+92,2,1954,Wien Wieden,349,Gut,1,0.8,473000
+86,4,1941,Linz Zentrum,445,Renovierungsbeduerftig,0,20.7,211000
+60,1,2002,Graz Zentrum,190,Gut,0,2.9,188000
+119,4,1931,Wien Wieden,705,Gut,0,1.6,477000
+119,3,2011,Graz Umland,633,Gut,1,5.4,400000
+73,4,2006,Salzburg Stadt,186,Neuwertig,0,8.5,343000
+102,3,2022,Graz Zentrum,304,Neuwertig,1,2.2,521000
+30,1,1968,Land / Dorf,76,Neuwertig,1,5.6,53000
+152,6,1985,Innsbruck,663,Sanierungsfall,0,5.9,463000
+75,2,2012,Linz Zentrum,320,Neuwertig,1,6.2,315000
+108,3,1933,Land / Dorf,400,Renovierungsbeduerftig,1,1.0,157000
+46,2,1952,Graz Umland,268,Neuwertig,0,2.2,137000
+84,1,1969,Wien Wieden,291,Gut,1,5.3,352000
+97,3,1985,Wien Innere Stadt,481,Gut,1,2.1,650000
+109,3,1991,Land / Dorf,475,Gut,1,0.5,245000
+132,5,2016,Land / Dorf,487,Renovierungsbeduerftig,1,3.4,253000
+175,7,1971,Innsbruck,245,Sanierungsfall,1,12.7,393000
+143,6,1938,Wien Wieden,623,Renovierungsbeduerftig,1,2.6,481000
+153,5,1939,Wien Floridsdorf,656,Neuwertig,0,2.3,402000
+175,4,2004,Wien Innere Stadt,315,Renovierungsbeduerftig,0,0.2,876000
+136,5,1968,Wien Innere Stadt,683,Neuwertig,1,0.6,892000
+108,5,1986,Wien Floridsdorf,372,Sanierungsfall,0,2.6,229000
+155,7,1979,Linz Zentrum,427,Gut,0,1.8,471000
+158,6,2005,Wien Innere Stadt,814,Gut,0,5.2,1009000
+139,4,1942,Land / Dorf,396,Neuwertig,1,12.2,204000
+45,1,1937,Graz Umland,188,Neuwertig,1,10.3,107000
+72,4,1997,Wien Floridsdorf,300,Neuwertig,0,3.4,281000
+98,2,1965,Linz Zentrum,142,Sanierungsfall,0,1.2,176000
+145,4,2005,Innsbruck,468,Renovierungsbeduerftig,0,6.3,514000
+109,5,1933,Graz Zentrum,247,Sanierungsfall,0,1.5,203000
+161,5,1948,Wien Innere Stadt,347,Neuwertig,1,0.7,951000
+169,5,2020,Wien Innere Stadt,734,Gut,0,5.3,1072000
+164,7,2008,Klagenfurt,206,Gut,1,1.5,338000
+164,6,1926,Wien Wieden,960,Gut,0,0.2,763000
+63,2,2005,Salzburg Stadt,195,Gut,0,3.5,297000
+132,4,1926,Graz Zentrum,348,Gut,1,10.6,329000
+83,5,1932,Innsbruck,466,Gut,0,2.5,362000
+36,1,2014,Wien Innere Stadt,127,Neuwertig,0,3.2,239000
+97,5,1933,Klagenfurt,402,Gut,0,0.8,232000
+170,7,1951,Salzburg Stadt,772,Gut,1,0.4,850000
+131,4,1934,Graz Umland,705,Neuwertig,0,1.8,368000
+201,7,1982,Wien Floridsdorf,366,Sanierungsfall,1,1.5,374000
+118,5,1926,Land / Dorf,188,Gut,1,0.8,168000
+220,9,1950,Graz Zentrum,1313,Renovierungsbeduerftig,1,10.8,801000
+118,3,1954,Graz Umland,147,Gut,1,0.7,256000
+111,4,1988,Graz Zentrum,511,Renovierungsbeduerftig,1,6.8,433000
+52,2,1972,Wien Floridsdorf,215,Renovierungsbeduerftig,1,1.5,145000
+160,5,1940,Graz Umland,616,Renovierungsbeduerftig,1,10.5,290000
+87,3,1968,Wien Wieden,433,Gut,1,3.0,408000
+81,2,1968,Wien Innere Stadt,483,Gut,1,3.2,536000
+168,6,1957,Wien Floridsdorf,239,Neuwertig,0,15.1,328000
+162,5,1976,Wien Wieden,672,Gut,1,8.6,705000
+161,5,1954,Graz Umland,747,Neuwertig,0,0.9,448000
+94,3,1955,Klagenfurt,251,Neuwertig,1,6.2,228000
+108,3,2002,Wien Wieden,592,Neuwertig,0,0.5,761000
+107,5,1946,Wien Innere Stadt,363,Gut,0,5.2,541000
+145,6,1954,Wien Wieden,288,Neuwertig,0,2.4,518000
+180,8,1934,Linz Zentrum,954,Gut,0,1.4,545000
+127,4,1993,Wien Floridsdorf,727,Renovierungsbeduerftig,0,1.7,404000
+199,7,1994,Graz Umland,334,Renovierungsbeduerftig,0,2.8,398000
+150,7,1991,Wien Innere Stadt,721,Gut,1,7.8,1089000
+99,3,1937,Graz Zentrum,221,Gut,0,5.2,288000
+147,5,1967,Graz Umland,181,Gut,1,4.1,340000
+187,7,1950,Graz Umland,458,Gut,1,13.7,369000
+200,6,2000,Linz Zentrum,1061,Gut,0,4.7,827000
+163,6,1955,Innsbruck,306,Neuwertig,0,27.9,404000
+111,4,1963,Graz Umland,203,Sanierungsfall,0,0.2,181000
+100,5,1967,Klagenfurt,475,Neuwertig,0,0.5,287000
+136,6,1999,Linz Zentrum,428,Renovierungsbeduerftig,1,7.0,345000
+185,8,1993,Wien Floridsdorf,354,Gut,1,1.8,581000
+130,5,2006,Wien Floridsdorf,300,Neuwertig,1,3.9,508000
+130,4,1964,Graz Zentrum,652,Renovierungsbeduerftig,0,0.4,412000
+112,6,2006,Linz Zentrum,469,Neuwertig,1,1.3,555000
+95,2,2011,Wien Floridsdorf,461,Renovierungsbeduerftig,0,7.8,239000
+103,3,1975,Land / Dorf,172,Gut,1,1.1,162000
+116,5,1991,Graz Umland,394,Neuwertig,1,5.2,349000
+187,8,2015,Klagenfurt,940,Neuwertig,0,10.9,563000
+99,4,2008,Salzburg Stadt,245,Renovierungsbeduerftig,1,6.7,338000
+112,5,1949,Graz Zentrum,225,Gut,1,3.5,336000
+71,1,1995,Wien Floridsdorf,215,Renovierungsbeduerftig,1,0.2,183000
+142,5,1966,Innsbruck,398,Renovierungsbeduerftig,0,9.5,393000
+172,5,1935,Graz Zentrum,360,Gut,1,0.5,502000
+183,7,1959,Wien Floridsdorf,1058,Gut,0,2.3,570000
+119,3,2022,Land / Dorf,419,Renovierungsbeduerftig,0,3.1,214000
+136,4,2020,Graz Umland,560,Sanierungsfall,1,4.5,280000
+103,4,2002,Wien Innere Stadt,183,Neuwertig,0,1.5,592000
+134,6,2023,Graz Umland,553,Gut,0,20.2,368000
+124,4,1980,Graz Umland,479,Neuwertig,1,5.2,421000
+113,4,1999,Klagenfurt,641,Gut,0,8.8,346000
+116,5,1937,Innsbruck,369,Renovierungsbeduerftig,1,19.4,299000
+130,4,1951,Wien Wieden,644,Gut,1,1.5,579000
+97,3,1938,Wien Wieden,258,Gut,0,5.0,339000
+99,4,2018,Salzburg Stadt,394,Gut,1,2.3,548000
+187,7,1984,Wien Innere Stadt,1056,Neuwertig,1,5.7,1125000
+232,9,2017,Graz Zentrum,974,Gut,1,0.3,994000
+56,2,1963,Wien Wieden,258,Renovierungsbeduerftig,1,0.2,246000
+53,1,1962,Wien Innere Stadt,286,Gut,1,3.6,300000
+67,3,1990,Land / Dorf,378,Gut,1,1.4,163000
+105,4,1979,Wien Innere Stadt,231,Renovierungsbeduerftig,0,1.9,478000
+150,5,1959,Wien Innere Stadt,321,Neuwertig,0,0.2,743000
+137,5,1953,Land / Dorf,526,Gut,1,7.9,244000
+118,4,1973,Wien Wieden,705,Neuwertig,1,15.9,579000
+134,5,1927,Klagenfurt,476,Sanierungsfall,1,4.4,210000
+79,2,1939,Wien Innere Stadt,220,Renovierungsbeduerftig,0,5.9,322000
+99,3,1924,Wien Wieden,374,Gut,1,3.4,396000
+109,4,1936,Wien Wieden,164,Neuwertig,0,3.3,407000
+39,3,1940,Innsbruck,80,Neuwertig,0,3.6,140000
+58,3,1927,Salzburg Stadt,111,Gut,1,1.5,171000
+60,1,1925,Graz Umland,80,Gut,0,3.1,105000
+144,6,2006,Wien Floridsdorf,672,Sanierungsfall,1,2.1,353000
+121,5,1939,Wien Innere Stadt,334,Renovierungsbeduerftig,0,8.4,499000
+137,4,1978,Linz Zentrum,275,Gut,1,6.0,423000
+30,1,1930,Wien Floridsdorf,110,Renovierungsbeduerftig,1,4.0,71000
+43,1,2019,Linz Zentrum,118,Sanierungsfall,0,1.0,120000
+140,6,1945,Salzburg Stadt,432,Gut,1,4.4,511000
+30,2,1998,Klagenfurt,81,Gut,1,0.2,76000
+165,5,1987,Graz Umland,201,Sanierungsfall,0,4.3,233000
+30,2,2000,Wien Innere Stadt,135,Neuwertig,1,1.6,199000
+148,4,1986,Wien Floridsdorf,256,Renovierungsbeduerftig,1,1.4,304000
+70,2,1973,Klagenfurt,158,Neuwertig,0,2.2,184000
+157,5,2001,Linz Zentrum,332,Gut,1,1.4,469000
+254,10,2005,Salzburg Stadt,709,Renovierungsbeduerftig,0,1.9,867000
+30,2,1959,Graz Umland,59,Gut,0,2.1,66000
+141,6,2018,Wien Wieden,404,Gut,0,8.1,636000
+30,1,2023,Klagenfurt,71,Gut,1,1.2,89000
+129,5,1995,Innsbruck,193,Neuwertig,1,5.4,542000
+101,4,2017,Land / Dorf,543,Neuwertig,0,10.0,234000
+116,3,1931,Klagenfurt,309,Gut,0,6.8,232000
+69,1,1976,Wien Floridsdorf,114,Gut,0,16.1,161000
+145,6,1988,Wien Floridsdorf,537,Gut,1,4.5,412000
+45,1,2017,Wien Floridsdorf,81,Neuwertig,0,27.8,114000
+166,5,1932,Land / Dorf,815,Renovierungsbeduerftig,0,2.0,245000
+92,3,2004,Linz Zentrum,138,Gut,0,3.7,266000
+47,2,1928,Graz Umland,161,Gut,1,15.8,106000
+182,6,1957,Land / Dorf,1043,Gut,1,0.2,396000
+107,3,1992,Salzburg Stadt,210,Neuwertig,1,0.9,497000
+196,9,1950,Land / Dorf,425,Renovierungsbeduerftig,0,0.2,270000
+165,7,2007,Land / Dorf,674,Gut,1,19.9,332000
+74,2,2017,Wien Innere Stadt,437,Neuwertig,1,5.4,568000
+106,4,1936,Graz Zentrum,324,Sanierungsfall,1,0.2,225000
+115,4,1947,Innsbruck,496,Renovierungsbeduerftig,0,0.4,400000
+179,5,1927,Klagenfurt,346,Renovierungsbeduerftig,0,3.0,233000
+130,5,1994,Wien Wieden,556,Renovierungsbeduerftig,1,5.5,597000
+118,3,2013,Graz Zentrum,285,Sanierungsfall,0,2.2,257000
+101,4,1983,Linz Zentrum,419,Gut,1,5.0,347000
+108,3,1933,Innsbruck,176,Gut,0,5.3,264000
+169,5,1938,Wien Wieden,629,Gut,0,10.1,573000
+110,5,1923,Salzburg Stadt,257,Gut,1,3.6,396000
+92,3,1971,Wien Floridsdorf,411,Neuwertig,0,0.3,352000
+85,3,1995,Wien Floridsdorf,407,Neuwertig,0,0.8,359000
+85,1,1935,Linz Zentrum,448,Gut,1,2.4,244000
+47,1,2009,Graz Umland,280,Renovierungsbeduerftig,0,4.6,119000
+76,3,1946,Salzburg Stadt,259,Renovierungsbeduerftig,1,6.2,250000
+177,6,1974,Graz Zentrum,782,Gut,0,12.7,632000
+101,2,1990,Klagenfurt,130,Neuwertig,1,9.2,223000
+142,5,1976,Wien Innere Stadt,787,Gut,1,1.7,907000
+30,1,1970,Klagenfurt,125,Gut,0,13.6,62000
+136,6,1955,Wien Innere Stadt,438,Sanierungsfall,1,15.5,525000
+103,3,1965,Innsbruck,338,Renovierungsbeduerftig,1,0.6,327000
+88,1,1945,Graz Zentrum,426,Sanierungsfall,1,7.9,223000
+118,3,1950,Graz Zentrum,614,Renovierungsbeduerftig,0,1.0,376000
+88,2,1999,Wien Innere Stadt,447,Sanierungsfall,1,14.2,435000
+30,2,2012,Innsbruck,110,Gut,1,3.2,127000
+152,3,2009,Wien Wieden,453,Neuwertig,1,2.6,908000
+121,4,1954,Salzburg Stadt,694,Neuwertig,1,1.5,559000
+96,5,1953,Innsbruck,407,Gut,1,4.4,412000
+67,2,1926,Klagenfurt,255,Gut,1,3.3,124000
+44,2,1948,Innsbruck,179,Neuwertig,1,3.8,184000
+120,3,1981,Graz Zentrum,507,Sanierungsfall,1,10.3,350000
+183,5,1948,Innsbruck,846,Neuwertig,1,0.9,853000
+119,5,1997,Klagenfurt,459,Sanierungsfall,0,1.9,235000
+48,2,1925,Graz Zentrum,259,Renovierungsbeduerftig,1,3.5,133000
+120,4,1963,Wien Wieden,639,Gut,0,4.2,538000
+108,3,1949,Klagenfurt,359,Gut,1,1.5,272000
+149,5,1971,Wien Wieden,299,Gut,1,3.0,630000
+137,4,1922,Linz Zentrum,544,Gut,1,8.1,398000
+30,2,1963,Wien Floridsdorf,125,Neuwertig,0,40.0,72000
+135,7,2002,Wien Wieden,501,Sanierungsfall,1,0.2,488000
+65,3,2009,Innsbruck,356,Gut,0,18.8,290000
+46,1,1946,Wien Wieden,76,Gut,1,1.9,170000
+102,2,1965,Salzburg Stadt,263,Renovierungsbeduerftig,1,3.8,323000
+128,3,1992,Salzburg Stadt,686,Gut,1,6.8,550000
+36,3,1968,Wien Innere Stadt,206,Gut,0,8.8,238000
+142,4,1977,Wien Wieden,461,Gut,1,36.7,466000
+144,5,1955,Innsbruck,306,Neuwertig,1,17.4,445000
+112,5,2007,Linz Zentrum,360,Gut,1,0.9,457000
+71,4,1986,Wien Wieden,241,Gut,1,1.1,352000
+66,2,2020,Land / Dorf,244,Gut,1,5.5,148000
+156,5,2001,Wien Floridsdorf,393,Neuwertig,0,1.2,576000
+42,2,1958,Wien Innere Stadt,113,Gut,0,8.2,213000
+158,5,1954,Land / Dorf,687,Gut,1,18.9,265000
+103,3,1929,Wien Innere Stadt,431,Gut,1,1.3,534000
+106,4,1985,Linz Zentrum,464,Neuwertig,0,0.9,492000
+33,1,1998,Land / Dorf,99,Neuwertig,1,2.7,71000
+103,5,1957,Linz Zentrum,290,Gut,0,6.7,308000
+138,5,1922,Linz Zentrum,398,Neuwertig,0,19.9,325000
+50,3,2006,Graz Zentrum,288,Gut,1,1.5,239000
+132,4,1943,Wien Wieden,409,Sanierungsfall,1,4.3,403000
+114,4,1981,Linz Zentrum,468,Gut,1,12.4,358000
+81,2,1925,Klagenfurt,300,Sanierungsfall,0,6.6,124000
+148,6,1926,Wien Innere Stadt,800,Neuwertig,1,10.7,875000
+30,2,2014,Klagenfurt,89,Neuwertig,1,5.5,86000
+126,5,1990,Graz Umland,414,Renovierungsbeduerftig,1,0.7,327000
+183,8,1920,Linz Zentrum,960,Renovierungsbeduerftig,0,6.4,505000
+175,7,1930,Wien Wieden,345,Renovierungsbeduerftig,1,1.2,499000
+128,6,1971,Salzburg Stadt,519,Neuwertig,0,17.4,578000
+96,4,1991,Wien Wieden,299,Renovierungsbeduerftig,1,4.9,350000
+81,4,1964,Wien Floridsdorf,480,Gut,1,1.1,283000
+96,2,2011,Innsbruck,448,Gut,0,8.6,407000
+134,6,1988,Wien Innere Stadt,168,Neuwertig,0,8.7,771000
+74,2,1984,Graz Umland,387,Sanierungsfall,1,8.8,150000
+144,5,1950,Linz Zentrum,659,Neuwertig,1,6.5,538000
+206,8,1991,Wien Wieden,802,Renovierungsbeduerftig,0,9.1,834000
+107,5,2011,Wien Floridsdorf,250,Gut,0,10.5,298000
+50,1,1925,Graz Zentrum,96,Renovierungsbeduerftig,1,9.2,118000
+49,1,1997,Salzburg Stadt,207,Renovierungsbeduerftig,0,10.7,170000
+145,5,2012,Land / Dorf,480,Renovierungsbeduerftig,1,0.5,238000
+107,4,1965,Klagenfurt,571,Neuwertig,1,0.6,350000
+149,6,2000,Wien Wieden,366,Neuwertig,0,13.7,557000
+86,6,1957,Wien Innere Stadt,366,Gut,1,8.5,540000
+147,6,1940,Wien Innere Stadt,352,Gut,1,8.6,668000
+103,3,2005,Linz Zentrum,438,Neuwertig,1,3.5,385000
+77,2,1952,Wien Wieden,110,Neuwertig,1,0.9,297000
+92,3,1999,Wien Floridsdorf,283,Gut,0,12.1,226000
+56,1,1953,Klagenfurt,114,Neuwertig,0,7.8,123000
+200,8,1961,Klagenfurt,822,Neuwertig,1,11.8,455000
+106,4,1991,Klagenfurt,288,Sanierungsfall,1,13.4,172000
+139,5,1955,Wien Floridsdorf,682,Gut,0,3.1,414000
+86,5,2004,Salzburg Stadt,151,Sanierungsfall,0,21.1,186000
+63,2,1924,Salzburg Stadt,244,Sanierungsfall,1,1.9,178000
+99,3,1921,Wien Wieden,401,Neuwertig,0,3.2,437000
+160,6,1928,Linz Zentrum,209,Renovierungsbeduerftig,1,9.0,317000
+87,4,1946,Linz Zentrum,119,Gut,1,6.4,205000
+71,4,1925,Graz Zentrum,190,Gut,0,1.0,200000
+117,5,1959,Innsbruck,482,Neuwertig,1,0.9,503000
+132,6,1922,Salzburg Stadt,768,Neuwertig,0,9.0,575000
+184,6,1999,Linz Zentrum,301,Neuwertig,1,3.5,618000
+126,5,1936,Innsbruck,576,Gut,1,4.4,458000
+139,6,2022,Innsbruck,629,Sanierungsfall,1,0.5,483000
+142,6,2009,Linz Zentrum,627,Gut,1,18.3,489000
+58,1,1992,Wien Floridsdorf,213,Renovierungsbeduerftig,1,0.5,162000
+67,2,2003,Innsbruck,391,Sanierungsfall,1,1.1,260000
+61,3,2001,Innsbruck,220,Gut,1,0.6,274000
+50,1,2008,Land / Dorf,261,Neuwertig,0,1.1,123000
+146,6,1978,Wien Wieden,359,Renovierungsbeduerftig,1,0.8,550000
+123,5,1985,Graz Umland,624,Gut,1,1.4,348000
+114,4,1969,Land / Dorf,682,Neuwertig,0,6.2,275000
+30,1,1985,Linz Zentrum,167,Gut,1,2.2,115000
+202,6,1960,Land / Dorf,537,Sanierungsfall,1,2.7,247000
+70,2,1933,Wien Innere Stadt,368,Gut,1,0.2,414000
+202,7,2017,Wien Innere Stadt,335,Gut,0,6.2,1260000
+45,1,1993,Innsbruck,200,Neuwertig,1,14.6,206000
+73,2,1994,Graz Zentrum,207,Neuwertig,1,8.5,285000
+30,1,1949,Linz Zentrum,131,Neuwertig,0,1.9,100000
+126,4,2000,Graz Umland,401,Renovierungsbeduerftig,1,5.4,307000
+60,4,1974,Graz Umland,75,Renovierungsbeduerftig,1,8.2,104000
+62,2,1928,Land / Dorf,143,Neuwertig,0,7.5,84000
+48,2,2020,Wien Innere Stadt,67,Gut,1,9.9,258000
+145,5,2024,Innsbruck,471,Neuwertig,0,0.4,757000
+142,5,2011,Klagenfurt,743,Neuwertig,1,9.9,423000
+192,5,1969,Salzburg Stadt,911,Gut,1,3.8,852000
+79,2,1944,Graz Zentrum,394,Gut,1,1.5,284000
+120,3,1921,Wien Wieden,609,Gut,1,8.9,479000
+52,2,1997,Salzburg Stadt,155,Gut,0,5.7,241000
+95,4,2013,Graz Umland,345,Gut,0,28.3,186000
+87,2,1930,Wien Wieden,317,Neuwertig,1,3.9,436000
+131,4,1991,Graz Zentrum,228,Neuwertig,0,20.1,390000
+156,4,1922,Land / Dorf,635,Sanierungsfall,0,2.5,196000
+155,5,2001,Wien Floridsdorf,722,Renovierungsbeduerftig,0,0.4,469000
+72,3,1922,Wien Wieden,298,Sanierungsfall,1,13.1,169000
+155,5,2022,Salzburg Stadt,741,Sanierungsfall,1,10.0,509000
+108,4,1937,Wien Wieden,191,Gut,0,18.3,294000
+95,5,1962,Land / Dorf,461,Sanierungsfall,0,4.5,149000
+78,3,1992,Klagenfurt,172,Gut,0,7.2,156000
+85,2,2008,Land / Dorf,460,Neuwertig,0,0.3,208000
+188,7,1958,Land / Dorf,447,Neuwertig,0,23.1,278000
+124,4,2022,Wien Floridsdorf,442,Neuwertig,1,0.4,522000
+118,5,1921,Wien Floridsdorf,418,Neuwertig,1,7.1,331000
+98,4,1969,Graz Zentrum,244,Gut,0,0.7,297000
+220,7,2023,Graz Umland,646,Renovierungsbeduerftig,1,22.3,381000
+169,6,1948,Klagenfurt,353,Renovierungsbeduerftig,1,17.1,259000
+78,3,1976,Innsbruck,307,Gut,0,0.8,359000
+98,4,1966,Salzburg Stadt,547,Neuwertig,0,0.8,497000
+100,4,1961,Klagenfurt,272,Renovierungsbeduerftig,1,1.7,175000
+117,5,2000,Salzburg Stadt,426,Gut,0,16.1,453000
+78,3,1974,Graz Zentrum,416,Neuwertig,1,1.7,363000
+130,5,1994,Graz Umland,438,Gut,1,5.4,348000
+175,6,1974,Linz Zentrum,908,Gut,1,5.7,700000
+51,1,2024,Wien Innere Stadt,170,Gut,0,0.2,364000
+59,1,1969,Innsbruck,195,Renovierungsbeduerftig,0,1.1,193000
+88,3,2003,Salzburg Stadt,172,Renovierungsbeduerftig,1,4.9,256000
+90,3,1984,Innsbruck,162,Gut,1,1.7,319000
+200,7,2004,Linz Zentrum,827,Neuwertig,0,1.5,794000
+155,4,2012,Innsbruck,802,Renovierungsbeduerftig,1,0.2,625000
+152,5,1943,Land / Dorf,281,Gut,0,2.0,231000
+98,4,1951,Linz Zentrum,546,Neuwertig,1,2.7,388000
+97,3,1951,Graz Umland,283,Gut,1,0.2,201000
+45,2,1971,Wien Wieden,146,Gut,1,5.0,210000
+145,5,1971,Innsbruck,797,Gut,1,3.6,649000
+132,5,1920,Land / Dorf,726,Neuwertig,1,0.9,280000
+168,6,2014,Salzburg Stadt,625,Gut,1,6.1,850000
+101,4,2010,Klagenfurt,255,Neuwertig,0,9.1,255000
+104,4,1983,Klagenfurt,211,Neuwertig,1,4.4,297000
+118,4,1952,Innsbruck,295,Neuwertig,0,1.2,446000
+150,5,2006,Linz Zentrum,742,Sanierungsfall,0,6.1,460000
+44,2,1948,Wien Innere Stadt,121,Gut,1,6.3,200000
+143,4,1952,Wien Innere Stadt,648,Gut,0,0.6,910000
+109,4,2024,Wien Floridsdorf,233,Gut,0,1.0,328000
+62,2,2017,Graz Umland,217,Renovierungsbeduerftig,1,0.2,193000
+30,1,1981,Innsbruck,87,Gut,0,0.9,108000
+104,3,1937,Graz Umland,376,Sanierungsfall,1,1.3,191000
+175,5,1932,Wien Innere Stadt,689,Gut,0,3.3,846000
+185,7,2021,Wien Floridsdorf,1102,Neuwertig,1,19.0,742000
+126,5,1947,Land / Dorf,695,Gut,1,1.5,258000
+198,6,1991,Land / Dorf,899,Gut,0,4.5,375000
+108,4,1957,Graz Zentrum,209,Renovierungsbeduerftig,1,9.2,198000
+153,6,1972,Klagenfurt,859,Renovierungsbeduerftig,0,0.2,448000
+90,4,2023,Innsbruck,494,Gut,0,11.5,424000
+87,3,1982,Land / Dorf,475,Sanierungsfall,0,2.0,108000
+80,2,1965,Klagenfurt,280,Gut,0,5.1,187000
+30,1,1963,Salzburg Stadt,61,Gut,0,12.6,103000
+168,6,1944,Graz Zentrum,810,Gut,1,1.2,572000
+81,3,1978,Salzburg Stadt,248,Neuwertig,1,2.5,364000
+74,2,1979,Graz Zentrum,211,Renovierungsbeduerftig,1,0.4,222000
+57,1,1929,Graz Zentrum,175,Neuwertig,1,6.3,198000
+101,4,1962,Salzburg Stadt,392,Gut,0,4.4,414000
+189,7,1987,Linz Zentrum,529,Gut,0,4.4,670000
+204,7,1925,Linz Zentrum,920,Neuwertig,0,3.7,711000
+35,1,2022,Graz Zentrum,151,Neuwertig,1,0.9,170000
+94,5,2010,Graz Umland,342,Gut,1,1.2,252000
+63,2,1986,Wien Innere Stadt,92,Neuwertig,0,9.9,329000
+154,7,1921,Salzburg Stadt,877,Gut,0,4.5,650000
+123,4,1974,Linz Zentrum,391,Gut,0,11.0,359000
+81,4,2014,Land / Dorf,272,Neuwertig,1,2.7,210000
+113,5,1922,Linz Zentrum,383,Neuwertig,1,14.0,331000
+89,3,2003,Graz Umland,263,Renovierungsbeduerftig,1,4.2,214000
+183,8,2008,Wien Innere Stadt,812,Sanierungsfall,1,2.8,881000
+135,5,1927,Wien Wieden,171,Neuwertig,0,2.6,495000
+140,4,1944,Graz Zentrum,755,Sanierungsfall,0,6.3,435000
+30,1,1995,Graz Zentrum,51,Gut,1,0.2,93000
+107,5,2015,Graz Zentrum,642,Gut,1,6.3,509000
+204,8,2000,Graz Zentrum,860,Renovierungsbeduerftig,0,0.4,809000
+170,5,1975,Innsbruck,258,Renovierungsbeduerftig,0,7.6,406000
+30,1,1983,Wien Wieden,117,Renovierungsbeduerftig,0,18.4,111000
+96,4,1975,Graz Zentrum,268,Gut,0,2.3,354000
+56,2,1980,Wien Wieden,323,Gut,0,4.0,255000
+187,9,2000,Graz Zentrum,903,Gut,0,15.0,735000
+121,5,1925,Salzburg Stadt,440,Neuwertig,1,1.0,489000
+75,3,1941,Wien Innere Stadt,245,Gut,1,23.0,309000
+112,5,1926,Graz Zentrum,670,Neuwertig,1,12.6,400000
+30,1,2003,Wien Innere Stadt,132,Gut,1,2.3,224000
+61,3,1996,Land / Dorf,224,Neuwertig,1,4.5,141000
+112,3,1925,Innsbruck,348,Neuwertig,1,4.2,385000
+148,5,1931,Wien Floridsdorf,408,Gut,0,11.2,314000
+30,2,1947,Wien Wieden,138,Gut,0,3.3,128000
+93,5,1945,Wien Innere Stadt,374,Gut,0,5.7,446000
+155,5,1974,Graz Umland,817,Neuwertig,1,0.8,491000
+45,1,1972,Innsbruck,174,Gut,0,7.1,173000
+120,5,1957,Linz Zentrum,479,Gut,0,1.9,397000
+113,4,1937,Klagenfurt,395,Renovierungsbeduerftig,1,4.0,229000
+187,6,1988,Graz Zentrum,909,Gut,1,4.8,763000
+100,4,2002,Wien Floridsdorf,319,Gut,1,0.2,324000
+102,3,1987,Graz Umland,540,Gut,1,1.7,288000
+148,4,2004,Wien Floridsdorf,410,Sanierungsfall,1,13.2,298000
+50,1,2015,Land / Dorf,226,Renovierungsbeduerftig,1,3.0,97000
+100,4,2008,Wien Wieden,549,Gut,0,4.9,541000
+89,2,1988,Graz Umland,435,Gut,1,0.5,276000
+104,3,1925,Linz Zentrum,296,Neuwertig,1,25.5,248000
+148,4,1955,Wien Innere Stadt,679,Sanierungsfall,0,17.5,564000
+135,6,1964,Graz Umland,296,Gut,1,4.1,309000
+76,4,1994,Graz Umland,112,Gut,1,0.2,183000
+116,3,2008,Wien Floridsdorf,580,Sanierungsfall,1,10.6,274000
+177,7,1987,Wien Wieden,899,Renovierungsbeduerftig,1,3.0,853000
+73,2,1958,Wien Innere Stadt,96,Neuwertig,0,1.8,365000
+117,4,2002,Wien Innere Stadt,673,Neuwertig,0,4.3,798000
+101,5,1993,Graz Umland,337,Neuwertig,0,17.7,285000
+107,3,2003,Wien Innere Stadt,593,Gut,1,2.5,706000
+37,1,1981,Land / Dorf,184,Neuwertig,1,1.3,90000
+173,5,1987,Wien Floridsdorf,956,Sanierungsfall,1,12.3,439000
+75,4,1956,Salzburg Stadt,390,Sanierungsfall,1,4.1,251000
+156,3,1961,Salzburg Stadt,917,Gut,1,2.7,589000
+82,3,1949,Graz Umland,346,Gut,0,4.1,207000
+82,3,1946,Klagenfurt,188,Gut,0,2.4,183000
+165,5,1988,Wien Wieden,507,Neuwertig,1,3.6,903000
+155,6,1960,Wien Floridsdorf,745,Renovierungsbeduerftig,1,8.3,336000
+119,5,1934,Wien Floridsdorf,232,Neuwertig,0,1.3,363000
+144,4,1923,Wien Wieden,816,Neuwertig,1,2.4,624000
+97,5,2010,Wien Floridsdorf,212,Gut,1,8.4,266000
+110,3,1965,Graz Zentrum,595,Neuwertig,0,2.8,492000
+80,4,1980,Innsbruck,282,Gut,1,8.0,327000
+151,6,2015,Graz Zentrum,790,Renovierungsbeduerftig,1,0.8,597000
+79,2,1931,Klagenfurt,458,Renovierungsbeduerftig,1,4.2,164000
+177,6,2018,Innsbruck,571,Gut,0,0.4,879000
+96,3,1993,Land / Dorf,436,Renovierungsbeduerftig,0,4.5,171000
+111,4,1987,Wien Wieden,254,Gut,0,0.4,426000
+144,4,1965,Land / Dorf,726,Renovierungsbeduerftig,1,3.0,281000
+111,4,1994,Salzburg Stadt,570,Gut,1,6.5,551000
+97,3,1941,Land / Dorf,254,Neuwertig,1,4.2,188000
+109,3,1951,Graz Zentrum,143,Sanierungsfall,1,6.2,204000
+150,5,2020,Land / Dorf,490,Gut,0,3.4,379000
+80,2,1948,Linz Zentrum,161,Neuwertig,1,0.4,244000
+104,3,1995,Wien Innere Stadt,533,Neuwertig,0,16.2,670000
+110,4,2017,Graz Umland,270,Gut,0,0.3,327000
+149,5,1982,Wien Wieden,854,Gut,1,4.1,770000
+106,5,1951,Land / Dorf,622,Gut,1,9.8,225000
+191,5,2009,Graz Zentrum,1062,Renovierungsbeduerftig,1,1.0,566000
+103,4,2006,Wien Floridsdorf,420,Gut,1,12.2,326000
+99,4,1977,Linz Zentrum,246,Gut,0,1.8,303000
+102,4,1932,Graz Umland,518,Gut,0,0.3,256000
+51,2,1966,Wien Innere Stadt,233,Renovierungsbeduerftig,0,0.2,246000
+63,2,1965,Klagenfurt,371,Neuwertig,1,0.8,212000
+86,3,1939,Klagenfurt,259,Neuwertig,1,9.2,184000
+161,5,1962,Innsbruck,239,Gut,0,3.6,520000
+109,4,1936,Salzburg Stadt,653,Gut,1,4.3,479000
+88,2,1992,Graz Umland,460,Renovierungsbeduerftig,1,3.5,239000
+165,7,1965,Linz Zentrum,373,Gut,1,4.6,540000
+180,6,1996,Linz Zentrum,843,Renovierungsbeduerftig,0,0.9,589000
+166,6,1967,Wien Wieden,200,Gut,0,1.2,661000
+72,2,1994,Wien Innere Stadt,279,Neuwertig,1,9.9,478000
+88,3,1996,Wien Floridsdorf,259,Neuwertig,1,1.5,304000
+192,8,1936,Graz Umland,582,Neuwertig,0,1.0,469000
+121,7,1966,Wien Wieden,287,Gut,0,9.4,450000
+98,4,1998,Wien Wieden,247,Gut,1,7.4,456000
+142,5,1982,Klagenfurt,480,Gut,1,9.2,342000
+155,6,1943,Graz Zentrum,371,Gut,0,0.5,431000
+84,4,2007,Linz Zentrum,289,Gut,1,0.7,313000
+120,4,1940,Linz Zentrum,477,Gut,1,5.2,315000
+152,4,2024,Innsbruck,701,Gut,0,3.9,709000
+58,2,1994,Innsbruck,258,Gut,0,2.6,256000
+111,5,1953,Wien Floridsdorf,262,Gut,1,6.2,324000
+60,1,1940,Klagenfurt,83,Gut,1,12.5,110000
+66,2,2014,Graz Zentrum,343,Gut,0,6.3,255000
+85,3,1974,Klagenfurt,458,Gut,1,16.4,214000
+131,5,2004,Graz Umland,773,Gut,1,1.7,446000
+96,5,2007,Wien Wieden,557,Gut,1,1.3,556000
+81,2,1927,Innsbruck,344,Gut,0,0.9,283000
+112,6,1991,Wien Innere Stadt,615,Neuwertig,0,8.8,775000
+58,1,1955,Innsbruck,194,Gut,0,13.4,216000
+129,3,2015,Wien Innere Stadt,642,Renovierungsbeduerftig,1,6.3,732000
+161,6,1942,Wien Floridsdorf,931,Neuwertig,1,0.4,590000
+106,3,1923,Salzburg Stadt,532,Renovierungsbeduerftig,1,1.5,296000
+101,4,1989,Land / Dorf,323,Neuwertig,0,0.2,241000
+127,4,1977,Graz Umland,383,Gut,1,21.1,292000
+30,1,1978,Wien Wieden,78,Gut,1,2.4,121000
+134,4,1947,Wien Floridsdorf,397,Neuwertig,1,0.6,390000
+250,9,1971,Klagenfurt,1285,Sanierungsfall,0,5.8,499000
+104,3,2021,Innsbruck,475,Gut,1,1.5,517000
+105,5,2000,Wien Wieden,252,Sanierungsfall,0,16.9,291000
+143,5,2023,Graz Zentrum,660,Gut,0,5.8,587000
+184,6,1954,Wien Floridsdorf,556,Renovierungsbeduerftig,1,6.5,473000
+154,4,2011,Wien Wieden,597,Sanierungsfall,0,4.5,511000
+30,1,1960,Klagenfurt,89,Gut,0,0.9,83000
+135,4,2018,Salzburg Stadt,500,Neuwertig,1,0.5,841000
+226,7,2010,Wien Wieden,1063,Gut,0,3.0,1271000
+138,5,1937,Salzburg Stadt,650,Gut,1,14.9,468000
+58,1,2022,Graz Umland,279,Sanierungsfall,1,0.2,148000
+123,6,1983,Wien Innere Stadt,378,Gut,1,22.6,612000
+52,2,2001,Graz Umland,235,Gut,0,5.3,125000
+165,6,1980,Wien Wieden,387,Neuwertig,1,1.6,724000
+67,2,1942,Wien Floridsdorf,234,Gut,1,6.8,181000
+113,5,2023,Klagenfurt,452,Sanierungsfall,0,1.9,231000
+71,3,1931,Innsbruck,319,Neuwertig,1,0.6,285000
+85,2,2004,Wien Wieden,474,Renovierungsbeduerftig,1,2.9,445000
+177,6,1941,Klagenfurt,471,Sanierungsfall,0,1.6,236000
+115,3,2002,Linz Zentrum,605,Neuwertig,0,17.4,412000
+85,2,1964,Klagenfurt,229,Neuwertig,1,1.8,207000
+58,1,1944,Innsbruck,223,Gut,1,1.9,225000
+30,1,1944,Graz Zentrum,155,Gut,1,2.3,95000
+54,2,1953,Linz Zentrum,252,Neuwertig,0,5.8,182000
+115,5,2014,Linz Zentrum,614,Renovierungsbeduerftig,0,5.0,340000
+154,5,2000,Innsbruck,787,Gut,1,13.0,651000
+85,3,1990,Wien Floridsdorf,215,Sanierungsfall,1,7.2,178000
+181,6,1986,Graz Zentrum,1080,Renovierungsbeduerftig,0,0.5,711000
+78,2,1963,Wien Floridsdorf,444,Renovierungsbeduerftig,1,15.2,194000
+99,4,2014,Wien Floridsdorf,323,Gut,0,0.4,350000
+61,2,1948,Wien Wieden,87,Gut,0,0.9,211000
+155,5,2019,Wien Innere Stadt,412,Gut,1,0.9,1113000
+204,7,1959,Land / Dorf,1064,Neuwertig,0,11.1,414000
+31,1,1955,Wien Innere Stadt,179,Gut,1,9.9,141000
+94,3,1969,Klagenfurt,488,Neuwertig,0,8.4,280000
+167,6,1998,Wien Innere Stadt,518,Gut,1,22.2,796000
+45,1,1994,Innsbruck,66,Neuwertig,0,0.8,184000
+136,5,2000,Graz Zentrum,501,Gut,1,0.2,568000
+165,5,1929,Linz Zentrum,496,Neuwertig,1,0.5,452000
+114,3,1936,Wien Floridsdorf,204,Gut,0,1.5,260000
+135,5,2009,Graz Umland,231,Renovierungsbeduerftig,0,5.9,286000
+189,7,2022,Graz Umland,366,Neuwertig,1,6.6,589000
+198,7,1933,Linz Zentrum,433,Renovierungsbeduerftig,0,0.2,407000
+107,3,2014,Graz Zentrum,516,Renovierungsbeduerftig,1,9.2,406000
+86,3,1947,Linz Zentrum,261,Gut,1,7.7,221000
+69,3,2022,Klagenfurt,228,Gut,1,1.7,191000
+154,4,2024,Graz Umland,627,Gut,0,14.5,411000
+48,2,1986,Graz Zentrum,279,Neuwertig,0,9.3,214000
+99,2,1939,Wien Wieden,478,Gut,0,1.9,417000
+115,3,2002,Graz Zentrum,494,Neuwertig,0,0.4,571000
+87,3,1930,Wien Wieden,415,Renovierungsbeduerftig,0,3.2,322000
+123,6,1955,Wien Wieden,572,Sanierungsfall,1,4.6,419000
+225,9,1987,Land / Dorf,1015,Renovierungsbeduerftig,0,0.7,421000
+105,4,1927,Wien Innere Stadt,376,Gut,0,3.0,536000
+90,3,1961,Graz Umland,353,Gut,0,10.5,215000
+156,4,2003,Klagenfurt,533,Sanierungsfall,0,4.2,241000
+121,4,1929,Land / Dorf,375,Neuwertig,1,9.9,218000
+175,6,1958,Wien Wieden,437,Neuwertig,0,2.2,779000
+117,4,1920,Wien Wieden,340,Gut,1,10.7,410000
+99,4,1989,Graz Zentrum,322,Gut,1,2.2,361000
+30,1,1928,Linz Zentrum,119,Gut,0,10.2,68000
+37,2,1949,Land / Dorf,133,Neuwertig,1,5.1,59000
+30,1,1974,Wien Floridsdorf,52,Gut,0,0.6,74000
+127,5,1942,Wien Wieden,360,Gut,0,2.6,503000
+49,1,1944,Wien Floridsdorf,147,Neuwertig,1,8.9,150000
+167,6,2007,Klagenfurt,767,Neuwertig,1,1.5,568000
+111,4,2001,Wien Innere Stadt,311,Gut,0,9.2,560000
+99,3,1928,Graz Zentrum,123,Renovierungsbeduerftig,1,0.6,197000
+72,3,2010,Wien Wieden,116,Gut,0,0.6,362000
+138,5,1969,Wien Wieden,495,Gut,1,3.4,557000
+74,2,1935,Land / Dorf,156,Renovierungsbeduerftig,1,5.9,106000
+66,2,2015,Wien Innere Stadt,236,Gut,0,10.1,453000
+163,6,1955,Graz Zentrum,645,Renovierungsbeduerftig,1,7.6,546000
+126,4,1954,Land / Dorf,716,Gut,1,6.9,262000
+99,4,1935,Salzburg Stadt,430,Gut,0,6.3,364000
+139,5,2013,Wien Innere Stadt,188,Neuwertig,1,1.9,947000
+110,3,1950,Graz Umland,333,Neuwertig,1,10.1,285000
+127,6,1982,Land / Dorf,636,Sanierungsfall,0,2.4,190000
+73,3,1945,Graz Umland,179,Renovierungsbeduerftig,1,3.7,122000
+203,7,2014,Linz Zentrum,1145,Sanierungsfall,1,9.4,581000
+84,3,2002,Linz Zentrum,314,Sanierungsfall,1,1.2,207000
+180,6,1972,Salzburg Stadt,296,Neuwertig,0,2.4,813000
+102,3,1956,Wien Wieden,241,Renovierungsbeduerftig,1,2.0,323000
+146,5,1988,Klagenfurt,810,Gut,1,36.7,319000
+143,4,1972,Land / Dorf,852,Renovierungsbeduerftig,1,7.4,287000
+162,6,2018,Wien Wieden,865,Neuwertig,0,1.9,1125000
+72,2,1990,Klagenfurt,197,Gut,1,1.2,186000
+158,5,1922,Klagenfurt,773,Renovierungsbeduerftig,1,1.5,327000
+193,6,2006,Innsbruck,437,Renovierungsbeduerftig,0,9.0,546000
+98,6,1940,Graz Zentrum,298,Gut,0,2.6,325000
+112,3,1951,Graz Umland,509,Gut,1,1.4,324000
+86,1,1965,Klagenfurt,503,Gut,1,10.1,190000
+94,2,1941,Wien Wieden,311,Sanierungsfall,1,4.0,302000
+187,7,2018,Klagenfurt,669,Gut,0,8.5,465000
+65,3,2022,Land / Dorf,147,Gut,1,9.3,133000
+68,2,1936,Salzburg Stadt,213,Gut,0,4.0,240000
+182,8,1953,Graz Zentrum,273,Gut,1,11.3,481000
+138,6,1958,Linz Zentrum,734,Gut,0,1.7,477000
+205,7,1990,Wien Innere Stadt,269,Gut,0,0.2,993000
+90,3,1982,Land / Dorf,403,Renovierungsbeduerftig,1,2.6,170000
+116,4,1991,Graz Zentrum,291,Sanierungsfall,1,3.0,276000
+80,4,1923,Wien Innere Stadt,279,Sanierungsfall,0,6.0,241000
+116,4,1973,Innsbruck,296,Gut,0,4.4,381000
+30,1,1942,Salzburg Stadt,94,Gut,1,12.7,91000
+141,5,1943,Salzburg Stadt,539,Renovierungsbeduerftig,1,15.5,407000
+125,6,2001,Wien Innere Stadt,535,Renovierungsbeduerftig,0,5.2,705000
+107,4,1934,Innsbruck,611,Gut,1,11.2,384000
+92,4,1923,Salzburg Stadt,257,Gut,0,16.8,284000
+70,3,1971,Innsbruck,281,Renovierungsbeduerftig,1,5.5,238000
+143,5,1997,Klagenfurt,791,Gut,0,2.9,409000
+57,2,1973,Wien Floridsdorf,148,Renovierungsbeduerftig,0,9.6,124000
+133,5,1936,Wien Floridsdorf,712,Neuwertig,1,11.4,458000
+203,8,2001,Land / Dorf,1177,Gut,0,13.0,388000
+177,7,1960,Linz Zentrum,932,Gut,1,0.6,730000
+42,1,1994,Graz Umland,165,Neuwertig,0,4.1,139000
+86,3,1941,Wien Floridsdorf,401,Renovierungsbeduerftig,0,3.4,212000
+129,5,2015,Salzburg Stadt,453,Gut,1,8.6,653000
+107,4,1949,Innsbruck,435,Neuwertig,1,4.1,439000
+47,4,2021,Wien Innere Stadt,276,Renovierungsbeduerftig,0,17.1,275000
+127,3,1959,Linz Zentrum,305,Renovierungsbeduerftig,1,13.1,264000
+110,5,1996,Land / Dorf,550,Renovierungsbeduerftig,0,0.2,231000
+196,6,1972,Wien Floridsdorf,711,Gut,1,6.4,542000
+99,4,1928,Wien Floridsdorf,203,Renovierungsbeduerftig,0,3.5,183000
+163,8,1930,Klagenfurt,699,Gut,1,1.9,398000
+53,1,1962,Wien Innere Stadt,265,Gut,0,8.7,326000
+64,2,1940,Graz Zentrum,252,Neuwertig,1,3.0,218000
+142,5,1983,Graz Umland,741,Gut,1,3.3,451000
+159,5,1934,Innsbruck,470,Renovierungsbeduerftig,1,3.5,411000
+67,3,1981,Wien Wieden,374,Gut,0,8.6,274000
+111,4,1941,Graz Umland,479,Gut,0,3.8,251000
+48,2,1939,Wien Wieden,243,Renovierungsbeduerftig,0,0.3,200000
+102,3,1958,Innsbruck,256,Gut,1,8.8,339000
+148,4,1981,Salzburg Stadt,495,Gut,0,6.1,574000
+90,3,1961,Graz Umland,501,Sanierungsfall,1,0.9,196000
+99,2,1956,Graz Zentrum,143,Renovierungsbeduerftig,0,2.2,229000
+59,3,1955,Wien Wieden,185,Sanierungsfall,1,4.1,182000
+81,2,1955,Land / Dorf,401,Sanierungsfall,1,9.1,99000
+189,6,1962,Salzburg Stadt,902,Sanierungsfall,1,1.6,619000
+113,4,2007,Graz Zentrum,598,Renovierungsbeduerftig,1,17.1,380000
+65,2,1980,Graz Umland,309,Gut,1,1.5,170000
+96,2,1964,Innsbruck,552,Neuwertig,1,1.3,422000
+38,3,1998,Innsbruck,136,Gut,1,16.1,142000
+64,1,1975,Graz Umland,269,Renovierungsbeduerftig,1,13.7,136000
+171,6,2019,Graz Zentrum,901,Gut,0,1.6,766000
+104,4,1979,Salzburg Stadt,475,Renovierungsbeduerftig,0,5.4,379000
+195,8,1942,Salzburg Stadt,330,Neuwertig,1,8.9,661000
+106,4,1979,Linz Zentrum,314,Gut,1,0.2,345000
+108,3,2001,Wien Innere Stadt,416,Gut,0,3.9,684000
+139,5,1942,Graz Umland,670,Gut,0,8.0,368000
+30,1,1941,Salzburg Stadt,114,Neuwertig,1,19.7,90000
+119,5,1982,Land / Dorf,587,Neuwertig,0,6.5,284000
+108,3,2012,Linz Zentrum,564,Renovierungsbeduerftig,1,1.0,381000
+177,8,1955,Graz Zentrum,438,Gut,1,0.2,603000
+153,5,1973,Linz Zentrum,636,Neuwertig,0,0.8,635000
+59,2,1988,Wien Wieden,229,Neuwertig,0,9.1,276000
+166,5,1989,Wien Innere Stadt,380,Gut,0,5.1,947000
+98,2,1935,Salzburg Stadt,348,Neuwertig,0,4.3,349000
+69,2,1961,Land / Dorf,264,Renovierungsbeduerftig,1,10.8,105000
+119,3,2024,Klagenfurt,610,Renovierungsbeduerftig,1,4.4,309000
+101,3,2013,Linz Zentrum,345,Neuwertig,1,0.5,433000
+179,6,2001,Wien Innere Stadt,284,Gut,0,4.0,881000
+125,5,1922,Land / Dorf,442,Neuwertig,1,14.2,208000
+119,4,1963,Graz Umland,621,Gut,0,0.7,376000
+151,5,1925,Wien Floridsdorf,595,Renovierungsbeduerftig,1,40.0,237000
+159,5,1951,Klagenfurt,434,Gut,0,11.1,312000
+145,6,2010,Innsbruck,815,Renovierungsbeduerftig,1,1.1,685000
+174,6,1960,Innsbruck,339,Neuwertig,1,0.9,670000
+137,5,1937,Wien Floridsdorf,379,Gut,0,10.1,348000
+118,3,1995,Land / Dorf,389,Gut,1,24.2,183000
+166,5,1999,Graz Umland,787,Gut,0,0.2,498000
+106,3,1988,Linz Zentrum,552,Sanierungsfall,0,5.5,262000
+111,5,2004,Innsbruck,164,Neuwertig,1,3.9,494000
+187,7,1993,Salzburg Stadt,935,Renovierungsbeduerftig,1,2.1,806000
+183,6,1986,Wien Wieden,853,Renovierungsbeduerftig,0,1.5,823000
+110,3,2013,Graz Zentrum,604,Gut,0,0.7,466000
+90,3,1954,Graz Zentrum,497,Gut,0,2.5,319000
+176,6,1967,Land / Dorf,868,Gut,1,11.2,351000
+146,6,1979,Innsbruck,308,Gut,1,0.6,624000
+124,4,1990,Graz Zentrum,336,Renovierungsbeduerftig,0,14.9,335000
+96,5,1970,Innsbruck,547,Gut,0,6.2,479000
+125,5,1966,Innsbruck,509,Sanierungsfall,1,0.4,391000
+109,5,1937,Graz Zentrum,413,Gut,1,8.0,353000
+80,3,1987,Graz Umland,448,Gut,0,2.3,257000
+116,4,1932,Klagenfurt,626,Renovierungsbeduerftig,1,2.9,278000
+122,5,1969,Linz Zentrum,572,Gut,0,5.6,452000
+93,3,1962,Wien Wieden,505,Sanierungsfall,0,5.1,302000
+151,7,2001,Innsbruck,264,Neuwertig,1,20.8,579000
+168,6,1970,Linz Zentrum,812,Sanierungsfall,1,8.4,430000
+154,6,1920,Linz Zentrum,899,Renovierungsbeduerftig,0,4.0,420000
+98,4,1973,Innsbruck,141,Renovierungsbeduerftig,1,3.1,240000
+144,7,1942,Land / Dorf,327,Gut,1,2.2,204000
+114,3,1959,Graz Zentrum,571,Renovierungsbeduerftig,1,0.2,366000
+54,3,1951,Graz Umland,200,Gut,1,10.5,110000
+140,5,1937,Wien Wieden,226,Renovierungsbeduerftig,1,2.3,392000
+117,3,2019,Salzburg Stadt,291,Neuwertig,1,6.8,616000
+227,8,1946,Graz Umland,625,Gut,0,4.0,470000
+176,5,1973,Graz Zentrum,482,Gut,1,8.3,566000
+142,6,2006,Salzburg Stadt,769,Gut,0,2.7,673000
+121,3,1958,Graz Umland,530,Gut,1,12.0,299000
+117,4,2018,Graz Umland,553,Renovierungsbeduerftig,0,3.6,323000
+65,3,1962,Graz Umland,82,Gut,0,0.4,124000
+32,1,2019,Wien Floridsdorf,104,Renovierungsbeduerftig,1,2.1,88000
+71,2,1967,Wien Wieden,194,Neuwertig,0,4.2,289000
+108,3,1921,Klagenfurt,571,Renovierungsbeduerftig,0,12.2,210000
+30,1,2011,Wien Innere Stadt,173,Renovierungsbeduerftig,0,3.4,187000
+86,5,2010,Graz Zentrum,278,Gut,1,0.3,355000
+99,4,2021,Salzburg Stadt,581,Renovierungsbeduerftig,0,3.9,459000
+100,3,1933,Wien Wieden,127,Sanierungsfall,0,4.7,212000
+80,2,2008,Salzburg Stadt,221,Renovierungsbeduerftig,1,3.9,308000
+95,3,1955,Innsbruck,467,Gut,1,31.8,283000
+188,7,2008,Salzburg Stadt,551,Gut,1,3.0,826000
+140,5,2021,Graz Zentrum,787,Renovierungsbeduerftig,0,8.5,517000
+85,3,1940,Wien Innere Stadt,191,Gut,1,7.4,375000
+107,3,1958,Klagenfurt,537,Renovierungsbeduerftig,1,2.3,280000
+109,3,1948,Graz Zentrum,236,Gut,1,0.4,321000
+75,3,1951,Klagenfurt,161,Renovierungsbeduerftig,1,6.7,129000
+75,2,1982,Wien Wieden,250,Neuwertig,0,7.9,370000
+155,6,1963,Wien Wieden,889,Neuwertig,1,6.3,937000
+91,3,1988,Innsbruck,365,Sanierungsfall,1,4.9,258000
+61,1,1990,Land / Dorf,259,Renovierungsbeduerftig,0,11.0,110000
+108,4,1941,Klagenfurt,135,Renovierungsbeduerftig,0,3.0,158000
+115,3,1924,Innsbruck,169,Sanierungsfall,0,1.6,255000
+30,2,1998,Wien Floridsdorf,46,Gut,1,3.6,90000
+108,4,1939,Land / Dorf,555,Gut,0,13.6,167000
+149,7,1940,Salzburg Stadt,348,Neuwertig,1,5.6,567000
+130,5,1983,Wien Wieden,361,Gut,1,1.2,660000
+210,7,1947,Wien Wieden,867,Neuwertig,0,1.2,1003000
+166,4,1939,Klagenfurt,664,Sanierungsfall,0,4.8,262000
+175,6,1952,Wien Floridsdorf,555,Neuwertig,0,3.2,551000
+236,7,1974,Innsbruck,288,Neuwertig,0,0.7,872000
+144,7,2008,Wien Wieden,484,Neuwertig,1,6.5,783000
+117,4,2023,Wien Floridsdorf,555,Neuwertig,1,11.4,418000
+154,6,1996,Wien Floridsdorf,359,Neuwertig,1,1.8,611000
+85,3,2014,Wien Floridsdorf,391,Gut,1,4.7,277000
+115,4,1975,Salzburg Stadt,146,Gut,0,0.3,427000
+81,3,1962,Land / Dorf,450,Gut,1,1.8,180000
+128,5,2006,Land / Dorf,737,Renovierungsbeduerftig,1,33.0,202000
+81,3,1951,Innsbruck,98,Gut,1,8.3,214000
+79,2,2005,Wien Floridsdorf,268,Gut,0,0.7,239000
+129,6,2024,Land / Dorf,411,Gut,0,9.2,274000
+104,3,1960,Linz Zentrum,545,Neuwertig,1,6.6,367000
+30,1,1986,Linz Zentrum,114,Gut,1,4.2,87000
+44,1,2002,Innsbruck,182,Sanierungsfall,0,3.9,141000
+58,3,2002,Innsbruck,126,Gut,0,3.1,212000
+70,3,1941,Land / Dorf,110,Gut,1,0.6,113000
+129,5,2021,Linz Zentrum,583,Gut,1,10.5,480000
+120,4,1972,Salzburg Stadt,502,Renovierungsbeduerftig,1,5.9,435000
+158,5,1924,Innsbruck,821,Gut,0,1.8,591000
+144,5,1932,Wien Floridsdorf,757,Gut,0,0.2,388000
+158,6,1996,Graz Zentrum,668,Renovierungsbeduerftig,1,0.2,519000
+137,5,1964,Salzburg Stadt,518,Gut,1,0.3,583000
+119,4,1931,Wien Innere Stadt,665,Gut,0,3.2,608000
+159,6,1974,Graz Zentrum,802,Neuwertig,1,8.3,703000
+151,5,1982,Innsbruck,821,Neuwertig,0,2.0,736000
+127,4,1928,Land / Dorf,759,Sanierungsfall,1,7.4,163000
+167,6,1956,Linz Zentrum,524,Gut,0,0.2,485000
+30,1,1968,Graz Zentrum,139,Gut,1,2.4,115000
+97,4,2001,Graz Umland,437,Gut,1,16.7,249000
+96,2,1988,Salzburg Stadt,195,Neuwertig,0,4.1,431000
+162,5,1929,Linz Zentrum,689,Renovierungsbeduerftig,0,3.4,423000
+181,5,1984,Wien Innere Stadt,589,Neuwertig,0,12.8,1233000
+45,1,2014,Linz Zentrum,151,Renovierungsbeduerftig,0,1.6,151000
+174,8,1925,Graz Umland,359,Gut,1,0.4,309000
+57,2,2023,Innsbruck,272,Gut,1,5.9,269000
+59,3,1930,Klagenfurt,268,Neuwertig,0,7.7,137000
+99,5,1985,Land / Dorf,372,Renovierungsbeduerftig,1,4.8,178000
+96,4,1956,Salzburg Stadt,187,Neuwertig,0,1.8,356000
+40,1,1996,Graz Zentrum,155,Neuwertig,1,5.2,165000
+139,4,2008,Graz Umland,234,Renovierungsbeduerftig,1,5.6,260000
+141,5,2009,Wien Wieden,399,Gut,0,3.3,635000
+157,5,2011,Land / Dorf,469,Gut,1,0.5,323000
+90,3,2005,Klagenfurt,490,Neuwertig,1,12.4,271000
+108,5,1952,Klagenfurt,345,Renovierungsbeduerftig,0,15.9,162000
+109,5,1968,Graz Zentrum,444,Gut,1,14.3,389000
+186,5,1995,Graz Zentrum,1004,Neuwertig,0,5.2,863000
+30,1,1937,Klagenfurt,97,Gut,0,1.3,56000
+67,2,1980,Linz Zentrum,365,Neuwertig,1,4.6,278000
+110,4,1975,Innsbruck,204,Gut,0,1.6,340000
+61,3,2023,Graz Umland,180,Neuwertig,0,6.7,211000
+98,6,1925,Graz Umland,162,Neuwertig,0,1.7,236000
+104,3,1929,Salzburg Stadt,405,Gut,0,8.8,359000
+80,3,1923,Klagenfurt,464,Renovierungsbeduerftig,0,1.9,158000
+113,5,1977,Graz Zentrum,492,Neuwertig,0,1.5,452000
+138,4,1977,Klagenfurt,580,Neuwertig,1,3.1,386000
+99,3,1982,Wien Floridsdorf,251,Sanierungsfall,1,4.8,193000
+90,3,1945,Graz Umland,510,Renovierungsbeduerftig,1,13.6,220000
+103,2,1952,Land / Dorf,357,Gut,1,1.7,199000
+110,4,1963,Land / Dorf,273,Neuwertig,0,13.2,201000
+32,1,1924,Land / Dorf,190,Gut,1,6.8,61000
+131,6,1999,Graz Zentrum,423,Neuwertig,1,5.7,502000
+90,3,1925,Klagenfurt,268,Neuwertig,1,9.4,177000
+167,5,1990,Land / Dorf,228,Gut,1,1.8,299000
+137,5,1967,Land / Dorf,282,Gut,0,2.5,207000
+163,4,2024,Wien Innere Stadt,829,Gut,0,0.2,1211000
+65,1,1992,Innsbruck,229,Gut,1,7.8,278000
+93,4,1969,Land / Dorf,538,Gut,1,0.6,218000
+54,2,1993,Innsbruck,87,Gut,1,11.4,193000
+78,4,1932,Wien Floridsdorf,324,Renovierungsbeduerftig,1,5.1,156000
+166,4,1939,Innsbruck,773,Renovierungsbeduerftig,0,8.5,564000
+177,6,1972,Wien Wieden,740,Gut,0,3.3,710000
+58,2,2010,Graz Umland,217,Gut,1,6.1,166000
+89,4,2006,Salzburg Stadt,354,Gut,0,0.2,457000
+107,4,1959,Graz Umland,483,Neuwertig,1,0.3,335000
+136,5,1949,Salzburg Stadt,727,Renovierungsbeduerftig,1,6.3,460000
+31,2,2021,Wien Floridsdorf,87,Neuwertig,0,5.4,102000
+38,1,1979,Salzburg Stadt,129,Gut,0,4.1,161000
+132,6,1932,Salzburg Stadt,561,Gut,1,13.5,493000
+30,1,1943,Salzburg Stadt,81,Neuwertig,1,0.9,113000
+90,2,2007,Wien Floridsdorf,185,Neuwertig,1,6.7,308000
+117,5,2014,Graz Zentrum,683,Gut,0,3.6,463000
+129,3,2015,Wien Floridsdorf,275,Sanierungsfall,0,7.9,264000
+104,4,1920,Graz Umland,241,Gut,0,4.4,182000
+94,3,2006,Linz Zentrum,392,Gut,0,7.4,335000
+148,6,1931,Graz Zentrum,233,Neuwertig,0,3.2,425000
+123,4,2004,Graz Umland,168,Gut,1,4.4,333000
+81,3,2012,Wien Floridsdorf,122,Neuwertig,0,6.9,263000
+112,4,1957,Wien Floridsdorf,201,Gut,1,1.6,275000
+127,4,1940,Salzburg Stadt,414,Renovierungsbeduerftig,1,4.0,410000
+187,6,1994,Klagenfurt,969,Gut,1,10.8,595000
+145,6,1927,Wien Floridsdorf,412,Gut,1,4.6,372000
+165,6,1980,Klagenfurt,537,Neuwertig,0,0.5,457000
+83,3,1954,Linz Zentrum,339,Neuwertig,1,1.9,281000
+86,3,1964,Wien Wieden,228,Gut,0,14.2,293000
+99,5,2006,Graz Zentrum,324,Renovierungsbeduerftig,0,2.1,341000
+104,3,2024,Wien Innere Stadt,318,Neuwertig,1,5.0,699000
+65,2,1962,Wien Innere Stadt,185,Gut,0,7.1,322000
+167,5,1950,Graz Zentrum,512,Gut,0,6.7,556000
+150,5,2007,Graz Umland,188,Neuwertig,1,7.8,412000
+96,4,1963,Innsbruck,524,Neuwertig,1,5.8,415000
+139,6,1940,Wien Wieden,819,Gut,0,3.6,761000
+120,4,2014,Klagenfurt,641,Gut,0,0.2,425000
+142,6,2024,Wien Floridsdorf,174,Gut,0,4.3,439000
+50,2,1950,Wien Wieden,240,Renovierungsbeduerftig,1,3.4,218000
+103,5,1936,Salzburg Stadt,407,Renovierungsbeduerftig,1,3.0,338000
+107,5,1936,Innsbruck,177,Renovierungsbeduerftig,0,6.1,269000
+138,6,1982,Salzburg Stadt,784,Sanierungsfall,1,1.5,503000
+82,3,1952,Wien Wieden,404,Renovierungsbeduerftig,1,1.0,299000
+30,1,1985,Wien Wieden,57,Renovierungsbeduerftig,1,3.6,127000
+61,3,1999,Graz Zentrum,355,Renovierungsbeduerftig,1,2.2,210000
+107,4,1920,Graz Umland,193,Renovierungsbeduerftig,1,4.7,168000
+113,5,2010,Land / Dorf,382,Renovierungsbeduerftig,1,4.4,208000
+186,8,1923,Wien Floridsdorf,365,Sanierungsfall,1,4.7,295000
+136,6,1932,Wien Wieden,261,Gut,0,3.6,455000
+114,5,1996,Land / Dorf,666,Gut,0,1.0,268000
+109,4,1985,Wien Wieden,430,Gut,0,8.9,493000
+160,5,2022,Wien Innere Stadt,391,Renovierungsbeduerftig,1,0.3,892000
+83,3,1979,Graz Umland,409,Gut,0,11.4,218000
+104,3,1963,Graz Umland,562,Renovierungsbeduerftig,1,9.8,241000
+61,2,1990,Salzburg Stadt,342,Renovierungsbeduerftig,0,8.9,223000
+174,6,2000,Klagenfurt,988,Sanierungsfall,1,7.7,438000
+128,5,1990,Land / Dorf,710,Neuwertig,0,12.5,303000
+78,3,1958,Wien Floridsdorf,333,Renovierungsbeduerftig,1,13.8,188000
+105,4,2020,Land / Dorf,299,Renovierungsbeduerftig,0,3.1,174000
+133,3,1951,Salzburg Stadt,750,Sanierungsfall,1,21.7,364000
+99,4,1956,Wien Innere Stadt,177,Sanierungsfall,1,3.5,343000
+86,4,1949,Land / Dorf,173,Gut,0,1.2,134000
+81,4,1951,Wien Wieden,266,Gut,1,15.1,316000
+125,5,1942,Linz Zentrum,320,Neuwertig,1,1.3,354000
+94,5,1981,Innsbruck,391,Sanierungsfall,1,0.6,334000
+90,3,1996,Wien Floridsdorf,499,Gut,1,16.3,313000
+50,2,1965,Wien Floridsdorf,178,Renovierungsbeduerftig,1,0.3,128000
+113,4,2016,Graz Umland,436,Renovierungsbeduerftig,1,9.2,285000
+102,4,1969,Klagenfurt,330,Gut,1,28.1,197000
+96,3,1969,Wien Floridsdorf,441,Neuwertig,1,7.0,293000
+119,4,1927,Salzburg Stadt,200,Neuwertig,1,7.6,451000
+144,4,2014,Graz Umland,206,Renovierungsbeduerftig,0,5.5,299000
+142,5,1935,Wien Wieden,608,Gut,0,3.0,550000
+135,5,1937,Innsbruck,509,Neuwertig,1,1.7,498000
+99,3,2018,Klagenfurt,312,Renovierungsbeduerftig,1,25.8,194000
+84,3,1974,Linz Zentrum,235,Gut,1,12.2,246000
+63,3,1927,Wien Wieden,91,Renovierungsbeduerftig,1,5.1,173000
+83,4,1966,Wien Wieden,371,Gut,1,0.6,406000
+111,3,1981,Graz Umland,358,Neuwertig,0,0.3,298000
+75,2,1921,Linz Zentrum,250,Neuwertig,1,2.0,236000
+114,5,1999,Linz Zentrum,626,Gut,0,1.4,449000
+67,1,1990,Wien Floridsdorf,318,Gut,1,23.5,186000
+35,2,1921,Linz Zentrum,79,Renovierungsbeduerftig,1,8.2,83000
+147,7,1984,Wien Floridsdorf,640,Gut,0,0.7,524000
+89,4,1943,Salzburg Stadt,163,Gut,1,14.6,286000
+72,3,1997,Innsbruck,153,Gut,1,6.1,337000
+61,3,1959,Salzburg Stadt,282,Gut,0,3.1,270000
+129,6,1941,Wien Innere Stadt,233,Sanierungsfall,1,1.5,411000
+172,4,1973,Land / Dorf,438,Neuwertig,1,10.7,299000
+92,3,1966,Wien Innere Stadt,507,Sanierungsfall,1,6.5,412000
+100,4,1955,Land / Dorf,474,Gut,0,1.1,164000
+158,5,2012,Wien Innere Stadt,895,Neuwertig,0,10.9,1229000
+30,2,1988,Linz Zentrum,163,Neuwertig,1,23.3,95000
+199,7,1971,Wien Wieden,537,Neuwertig,0,1.2,1012000
+220,8,1943,Wien Innere Stadt,932,Renovierungsbeduerftig,0,3.6,1005000
+30,1,1979,Salzburg Stadt,91,Gut,1,1.2,131000
+106,3,1922,Innsbruck,482,Gut,1,13.7,345000
+78,2,2012,Wien Wieden,224,Gut,1,1.1,435000
+98,4,1920,Land / Dorf,118,Gut,1,1.2,144000
+91,3,1993,Graz Zentrum,150,Sanierungsfall,0,14.0,175000
+147,6,1956,Graz Zentrum,720,Sanierungsfall,0,2.8,368000
+105,4,1995,Wien Floridsdorf,168,Gut,1,15.8,280000
+69,3,1957,Graz Umland,281,Renovierungsbeduerftig,0,0.4,140000
+102,3,1922,Wien Wieden,542,Renovierungsbeduerftig,0,8.1,317000
+133,3,2019,Graz Umland,633,Gut,1,7.3,424000
+57,2,2000,Wien Floridsdorf,182,Renovierungsbeduerftig,0,1.7,167000
+36,4,1924,Wien Innere Stadt,79,Neuwertig,1,0.4,179000
+200,8,1923,Graz Zentrum,1126,Renovierungsbeduerftig,1,0.2,648000
+81,2,1975,Salzburg Stadt,317,Sanierungsfall,1,10.8,230000
+104,4,2020,Innsbruck,327,Neuwertig,0,15.3,474000
+92,4,1980,Graz Zentrum,526,Renovierungsbeduerftig,0,4.9,350000
+135,4,1921,Graz Zentrum,301,Sanierungsfall,1,2.6,245000
+190,8,1993,Innsbruck,631,Neuwertig,1,0.4,854000
+136,5,1964,Salzburg Stadt,234,Gut,1,4.0,435000
+42,1,1987,Klagenfurt,76,Sanierungsfall,0,17.8,58000
+48,2,1956,Land / Dorf,149,Sanierungsfall,1,11.8,51000
+92,4,1920,Klagenfurt,419,Neuwertig,0,4.8,223000
+98,3,1921,Land / Dorf,277,Gut,0,0.6,156000
+33,1,1986,Graz Umland,149,Gut,0,5.5,87000
+147,6,1986,Graz Zentrum,745,Neuwertig,0,0.6,659000
+61,1,1953,Graz Zentrum,330,Gut,0,12.9,222000
+177,6,1928,Wien Floridsdorf,250,Neuwertig,0,10.6,359000
+192,8,2001,Innsbruck,943,Neuwertig,1,10.5,878000
+99,4,1935,Innsbruck,189,Gut,1,0.2,310000
+130,5,1939,Klagenfurt,592,Gut,0,1.3,337000
+55,2,1967,Wien Wieden,164,Gut,0,10.7,240000
+138,7,1995,Graz Umland,634,Renovierungsbeduerftig,1,4.6,350000
+88,3,2024,Wien Floridsdorf,196,Gut,0,5.8,256000
+61,2,1985,Klagenfurt,262,Gut,0,2.4,175000
+97,3,2020,Wien Floridsdorf,175,Neuwertig,1,8.7,282000
+89,4,1988,Wien Wieden,179,Neuwertig,1,4.9,439000
+95,3,2009,Linz Zentrum,394,Gut,1,6.5,351000
+153,7,1938,Klagenfurt,431,Neuwertig,0,3.2,386000
+75,2,1925,Land / Dorf,343,Neuwertig,0,1.8,158000
+188,8,1990,Wien Innere Stadt,844,Neuwertig,0,0.2,1263000
+50,2,2022,Graz Zentrum,209,Gut,1,0.4,225000
+183,7,1997,Wien Wieden,861,Gut,0,1.0,915000
+64,3,1956,Graz Zentrum,321,Sanierungsfall,0,0.3,173000
+110,4,1971,Linz Zentrum,613,Renovierungsbeduerftig,0,9.1,347000
+88,3,1931,Wien Floridsdorf,140,Gut,1,7.7,182000
+95,3,1955,Wien Innere Stadt,375,Neuwertig,0,2.0,589000
+146,5,1991,Linz Zentrum,700,Gut,0,5.1,568000
+177,6,1937,Wien Innere Stadt,397,Neuwertig,1,4.7,1012000
+164,5,1970,Wien Floridsdorf,404,Gut,1,13.0,419000
+92,4,1950,Wien Innere Stadt,228,Gut,1,0.7,475000
+118,3,1971,Wien Innere Stadt,466,Gut,1,18.5,541000
+75,3,2000,Graz Umland,222,Gut,0,0.2,233000
+65,3,2012,Klagenfurt,286,Gut,1,7.9,191000
+58,3,1962,Innsbruck,239,Renovierungsbeduerftig,0,0.6,201000
+90,2,2006,Wien Innere Stadt,392,Renovierungsbeduerftig,1,9.0,488000
+121,4,1993,Wien Innere Stadt,292,Gut,0,1.4,705000
+30,1,2016,Graz Zentrum,147,Gut,1,2.3,142000
+108,4,1997,Salzburg Stadt,474,Neuwertig,1,14.2,560000
+178,7,1977,Innsbruck,325,Renovierungsbeduerftig,0,8.0,554000
+160,5,1990,Klagenfurt,346,Gut,0,6.0,366000
+84,1,1953,Graz Zentrum,222,Gut,1,7.1,285000
+47,2,1990,Wien Wieden,268,Gut,0,3.9,270000
+131,4,1994,Wien Innere Stadt,362,Sanierungsfall,1,1.5,535000
+30,1,1984,Wien Wieden,39,Gut,0,16.5,87000
+160,6,1930,Wien Innere Stadt,301,Gut,1,13.9,625000
+100,5,1974,Klagenfurt,135,Gut,1,10.9,223000
+192,6,1994,Wien Floridsdorf,602,Gut,1,3.7,564000
+32,3,1940,Klagenfurt,161,Gut,1,6.9,78000
+151,5,2002,Linz Zentrum,508,Gut,1,0.7,562000
+105,4,2008,Linz Zentrum,549,Gut,1,2.5,463000
+95,2,1976,Graz Umland,136,Gut,1,1.8,212000
+48,2,2021,Klagenfurt,166,Neuwertig,1,5.9,140000
+137,5,2010,Wien Innere Stadt,682,Renovierungsbeduerftig,0,0.3,861000
+140,4,1968,Wien Innere Stadt,621,Gut,0,2.9,771000
+190,9,2012,Graz Umland,1006,Gut,0,2.1,528000
+155,5,2017,Graz Zentrum,390,Gut,1,1.5,698000
+83,3,1931,Linz Zentrum,299,Gut,1,6.3,249000
+65,3,2024,Innsbruck,289,Gut,0,2.1,363000
+48,3,1920,Linz Zentrum,96,Sanierungsfall,1,10.7,80000
+176,7,1971,Wien Floridsdorf,900,Gut,0,0.9,617000
+75,2,2018,Graz Zentrum,202,Renovierungsbeduerftig,1,0.3,258000
+177,6,1996,Innsbruck,292,Renovierungsbeduerftig,1,2.0,553000
+134,3,1948,Wien Floridsdorf,653,Neuwertig,1,0.6,474000
+125,5,1987,Linz Zentrum,573,Gut,1,1.1,452000
+96,2,1942,Linz Zentrum,522,Gut,1,15.7,265000
+140,4,1944,Innsbruck,767,Gut,0,0.9,555000
+109,4,2015,Innsbruck,277,Gut,1,0.5,533000
+93,4,1924,Graz Umland,398,Gut,0,2.9,191000
+141,5,2021,Graz Zentrum,845,Gut,1,1.3,613000
+104,5,1967,Graz Zentrum,247,Neuwertig,1,14.9,352000
+74,3,1926,Graz Umland,257,Renovierungsbeduerftig,0,14.1,120000
+137,5,2002,Wien Floridsdorf,763,Gut,0,14.1,468000
+107,3,1925,Salzburg Stadt,181,Renovierungsbeduerftig,1,10.2,274000
+132,6,1954,Wien Floridsdorf,747,Neuwertig,1,2.3,500000
+90,3,1945,Salzburg Stadt,319,Gut,0,2.5,324000
+56,3,2002,Innsbruck,307,Neuwertig,1,6.0,328000
+188,8,1961,Land / Dorf,786,Gut,0,1.1,386000
+180,7,1988,Wien Wieden,796,Gut,1,2.2,923000
+150,6,1927,Innsbruck,737,Sanierungsfall,1,1.3,429000
+93,1,1993,Wien Innere Stadt,142,Gut,0,5.2,481000
+96,3,1994,Graz Zentrum,404,Gut,1,7.7,357000
+172,7,1950,Wien Wieden,969,Gut,0,2.1,715000
+94,4,2012,Wien Wieden,544,Gut,1,0.3,597000
+82,2,1969,Wien Wieden,480,Gut,0,2.7,437000
+194,7,1990,Wien Innere Stadt,834,Gut,1,2.8,1020000
+108,2,1939,Klagenfurt,458,Neuwertig,0,32.2,205000
+190,7,2017,Wien Innere Stadt,732,Neuwertig,1,3.0,1644000
+47,1,1945,Graz Zentrum,193,Neuwertig,0,1.0,159000
+133,6,1985,Salzburg Stadt,550,Sanierungsfall,1,1.7,446000
+203,8,1929,Land / Dorf,285,Gut,0,7.2,258000
+111,4,1924,Klagenfurt,181,Neuwertig,0,5.9,237000
+98,4,1933,Wien Wieden,409,Sanierungsfall,1,9.7,310000
+57,2,2018,Land / Dorf,154,Neuwertig,1,2.8,127000
+159,6,1942,Salzburg Stadt,421,Gut,1,10.2,548000
+75,2,2012,Wien Wieden,160,Renovierungsbeduerftig,1,3.8,343000
+106,4,1980,Graz Umland,535,Sanierungsfall,0,12.1,198000
+54,1,1929,Land / Dorf,315,Renovierungsbeduerftig,1,15.2,84000
+180,5,1966,Graz Zentrum,758,Gut,0,26.6,522000
+162,6,1970,Wien Wieden,930,Sanierungsfall,1,1.6,601000
+109,4,1948,Klagenfurt,593,Neuwertig,1,0.5,363000
+58,2,1983,Land / Dorf,130,Sanierungsfall,0,0.9,69000
+179,6,2010,Land / Dorf,347,Renovierungsbeduerftig,0,31.1,176000
+94,5,2012,Land / Dorf,208,Sanierungsfall,1,2.4,125000
+60,2,1975,Klagenfurt,100,Gut,1,0.6,143000
+31,1,2013,Graz Umland,124,Neuwertig,0,2.4,96000
+81,3,2016,Wien Wieden,207,Gut,0,3.3,394000
+45,2,1929,Salzburg Stadt,251,Gut,0,37.9,149000
+82,3,1986,Wien Floridsdorf,340,Gut,1,3.8,243000
+143,5,2001,Graz Umland,418,Sanierungsfall,1,3.5,259000
+93,4,1921,Salzburg Stadt,551,Gut,0,5.3,389000
+126,3,1983,Land / Dorf,728,Gut,1,1.3,305000
+77,1,2015,Wien Floridsdorf,380,Gut,1,2.4,274000
+113,4,1948,Wien Floridsdorf,565,Neuwertig,1,16.9,341000
+196,7,2010,Innsbruck,1155,Neuwertig,0,6.9,1016000
+94,4,2018,Wien Innere Stadt,384,Neuwertig,0,2.7,747000
+127,5,1986,Linz Zentrum,689,Renovierungsbeduerftig,0,8.4,413000
+40,2,1986,Innsbruck,60,Renovierungsbeduerftig,1,0.6,120000
+178,5,1976,Linz Zentrum,687,Gut,0,10.1,568000
+89,3,1962,Graz Zentrum,321,Gut,0,5.7,283000
+157,5,1967,Klagenfurt,217,Gut,1,15.7,291000
+104,4,1974,Graz Zentrum,168,Renovierungsbeduerftig,1,0.2,290000
+138,3,1970,Innsbruck,180,Renovierungsbeduerftig,0,3.6,431000
+140,5,2006,Graz Umland,366,Gut,0,3.7,361000
+90,2,2000,Wien Innere Stadt,131,Renovierungsbeduerftig,0,25.3,293000
+159,5,1956,Linz Zentrum,514,Gut,0,15.2,395000
+76,3,1973,Wien Innere Stadt,388,Gut,0,7.3,419000
+145,5,1942,Land / Dorf,601,Renovierungsbeduerftig,0,3.7,211000
+92,2,1938,Salzburg Stadt,408,Gut,0,3.5,377000
+126,4,1958,Graz Zentrum,170,Gut,1,6.1,373000
+89,2,1926,Graz Umland,465,Gut,1,2.0,229000
+112,3,2009,Salzburg Stadt,213,Gut,0,4.6,447000
+62,2,1933,Wien Floridsdorf,164,Gut,1,7.7,140000
+121,5,1954,Wien Floridsdorf,445,Gut,0,5.0,310000
+112,4,1946,Graz Umland,634,Gut,1,4.9,291000
+86,4,1941,Wien Floridsdorf,515,Neuwertig,1,2.8,273000
+108,4,1958,Innsbruck,535,Renovierungsbeduerftig,1,2.0,436000
+116,4,1995,Wien Wieden,545,Gut,1,2.0,703000
+82,2,2013,Klagenfurt,306,Sanierungsfall,0,7.6,129000
+104,3,1939,Graz Zentrum,457,Neuwertig,0,6.1,375000
+65,1,1945,Linz Zentrum,123,Gut,1,1.7,177000
+216,7,1969,Wien Wieden,538,Gut,0,6.6,855000
+158,6,1953,Graz Zentrum,936,Renovierungsbeduerftig,1,5.2,507000
+122,4,2003,Innsbruck,720,Neuwertig,1,0.2,749000
+163,8,1943,Wien Floridsdorf,448,Sanierungsfall,0,2.3,303000
+30,1,1962,Wien Wieden,71,Gut,1,3.4,131000
+30,1,1977,Linz Zentrum,69,Gut,1,2.7,88000
+92,2,1960,Wien Wieden,325,Gut,1,19.1,300000
+48,1,1984,Graz Zentrum,109,Neuwertig,1,2.5,192000
+99,3,2003,Graz Umland,427,Gut,1,5.3,269000
+119,5,1975,Linz Zentrum,186,Gut,0,7.3,349000
+151,5,1967,Salzburg Stadt,256,Gut,1,12.6,413000
+59,2,2019,Salzburg Stadt,149,Gut,0,3.8,254000
+128,4,2023,Klagenfurt,631,Gut,0,0.3,377000
+111,3,2024,Wien Innere Stadt,305,Neuwertig,1,3.8,777000
+126,4,1921,Graz Zentrum,436,Neuwertig,0,10.7,380000
+87,3,2007,Wien Innere Stadt,379,Neuwertig,0,0.4,673000
+172,6,2014,Wien Innere Stadt,857,Neuwertig,0,8.5,1319000
+105,4,2004,Wien Floridsdorf,281,Gut,1,4.1,351000
+190,7,1998,Linz Zentrum,895,Neuwertig,1,5.2,786000
+74,2,1958,Klagenfurt,190,Renovierungsbeduerftig,0,0.6,158000
+143,4,1996,Innsbruck,614,Neuwertig,1,2.0,799000
+107,4,1980,Salzburg Stadt,360,Neuwertig,0,1.3,500000
+95,3,2007,Innsbruck,537,Renovierungsbeduerftig,1,1.4,409000
+138,6,1956,Wien Wieden,816,Gut,1,11.6,631000
+97,5,1997,Klagenfurt,477,Gut,0,2.7,287000
+30,1,2002,Klagenfurt,168,Sanierungsfall,1,9.2,59000
+30,1,2007,Wien Innere Stadt,56,Sanierungsfall,1,18.1,92000
+167,6,1938,Graz Umland,725,Renovierungsbeduerftig,0,2.2,287000
+165,6,2010,Klagenfurt,355,Neuwertig,0,4.0,444000
+195,7,1942,Graz Umland,493,Gut,1,15.8,404000
+109,3,2018,Klagenfurt,404,Sanierungsfall,0,12.3,193000
+52,2,1924,Land / Dorf,248,Sanierungsfall,1,3.3,69000
+91,4,1943,Graz Umland,424,Neuwertig,1,4.5,261000
+111,4,1983,Wien Innere Stadt,596,Gut,0,12.3,613000
+65,1,1977,Graz Zentrum,252,Gut,0,7.1,224000
+184,7,1992,Wien Floridsdorf,1039,Neuwertig,0,0.5,793000
+211,7,1962,Graz Umland,1152,Gut,0,23.8,498000
+132,5,1920,Linz Zentrum,696,Gut,1,3.0,444000
+110,4,1984,Graz Umland,253,Gut,1,1.5,310000
+52,1,1973,Wien Wieden,195,Neuwertig,0,10.7,252000
+180,6,1973,Graz Zentrum,852,Gut,1,6.6,635000
+113,4,1959,Salzburg Stadt,665,Neuwertig,0,7.0,539000
+97,4,2013,Wien Innere Stadt,122,Gut,0,6.3,598000
+132,5,2003,Wien Floridsdorf,366,Neuwertig,1,0.8,499000
+84,1,1939,Klagenfurt,239,Sanierungsfall,0,1.5,122000
+117,5,1924,Wien Innere Stadt,302,Neuwertig,1,13.7,494000
+45,2,1939,Graz Umland,231,Gut,0,20.8,97000
+159,5,1925,Wien Floridsdorf,225,Neuwertig,1,0.6,416000
+105,3,1994,Wien Wieden,307,Neuwertig,1,7.2,527000
+162,6,1985,Graz Umland,748,Neuwertig,0,5.2,479000
+101,4,1968,Linz Zentrum,318,Neuwertig,1,0.5,361000
+104,3,1982,Wien Wieden,197,Neuwertig,0,7.2,497000
+55,3,2004,Wien Innere Stadt,227,Gut,0,5.0,369000
+144,4,2007,Wien Wieden,534,Gut,0,2.7,743000
+71,2,1965,Salzburg Stadt,420,Neuwertig,1,9.5,368000
+88,1,1982,Klagenfurt,422,Gut,1,17.0,190000
+110,3,1980,Wien Wieden,653,Gut,1,12.6,553000
+115,5,2019,Graz Zentrum,241,Neuwertig,1,24.8,411000
+33,3,1999,Graz Zentrum,160,Gut,0,1.7,136000
+100,4,1953,Graz Zentrum,385,Neuwertig,1,6.2,400000
+146,5,2013,Wien Floridsdorf,675,Neuwertig,1,4.0,614000
+93,3,1961,Wien Innere Stadt,320,Gut,1,4.6,540000
+100,4,1999,Linz Zentrum,222,Sanierungsfall,1,0.4,232000
+117,3,2022,Graz Zentrum,166,Sanierungsfall,1,3.3,298000
+104,3,2004,Graz Zentrum,543,Sanierungsfall,0,4.1,280000
+64,3,1931,Wien Floridsdorf,327,Gut,1,3.7,188000
+108,3,1941,Land / Dorf,214,Neuwertig,1,3.2,196000
+155,5,2003,Salzburg Stadt,666,Gut,1,2.8,780000
+63,2,1932,Graz Umland,299,Neuwertig,0,2.5,183000
+93,4,1921,Wien Floridsdorf,361,Neuwertig,0,2.3,259000
+48,1,1947,Klagenfurt,131,Neuwertig,1,14.1,97000
+152,5,1971,Klagenfurt,825,Gut,1,9.9,345000
+106,4,1933,Wien Innere Stadt,454,Gut,1,4.9,544000
+72,4,1936,Land / Dorf,335,Neuwertig,1,3.4,153000
+114,4,1955,Salzburg Stadt,494,Renovierungsbeduerftig,1,6.6,428000
+56,2,1982,Wien Innere Stadt,261,Gut,1,8.8,302000
+63,3,1977,Innsbruck,119,Renovierungsbeduerftig,0,0.5,207000
+44,1,2003,Wien Wieden,248,Neuwertig,0,1.8,248000
+62,1,2022,Wien Innere Stadt,159,Gut,1,10.5,357000
+171,6,1923,Wien Wieden,892,Neuwertig,0,5.5,736000
+77,4,1992,Graz Umland,423,Gut,0,2.6,245000
+131,5,1937,Salzburg Stadt,567,Neuwertig,1,12.5,535000
+72,2,1957,Graz Umland,293,Neuwertig,0,2.3,212000
+144,4,1955,Wien Wieden,248,Gut,1,0.2,633000
+64,2,1993,Wien Wieden,211,Gut,0,1.7,310000
+112,5,1946,Klagenfurt,463,Neuwertig,1,13.3,255000
+112,3,2013,Land / Dorf,178,Sanierungsfall,0,2.2,144000
+215,7,1960,Innsbruck,373,Neuwertig,1,4.4,927000
+138,5,2005,Wien Wieden,824,Gut,1,2.4,843000
+83,2,2019,Klagenfurt,232,Gut,0,7.1,226000
+141,5,1973,Salzburg Stadt,406,Gut,0,5.6,477000
+206,8,1930,Linz Zentrum,496,Gut,0,1.0,550000
+37,2,1993,Wien Wieden,159,Neuwertig,0,0.7,205000
+72,2,1964,Land / Dorf,250,Renovierungsbeduerftig,0,5.3,102000
+99,2,1955,Graz Umland,494,Neuwertig,0,0.4,292000
+91,3,1967,Wien Innere Stadt,333,Neuwertig,1,13.7,525000
+95,3,1951,Wien Floridsdorf,121,Gut,0,6.0,200000
+51,3,1949,Graz Umland,179,Sanierungsfall,0,32.0,67000
+173,8,2023,Wien Innere Stadt,253,Renovierungsbeduerftig,0,13.0,730000
+46,3,1949,Graz Zentrum,238,Sanierungsfall,1,6.7,131000
+101,3,1968,Graz Umland,176,Gut,1,5.4,227000
+157,6,1995,Land / Dorf,352,Gut,1,18.6,259000
+109,5,1943,Wien Innere Stadt,371,Gut,1,4.8,605000
+66,3,1984,Linz Zentrum,141,Sanierungsfall,1,9.9,137000
+49,1,2014,Land / Dorf,186,Gut,0,3.5,105000
+100,5,2005,Klagenfurt,341,Gut,0,5.8,217000
+76,3,1922,Land / Dorf,439,Gut,1,8.7,144000
+119,4,1962,Wien Wieden,193,Gut,0,8.4,384000
+47,1,1920,Klagenfurt,187,Neuwertig,1,8.2,104000
+147,6,1983,Land / Dorf,685,Gut,1,3.1,326000
+115,4,1954,Graz Zentrum,208,Gut,1,5.4,368000
+119,5,2013,Graz Umland,506,Renovierungsbeduerftig,1,5.1,354000
+175,6,1938,Linz Zentrum,936,Gut,1,1.7,545000
+90,3,2009,Graz Umland,448,Renovierungsbeduerftig,0,19.3,184000
+77,3,1955,Wien Floridsdorf,438,Gut,0,0.7,259000
+85,4,2016,Land / Dorf,396,Renovierungsbeduerftig,1,4.7,172000
+101,3,1940,Land / Dorf,312,Neuwertig,1,10.4,157000
+106,3,1948,Graz Zentrum,596,Sanierungsfall,0,0.3,299000
+73,3,1956,Klagenfurt,167,Gut,0,1.1,163000
+30,1,2023,Graz Zentrum,120,Gut,0,10.5,105000
+85,2,1997,Innsbruck,414,Neuwertig,1,4.1,399000
+126,4,2005,Linz Zentrum,679,Gut,0,5.0,463000
+116,4,1978,Graz Umland,650,Gut,0,6.9,325000
+164,6,2003,Wien Wieden,264,Renovierungsbeduerftig,0,0.6,628000
+198,5,1985,Salzburg Stadt,928,Sanierungsfall,1,9.9,624000
+144,5,1990,Graz Zentrum,314,Gut,1,1.5,511000
+172,7,2007,Wien Floridsdorf,850,Gut,1,7.4,718000
+145,5,2023,Wien Wieden,662,Gut,1,8.5,713000
+187,7,1980,Land / Dorf,387,Renovierungsbeduerftig,0,14.4,227000
+193,8,1966,Wien Wieden,1003,Renovierungsbeduerftig,1,0.9,890000
+153,6,1988,Innsbruck,523,Gut,1,1.0,707000
+142,6,1997,Klagenfurt,541,Sanierungsfall,1,9.3,270000
+101,1,2023,Wien Innere Stadt,592,Gut,1,4.9,854000
+108,5,1993,Linz Zentrum,470,Renovierungsbeduerftig,1,0.7,360000
+95,4,2020,Linz Zentrum,382,Sanierungsfall,0,2.5,218000
+138,7,1996,Graz Zentrum,177,Renovierungsbeduerftig,0,17.4,315000
+78,2,2019,Salzburg Stadt,168,Neuwertig,1,4.5,374000
+101,2,1998,Graz Umland,134,Gut,0,14.1,231000
+30,1,2012,Graz Umland,84,Neuwertig,1,8.0,98000
+188,6,1940,Graz Umland,536,Renovierungsbeduerftig,0,10.3,278000
+100,4,2024,Klagenfurt,375,Gut,1,1.9,331000
+131,6,1956,Salzburg Stadt,591,Gut,1,4.6,606000
+176,6,2003,Graz Zentrum,363,Sanierungsfall,1,4.8,407000
+124,4,1961,Land / Dorf,507,Neuwertig,1,8.6,249000
+175,7,1968,Klagenfurt,980,Gut,1,4.5,538000
+54,2,1998,Land / Dorf,113,Gut,1,7.4,83000
+218,8,1976,Innsbruck,951,Gut,1,13.1,876000
+159,7,1995,Graz Zentrum,226,Neuwertig,1,2.7,671000
+119,5,1928,Innsbruck,446,Neuwertig,1,2.6,459000
+174,7,2007,Graz Zentrum,828,Gut,1,2.2,795000
+57,2,1962,Wien Floridsdorf,78,Gut,0,2.2,140000
+97,2,2002,Graz Umland,272,Gut,0,2.7,240000
+175,6,1949,Land / Dorf,947,Neuwertig,1,1.0,369000
+30,1,1982,Linz Zentrum,68,Gut,0,1.8,98000
+135,5,1981,Graz Zentrum,630,Gut,1,0.9,518000
+134,4,1934,Graz Umland,555,Gut,0,7.2,263000
+199,7,1969,Wien Floridsdorf,395,Renovierungsbeduerftig,0,13.7,388000
+39,1,1986,Salzburg Stadt,186,Gut,1,5.2,176000
+182,5,2007,Graz Zentrum,683,Gut,0,14.3,570000
+85,4,2013,Linz Zentrum,148,Sanierungsfall,1,4.5,190000
+90,2,1960,Graz Zentrum,518,Gut,1,0.3,384000
+55,2,1987,Graz Zentrum,196,Gut,1,2.2,209000
+61,3,1938,Land / Dorf,291,Neuwertig,0,3.2,112000
+128,5,2014,Graz Zentrum,287,Neuwertig,0,3.5,548000
+60,3,2011,Wien Innere Stadt,112,Neuwertig,1,8.0,414000
+143,5,2024,Graz Zentrum,680,Renovierungsbeduerftig,0,4.0,619000
+80,3,1971,Linz Zentrum,355,Renovierungsbeduerftig,1,7.0,258000
+55,3,1957,Wien Innere Stadt,138,Neuwertig,1,3.1,293000
+86,3,1999,Graz Zentrum,411,Neuwertig,0,2.7,417000
+125,3,1995,Wien Wieden,453,Gut,1,14.7,551000
+98,3,1942,Linz Zentrum,282,Gut,1,18.1,215000
+112,5,1976,Innsbruck,557,Gut,1,4.2,506000
+141,5,1987,Land / Dorf,587,Gut,0,10.4,310000
+159,7,1967,Graz Zentrum,578,Sanierungsfall,1,6.1,432000
+96,3,1958,Klagenfurt,471,Gut,0,8.1,212000
+63,2,1945,Wien Floridsdorf,240,Gut,1,0.2,182000
+113,5,1963,Innsbruck,645,Gut,1,1.0,535000
+131,5,1945,Linz Zentrum,672,Gut,1,0.5,388000
+44,2,1951,Innsbruck,128,Sanierungsfall,1,1.0,97000
+70,3,1939,Innsbruck,240,Neuwertig,1,3.8,278000
+78,2,1959,Linz Zentrum,452,Renovierungsbeduerftig,1,9.1,238000
+101,3,1986,Wien Floridsdorf,555,Renovierungsbeduerftig,0,0.3,262000
+76,3,1959,Linz Zentrum,161,Sanierungsfall,1,1.5,155000
+142,5,1934,Klagenfurt,357,Gut,0,2.1,303000
+38,3,2004,Land / Dorf,112,Gut,1,7.5,74000
+39,1,1965,Land / Dorf,212,Renovierungsbeduerftig,0,0.5,71000
+95,2,1981,Wien Wieden,537,Renovierungsbeduerftig,0,0.2,451000
+102,4,1974,Linz Zentrum,515,Gut,1,4.1,384000
+45,2,1973,Wien Wieden,114,Renovierungsbeduerftig,0,8.3,128000
+83,3,1966,Salzburg Stadt,453,Gut,1,1.7,368000
+92,4,1999,Land / Dorf,125,Gut,0,4.2,156000
+92,4,2009,Wien Innere Stadt,297,Renovierungsbeduerftig,0,2.7,449000
+117,4,2014,Salzburg Stadt,352,Gut,1,9.0,579000
+80,2,1966,Land / Dorf,302,Gut,1,4.1,159000
+177,6,1955,Klagenfurt,689,Sanierungsfall,1,18.6,244000
+132,5,1928,Graz Zentrum,301,Renovierungsbeduerftig,0,9.6,275000
+74,2,1966,Wien Wieden,161,Renovierungsbeduerftig,0,11.7,240000
+114,4,2024,Land / Dorf,577,Gut,0,0.8,263000
+116,4,1947,Land / Dorf,182,Sanierungsfall,0,3.2,122000
+165,6,2008,Linz Zentrum,589,Neuwertig,1,6.1,738000
+83,3,1999,Land / Dorf,176,Gut,0,19.3,140000
+145,5,1989,Wien Innere Stadt,396,Gut,1,0.3,878000
+112,5,1979,Salzburg Stadt,283,Renovierungsbeduerftig,1,2.6,426000
+177,6,1999,Wien Innere Stadt,814,Sanierungsfall,0,3.9,791000
+168,6,1930,Land / Dorf,569,Renovierungsbeduerftig,1,1.6,286000
+119,3,1933,Salzburg Stadt,314,Gut,0,1.7,410000
+98,3,1940,Land / Dorf,509,Gut,1,1.9,208000
+133,5,2000,Linz Zentrum,214,Gut,0,12.2,360000
+102,4,1965,Wien Innere Stadt,498,Gut,1,1.2,666000
+186,7,1941,Wien Innere Stadt,445,Neuwertig,0,0.7,1032000
+114,5,1924,Graz Zentrum,639,Gut,0,0.2,371000
+92,5,1971,Innsbruck,113,Renovierungsbeduerftig,0,16.1,198000
+89,3,1961,Wien Wieden,345,Renovierungsbeduerftig,0,1.3,330000
+55,1,1938,Klagenfurt,230,Renovierungsbeduerftig,1,4.2,117000
+135,4,1922,Wien Floridsdorf,536,Gut,0,8.3,279000
+73,2,1999,Graz Umland,373,Gut,1,5.3,216000
+159,5,2001,Wien Floridsdorf,276,Neuwertig,1,2.3,592000
+52,2,1945,Graz Umland,166,Gut,0,0.2,109000
+116,5,1971,Graz Umland,620,Gut,0,1.9,369000
+162,7,1946,Wien Innere Stadt,885,Gut,0,17.1,773000
+30,1,1962,Linz Zentrum,108,Neuwertig,1,0.3,102000
+201,9,1931,Innsbruck,780,Gut,0,5.9,677000
+91,3,2019,Land / Dorf,443,Gut,1,4.0,248000
+116,3,1995,Graz Zentrum,573,Gut,0,0.3,455000
+136,6,2014,Klagenfurt,743,Neuwertig,0,4.1,395000
+143,4,1951,Klagenfurt,751,Gut,0,3.6,316000
+122,4,2011,Land / Dorf,389,Gut,1,1.2,284000
+155,6,1974,Graz Zentrum,669,Gut,1,0.9,536000
+133,5,1940,Klagenfurt,468,Gut,1,0.2,332000
+189,7,1954,Linz Zentrum,334,Neuwertig,0,17.0,481000
+134,4,2005,Wien Innere Stadt,689,Sanierungsfall,0,2.6,664000
+198,7,2001,Wien Floridsdorf,810,Neuwertig,1,14.0,692000
+151,6,1995,Salzburg Stadt,223,Gut,1,5.3,558000
+30,1,1943,Wien Wieden,133,Neuwertig,1,8.0,140000
+227,7,1988,Graz Umland,581,Gut,0,11.6,466000
+84,2,2018,Innsbruck,129,Gut,1,0.9,386000
+177,6,1925,Wien Wieden,728,Renovierungsbeduerftig,0,3.1,546000
+111,4,1953,Graz Umland,523,Gut,1,1.7,309000
+158,6,1928,Wien Floridsdorf,582,Gut,0,5.3,363000
+79,2,1930,Linz Zentrum,97,Neuwertig,1,0.2,206000
+138,3,2024,Wien Floridsdorf,548,Neuwertig,0,4.0,515000
+99,4,1945,Land / Dorf,122,Gut,1,2.5,182000
+181,6,1938,Wien Innere Stadt,1022,Gut,1,1.6,1083000
+130,5,1927,Land / Dorf,323,Gut,1,3.9,183000
+152,5,2023,Innsbruck,818,Sanierungsfall,1,4.0,541000
+30,1,1969,Klagenfurt,38,Renovierungsbeduerftig,0,2.9,44000
+106,4,2003,Klagenfurt,177,Sanierungsfall,1,4.5,166000
+128,6,1946,Wien Wieden,431,Gut,1,0.8,623000
+120,5,1987,Land / Dorf,581,Renovierungsbeduerftig,1,8.7,221000
+153,6,2013,Linz Zentrum,876,Gut,0,9.3,641000
+94,4,1990,Land / Dorf,348,Gut,0,13.2,159000
+112,3,1974,Klagenfurt,325,Sanierungsfall,0,5.5,173000
+163,5,1942,Linz Zentrum,230,Gut,1,1.9,420000
+30,1,1944,Graz Zentrum,120,Renovierungsbeduerftig,0,17.2,70000
+137,6,1982,Wien Wieden,414,Renovierungsbeduerftig,0,4.2,523000
+95,5,1967,Wien Wieden,529,Neuwertig,1,3.4,562000
+69,3,1924,Graz Zentrum,242,Gut,1,1.3,221000
+125,5,1940,Klagenfurt,609,Gut,1,5.0,297000
+165,5,1965,Linz Zentrum,870,Sanierungsfall,0,17.2,420000
+157,5,1938,Graz Umland,262,Renovierungsbeduerftig,0,4.1,244000
+104,5,1978,Wien Floridsdorf,345,Neuwertig,1,14.7,307000
+149,5,1951,Linz Zentrum,818,Neuwertig,0,10.7,581000
+149,5,1950,Salzburg Stadt,482,Neuwertig,1,20.1,488000
+106,2,1931,Land / Dorf,415,Gut,0,10.2,142000
+79,4,1972,Innsbruck,426,Neuwertig,1,2.4,369000
+81,3,1939,Salzburg Stadt,188,Renovierungsbeduerftig,0,11.0,218000
+148,4,1986,Land / Dorf,813,Gut,1,1.3,372000
+108,3,2018,Graz Umland,335,Renovierungsbeduerftig,1,0.4,257000
+63,1,2015,Land / Dorf,255,Gut,0,4.7,155000
+34,1,1990,Graz Zentrum,94,Gut,1,7.8,117000
+147,5,2004,Wien Wieden,548,Neuwertig,1,15.2,726000
+85,3,2016,Graz Umland,122,Renovierungsbeduerftig,1,0.3,176000
+125,5,1991,Wien Wieden,189,Neuwertig,0,3.2,672000
+166,6,1946,Wien Wieden,530,Neuwertig,0,6.1,698000
+51,3,1972,Klagenfurt,143,Neuwertig,1,1.9,123000
+108,4,2009,Innsbruck,449,Renovierungsbeduerftig,1,8.7,483000
+102,6,1990,Wien Floridsdorf,141,Neuwertig,1,0.9,349000
+127,4,1958,Klagenfurt,255,Gut,0,12.9,247000
+166,5,1937,Wien Innere Stadt,366,Renovierungsbeduerftig,1,9.8,675000
+50,1,1935,Wien Floridsdorf,166,Renovierungsbeduerftig,0,2.5,114000
+136,5,1959,Innsbruck,324,Neuwertig,0,4.0,557000
+156,4,2004,Graz Zentrum,290,Neuwertig,1,1.0,639000
+102,4,1978,Innsbruck,415,Gut,1,14.7,407000
+104,2,1926,Klagenfurt,496,Neuwertig,1,3.9,258000
+129,5,2016,Wien Innere Stadt,579,Gut,0,2.8,879000
+126,3,1962,Wien Innere Stadt,318,Gut,0,11.8,579000
+136,5,1961,Land / Dorf,721,Gut,1,3.2,274000
+135,5,2006,Linz Zentrum,558,Neuwertig,0,0.5,594000
+66,4,1959,Linz Zentrum,274,Gut,1,5.7,224000
+155,5,1984,Graz Umland,344,Neuwertig,1,1.7,470000
+163,6,2016,Graz Umland,385,Gut,0,5.6,452000
+118,4,1974,Salzburg Stadt,410,Neuwertig,1,4.1,647000
+43,1,1984,Linz Zentrum,101,Sanierungsfall,1,0.5,103000
+105,3,1957,Wien Wieden,473,Gut,1,12.6,434000
+119,5,2013,Salzburg Stadt,319,Neuwertig,0,5.2,609000
+58,2,1927,Salzburg Stadt,112,Neuwertig,1,8.4,218000
+94,5,1949,Wien Wieden,181,Gut,1,26.9,245000
+47,2,2024,Graz Zentrum,85,Neuwertig,1,4.7,231000
+137,4,1970,Innsbruck,454,Neuwertig,0,0.8,553000
+117,4,1938,Salzburg Stadt,142,Renovierungsbeduerftig,0,13.6,277000
+36,1,1963,Wien Wieden,137,Gut,1,14.2,145000
+126,5,1946,Wien Innere Stadt,332,Neuwertig,1,1.5,710000
+107,3,1975,Linz Zentrum,412,Gut,1,3.0,325000
+133,4,1944,Graz Umland,757,Gut,1,2.0,393000
+92,3,1961,Land / Dorf,494,Sanierungsfall,0,1.6,126000
+74,3,2015,Linz Zentrum,294,Neuwertig,1,12.4,258000
+75,4,1928,Land / Dorf,241,Renovierungsbeduerftig,0,1.2,112000
+86,4,2000,Wien Floridsdorf,391,Renovierungsbeduerftig,0,4.6,284000
+111,4,1928,Graz Umland,625,Neuwertig,0,2.0,294000
+117,4,1968,Wien Wieden,415,Neuwertig,1,4.0,626000
+101,4,1990,Linz Zentrum,169,Gut,0,19.1,266000
+91,2,2020,Wien Wieden,444,Renovierungsbeduerftig,1,5.7,422000
+94,2,1946,Graz Umland,118,Gut,0,3.5,198000
+223,8,1925,Graz Zentrum,1086,Gut,0,2.1,722000
+75,2,1998,Wien Wieden,121,Renovierungsbeduerftig,1,7.0,267000
+85,3,2013,Wien Innere Stadt,145,Renovierungsbeduerftig,0,7.3,341000
+258,9,1979,Linz Zentrum,1278,Gut,0,8.2,798000
+129,5,1926,Land / Dorf,582,Gut,1,2.5,250000
+48,2,1972,Wien Wieden,187,Renovierungsbeduerftig,1,1.7,201000
+148,6,1961,Graz Umland,761,Gut,1,2.0,415000
+69,3,1967,Wien Floridsdorf,365,Renovierungsbeduerftig,1,5.4,225000
+151,5,1925,Klagenfurt,513,Neuwertig,0,7.2,373000
+101,4,1953,Graz Umland,604,Neuwertig,0,6.8,312000
+90,3,2024,Land / Dorf,262,Renovierungsbeduerftig,0,4.5,138000
+182,6,1924,Wien Floridsdorf,368,Gut,1,20.4,333000
+135,7,2016,Wien Innere Stadt,710,Neuwertig,0,2.7,1008000
+154,6,1974,Linz Zentrum,492,Neuwertig,0,15.6,480000
+130,5,1981,Salzburg Stadt,702,Gut,1,3.4,592000
+90,3,2018,Land / Dorf,134,Renovierungsbeduerftig,1,4.3,129000
+138,6,1942,Klagenfurt,239,Neuwertig,0,39.3,163000
+164,6,2023,Klagenfurt,229,Neuwertig,1,6.0,467000
+116,5,1949,Salzburg Stadt,474,Gut,0,13.4,345000
+191,7,1956,Graz Zentrum,992,Sanierungsfall,1,9.8,498000
+148,6,1967,Graz Umland,464,Gut,1,4.8,387000
+120,5,1983,Wien Wieden,196,Sanierungsfall,1,3.6,312000
+121,5,1953,Graz Umland,362,Renovierungsbeduerftig,0,7.0,207000
+116,4,2003,Graz Zentrum,333,Gut,1,6.9,420000
+54,3,1922,Wien Innere Stadt,232,Renovierungsbeduerftig,0,11.8,204000
+106,3,1989,Wien Floridsdorf,459,Gut,1,8.2,342000
+120,4,1988,Linz Zentrum,203,Gut,1,3.9,336000
+91,3,1976,Graz Zentrum,293,Gut,1,8.2,304000
+125,3,1984,Land / Dorf,536,Renovierungsbeduerftig,1,3.2,215000
+111,5,1998,Graz Umland,271,Renovierungsbeduerftig,1,0.9,253000
+145,4,2014,Land / Dorf,457,Renovierungsbeduerftig,1,6.5,283000
+140,5,1942,Salzburg Stadt,580,Sanierungsfall,0,1.1,413000
+118,4,1970,Wien Innere Stadt,370,Gut,1,0.6,703000
+48,2,1979,Wien Floridsdorf,65,Renovierungsbeduerftig,1,5.5,97000
+191,7,1956,Innsbruck,433,Renovierungsbeduerftig,0,6.5,526000
+104,4,2022,Linz Zentrum,512,Neuwertig,1,1.3,479000
+106,4,1973,Graz Zentrum,254,Neuwertig,0,6.5,372000
+95,3,1982,Linz Zentrum,487,Gut,1,6.9,362000
+88,3,1940,Land / Dorf,303,Renovierungsbeduerftig,0,2.8,120000
+179,7,1963,Graz Zentrum,621,Gut,0,9.7,548000
+172,4,1985,Wien Innere Stadt,843,Renovierungsbeduerftig,1,0.5,934000
+130,4,1964,Graz Zentrum,395,Neuwertig,1,6.7,451000
+105,3,2000,Land / Dorf,246,Gut,1,0.4,213000
+138,5,1934,Innsbruck,235,Gut,1,0.9,414000
+113,3,1936,Klagenfurt,500,Neuwertig,0,1.8,318000
+101,3,1955,Land / Dorf,349,Renovierungsbeduerftig,0,10.9,170000
+125,4,1953,Wien Wieden,636,Neuwertig,1,0.5,633000
+90,4,2005,Wien Floridsdorf,306,Sanierungsfall,1,7.0,208000
+121,5,2011,Wien Innere Stadt,386,Neuwertig,1,4.9,929000
+119,3,1969,Wien Innere Stadt,314,Sanierungsfall,0,0.3,428000
+137,5,1973,Klagenfurt,296,Gut,0,1.8,281000
+82,4,1950,Land / Dorf,425,Neuwertig,0,10.5,188000
+142,4,1975,Wien Wieden,235,Neuwertig,1,2.6,681000
+69,2,1994,Innsbruck,382,Neuwertig,0,9.7,343000
+84,3,1995,Linz Zentrum,112,Gut,1,1.3,295000
+86,3,2021,Wien Innere Stadt,319,Renovierungsbeduerftig,0,7.5,486000
+62,4,1980,Land / Dorf,92,Gut,1,1.9,110000
+156,5,1955,Klagenfurt,771,Gut,0,1.1,364000
+66,3,1927,Linz Zentrum,146,Gut,1,3.0,161000
+79,2,1992,Innsbruck,309,Gut,1,5.3,367000
+166,6,2004,Graz Zentrum,929,Gut,0,0.5,775000
+84,4,1978,Innsbruck,363,Gut,0,2.1,350000
+102,3,2016,Graz Umland,210,Renovierungsbeduerftig,0,2.0,257000
+64,2,1953,Land / Dorf,322,Sanierungsfall,1,1.6,94000
+147,5,1925,Wien Innere Stadt,488,Gut,1,3.2,761000
+148,4,1986,Wien Wieden,187,Neuwertig,0,0.4,687000
+143,6,1932,Land / Dorf,506,Neuwertig,1,12.9,280000
+134,4,1928,Wien Floridsdorf,683,Gut,0,6.9,388000
+113,2,1993,Graz Zentrum,369,Gut,1,0.4,432000
+86,4,1965,Innsbruck,416,Sanierungsfall,1,1.0,269000
+73,2,1983,Wien Wieden,335,Gut,1,1.9,369000
+168,6,1998,Linz Zentrum,570,Gut,0,2.5,550000
+144,6,1960,Wien Floridsdorf,396,Renovierungsbeduerftig,0,29.5,218000
+79,3,1984,Wien Wieden,370,Gut,1,6.9,397000
+112,4,1976,Land / Dorf,333,Renovierungsbeduerftig,0,0.8,168000
+96,2,1980,Wien Wieden,194,Neuwertig,1,2.6,434000
+59,1,1993,Wien Innere Stadt,162,Gut,1,2.7,343000
+118,4,1959,Salzburg Stadt,638,Sanierungsfall,1,9.5,388000
+91,4,1972,Klagenfurt,233,Renovierungsbeduerftig,1,2.9,178000
+67,3,1982,Wien Wieden,156,Renovierungsbeduerftig,1,4.1,274000
+43,1,1934,Innsbruck,79,Gut,1,12.5,124000
+40,1,1942,Linz Zentrum,59,Renovierungsbeduerftig,0,2.0,95000
+93,2,1929,Klagenfurt,548,Gut,1,10.9,210000
+106,4,1940,Wien Wieden,400,Gut,0,3.4,453000
+71,3,1966,Land / Dorf,334,Neuwertig,1,1.7,158000
+139,7,2018,Salzburg Stadt,683,Neuwertig,1,3.6,791000
+107,4,2016,Klagenfurt,309,Gut,1,5.4,335000
+136,4,2000,Graz Zentrum,685,Neuwertig,0,5.1,572000
+102,4,1978,Land / Dorf,593,Renovierungsbeduerftig,0,4.0,159000
+75,2,1941,Salzburg Stadt,357,Renovierungsbeduerftig,1,1.0,258000
+115,4,1957,Wien Wieden,531,Sanierungsfall,1,14.5,300000
+53,2,2000,Land / Dorf,174,Neuwertig,0,2.2,111000
+134,4,2015,Innsbruck,702,Sanierungsfall,1,5.9,441000
+68,1,2021,Graz Zentrum,111,Neuwertig,1,5.1,278000
+151,6,1960,Linz Zentrum,725,Gut,1,2.3,440000
+95,4,1971,Graz Zentrum,279,Renovierungsbeduerftig,1,13.3,272000
+158,6,1973,Linz Zentrum,619,Neuwertig,1,0.6,522000
+59,3,1925,Land / Dorf,324,Neuwertig,1,3.3,120000
+80,4,1932,Klagenfurt,328,Neuwertig,0,13.0,172000
+127,5,1924,Wien Floridsdorf,168,Gut,1,0.3,296000
+163,5,1997,Land / Dorf,761,Renovierungsbeduerftig,1,12.4,292000
+185,7,1943,Graz Umland,1047,Neuwertig,1,3.0,609000
+112,5,1993,Innsbruck,480,Neuwertig,1,3.8,541000
+193,7,1959,Innsbruck,1030,Gut,1,4.5,789000
+97,4,2003,Graz Umland,501,Neuwertig,0,0.3,352000
+159,5,1932,Graz Umland,848,Renovierungsbeduerftig,0,2.5,378000
+68,2,1954,Graz Umland,194,Sanierungsfall,0,1.3,117000
+129,5,1941,Klagenfurt,448,Renovierungsbeduerftig,1,13.5,227000
+30,1,1965,Graz Zentrum,158,Renovierungsbeduerftig,1,6.5,100000
+60,3,1979,Wien Floridsdorf,334,Gut,0,2.3,207000
+131,3,1937,Graz Zentrum,250,Renovierungsbeduerftig,0,2.4,302000
+51,2,1990,Wien Wieden,106,Neuwertig,1,0.6,302000
+129,5,2021,Graz Zentrum,370,Neuwertig,0,0.9,566000
+151,4,1924,Wien Wieden,740,Gut,0,10.7,563000
+87,4,1929,Wien Innere Stadt,470,Neuwertig,0,0.2,524000
+66,2,2019,Innsbruck,263,Renovierungsbeduerftig,1,2.3,273000
+89,3,1988,Wien Innere Stadt,155,Gut,1,12.8,357000
+67,4,2016,Linz Zentrum,178,Sanierungsfall,1,10.4,153000
+105,5,1994,Innsbruck,558,Gut,0,3.9,520000
+115,5,1995,Innsbruck,330,Gut,0,16.2,385000
+96,4,1936,Graz Umland,163,Renovierungsbeduerftig,1,14.8,142000
+185,6,1973,Wien Wieden,490,Neuwertig,1,12.3,939000
+78,4,1958,Land / Dorf,396,Gut,0,3.8,159000
+173,7,2007,Klagenfurt,617,Gut,1,0.2,408000
+63,2,1924,Salzburg Stadt,127,Sanierungsfall,1,11.0,113000
+113,3,1921,Wien Innere Stadt,305,Renovierungsbeduerftig,1,1.1,425000
+163,6,1978,Wien Innere Stadt,942,Neuwertig,0,1.4,1121000
+161,6,2021,Graz Zentrum,527,Gut,0,5.9,628000
+91,2,2024,Wien Wieden,302,Gut,0,5.3,439000
+135,5,1982,Klagenfurt,261,Neuwertig,1,13.8,340000
+129,4,1965,Wien Floridsdorf,343,Gut,1,2.4,329000
+86,3,1948,Wien Floridsdorf,440,Gut,1,19.1,227000
+138,5,2023,Land / Dorf,686,Neuwertig,0,1.1,376000
+194,6,1939,Klagenfurt,638,Gut,0,2.9,418000
+131,5,1933,Wien Floridsdorf,719,Neuwertig,1,1.3,448000
+135,4,1973,Graz Zentrum,408,Gut,1,12.7,340000
+140,5,1961,Linz Zentrum,749,Neuwertig,0,4.1,536000
+44,1,1972,Salzburg Stadt,59,Renovierungsbeduerftig,1,2.9,130000
+131,6,2014,Land / Dorf,376,Neuwertig,1,14.3,297000
+64,2,1948,Klagenfurt,339,Renovierungsbeduerftig,1,1.2,153000
+83,4,2012,Land / Dorf,459,Neuwertig,1,1.3,234000
+207,9,1942,Wien Innere Stadt,1000,Gut,0,2.7,1196000
+99,3,1953,Wien Floridsdorf,437,Gut,1,6.4,320000
+77,1,1920,Linz Zentrum,394,Neuwertig,1,0.2,287000
+162,7,1991,Wien Innere Stadt,745,Gut,1,1.1,1115000
+67,2,2010,Graz Zentrum,162,Renovierungsbeduerftig,1,10.0,228000
+90,3,2013,Wien Wieden,309,Sanierungsfall,0,5.1,291000
+166,5,1937,Land / Dorf,726,Gut,1,1.3,275000
+112,4,2000,Wien Innere Stadt,450,Neuwertig,1,7.5,777000
+40,2,1934,Wien Wieden,218,Renovierungsbeduerftig,0,0.7,153000
+134,5,1985,Wien Wieden,466,Gut,1,7.0,490000
+92,4,1993,Wien Wieden,189,Neuwertig,0,2.7,425000
+179,7,1936,Linz Zentrum,399,Renovierungsbeduerftig,1,14.8,361000
+83,3,1931,Graz Zentrum,437,Gut,0,1.7,285000
+157,5,1927,Land / Dorf,195,Gut,0,2.8,192000
+190,7,1994,Wien Floridsdorf,1021,Gut,1,2.9,692000
+72,3,1984,Linz Zentrum,106,Gut,1,0.7,224000
+101,4,1932,Salzburg Stadt,311,Neuwertig,1,1.3,435000
+127,4,1972,Salzburg Stadt,640,Renovierungsbeduerftig,1,3.1,484000
+71,3,2003,Innsbruck,224,Neuwertig,0,1.4,363000
+122,5,1944,Wien Floridsdorf,628,Renovierungsbeduerftig,1,2.4,299000
+100,3,1983,Linz Zentrum,168,Renovierungsbeduerftig,1,15.3,207000
+99,3,1950,Klagenfurt,362,Renovierungsbeduerftig,0,4.0,214000
+112,3,1947,Klagenfurt,448,Neuwertig,1,2.8,267000
+113,4,1961,Salzburg Stadt,619,Gut,0,3.2,485000
+117,5,1956,Salzburg Stadt,193,Gut,0,0.2,372000
+83,4,1972,Klagenfurt,234,Gut,1,6.4,179000
+85,2,1941,Salzburg Stadt,371,Sanierungsfall,1,1.3,258000
+105,3,1960,Land / Dorf,620,Gut,1,24.1,197000
+108,4,1985,Wien Wieden,569,Renovierungsbeduerftig,1,0.2,499000
+90,4,1960,Graz Zentrum,474,Neuwertig,0,9.2,344000
+125,4,1988,Wien Wieden,460,Gut,1,15.4,478000
+30,1,1932,Wien Innere Stadt,117,Neuwertig,0,0.3,161000
+77,2,1934,Graz Umland,410,Renovierungsbeduerftig,0,16.8,133000
+97,4,2010,Wien Floridsdorf,521,Neuwertig,0,1.3,426000
+71,2,1968,Graz Umland,359,Gut,0,2.1,210000
+183,6,1983,Graz Umland,939,Renovierungsbeduerftig,0,12.2,421000
+111,4,1997,Salzburg Stadt,602,Gut,1,1.7,600000
+118,5,1935,Land / Dorf,206,Neuwertig,1,12.3,190000
+88,2,2022,Klagenfurt,229,Neuwertig,1,1.0,277000
+109,3,1964,Graz Zentrum,642,Gut,0,6.6,461000
+55,3,2013,Graz Zentrum,210,Gut,1,4.5,208000
+102,4,1963,Innsbruck,209,Neuwertig,0,14.0,334000
+68,3,1962,Wien Wieden,246,Gut,1,4.7,286000
+98,4,1983,Linz Zentrum,421,Neuwertig,1,10.9,382000
+30,1,1940,Graz Umland,155,Gut,0,1.2,69000
+59,2,1983,Wien Wieden,301,Gut,1,1.3,346000
+176,7,2023,Salzburg Stadt,253,Neuwertig,1,4.8,909000
+147,6,1987,Graz Zentrum,496,Neuwertig,0,37.3,474000
+169,7,1927,Wien Wieden,219,Neuwertig,1,2.4,622000
+172,5,1993,Salzburg Stadt,940,Neuwertig,1,6.7,890000
+140,6,1923,Wien Wieden,285,Gut,0,0.4,498000
+90,3,1930,Salzburg Stadt,378,Sanierungsfall,0,0.2,276000
+63,2,1949,Wien Wieden,248,Renovierungsbeduerftig,1,17.1,193000
+162,6,1952,Graz Umland,681,Gut,1,0.9,356000
+113,5,1920,Klagenfurt,441,Gut,0,14.2,181000
+222,8,1921,Wien Floridsdorf,1029,Gut,1,8.8,592000
+94,3,2002,Innsbruck,395,Renovierungsbeduerftig,0,3.1,397000
+199,8,1967,Innsbruck,325,Neuwertig,1,15.5,602000
+103,4,1940,Land / Dorf,305,Gut,1,11.1,154000
+170,6,1965,Wien Wieden,650,Gut,1,0.2,768000
+186,6,1992,Innsbruck,514,Neuwertig,1,2.8,976000
+64,3,1997,Land / Dorf,310,Gut,1,2.3,172000
+88,3,1950,Innsbruck,240,Renovierungsbeduerftig,1,1.2,272000
+64,1,1937,Wien Wieden,331,Sanierungsfall,0,0.3,230000
+55,3,2020,Klagenfurt,105,Neuwertig,0,8.5,159000
+140,5,1986,Wien Wieden,685,Gut,1,11.4,600000
+101,5,2023,Linz Zentrum,210,Gut,0,1.2,378000
+112,3,1952,Graz Umland,418,Gut,0,3.1,246000
+135,5,1931,Linz Zentrum,370,Gut,1,16.1,313000
+30,1,1960,Linz Zentrum,128,Neuwertig,1,5.3,118000
+168,5,1954,Wien Innere Stadt,373,Renovierungsbeduerftig,0,1.0,685000
+94,3,1995,Linz Zentrum,472,Sanierungsfall,0,6.5,274000
+134,6,1995,Land / Dorf,530,Gut,0,0.7,316000
+138,5,1927,Graz Umland,800,Gut,0,6.0,296000
+172,6,1981,Wien Floridsdorf,794,Gut,0,1.6,466000
+105,2,1955,Land / Dorf,432,Gut,1,0.6,219000
+30,1,1984,Wien Innere Stadt,155,Neuwertig,1,4.0,239000
+113,4,1961,Graz Umland,255,Gut,0,5.3,251000
+119,4,1976,Linz Zentrum,504,Neuwertig,0,0.6,474000
+63,2,1995,Graz Umland,194,Renovierungsbeduerftig,1,4.0,153000
+117,2,1950,Land / Dorf,558,Gut,0,3.2,233000
+94,3,1940,Graz Umland,124,Gut,0,2.5,174000
+50,3,1994,Land / Dorf,163,Gut,0,9.9,100000
+140,6,2019,Wien Innere Stadt,606,Sanierungsfall,1,3.9,674000
+85,2,1966,Innsbruck,290,Neuwertig,0,2.6,363000
+92,3,2024,Linz Zentrum,215,Neuwertig,0,0.6,378000
+89,2,1939,Wien Floridsdorf,305,Neuwertig,1,0.2,252000
+166,6,2005,Wien Floridsdorf,876,Gut,1,7.9,554000
+108,3,2023,Innsbruck,237,Sanierungsfall,1,2.4,369000
+114,5,1951,Salzburg Stadt,338,Neuwertig,1,10.0,423000
+90,3,1935,Salzburg Stadt,536,Sanierungsfall,1,0.2,318000
+131,5,1989,Wien Innere Stadt,731,Gut,0,16.6,815000
+171,7,2011,Linz Zentrum,233,Gut,0,3.5,538000
+139,5,1928,Land / Dorf,521,Neuwertig,0,2.8,265000
+141,5,1987,Wien Innere Stadt,213,Gut,0,6.2,716000
+137,4,2011,Graz Umland,772,Gut,0,3.6,407000
+48,1,1923,Graz Umland,159,Gut,0,40.0,76000
+71,2,1974,Klagenfurt,228,Neuwertig,1,4.1,183000
+101,5,1928,Wien Floridsdorf,254,Renovierungsbeduerftig,1,8.2,223000
+77,3,1938,Graz Umland,303,Sanierungsfall,0,2.5,136000
+62,2,1971,Innsbruck,118,Gut,1,7.8,197000
+30,1,1954,Wien Innere Stadt,151,Gut,0,7.4,174000
+49,2,1928,Klagenfurt,174,Renovierungsbeduerftig,1,8.6,79000
+98,2,2004,Klagenfurt,384,Neuwertig,1,4.3,306000
+107,3,1941,Innsbruck,560,Renovierungsbeduerftig,0,2.1,360000
+74,2,2011,Salzburg Stadt,155,Gut,0,0.6,302000
+114,6,1938,Innsbruck,233,Renovierungsbeduerftig,1,15.5,249000
+90,5,1974,Innsbruck,290,Neuwertig,1,2.5,484000
+159,5,1996,Land / Dorf,791,Gut,1,1.3,367000
+103,3,1970,Graz Umland,153,Gut,0,0.8,220000
+141,4,1963,Graz Umland,707,Gut,0,2.6,364000
+119,4,1998,Salzburg Stadt,429,Renovierungsbeduerftig,0,0.7,481000
+47,2,1921,Wien Wieden,183,Sanierungsfall,1,1.0,129000
+106,4,2006,Klagenfurt,414,Neuwertig,0,6.0,287000
+54,3,1992,Innsbruck,79,Gut,0,1.7,198000
+105,4,2000,Salzburg Stadt,252,Gut,1,24.8,352000
+76,3,1964,Graz Zentrum,367,Gut,1,5.9,272000
+127,4,1960,Graz Zentrum,404,Gut,0,6.6,370000
+50,2,1980,Graz Umland,195,Renovierungsbeduerftig,1,2.1,114000
+111,4,1987,Salzburg Stadt,637,Renovierungsbeduerftig,1,1.4,476000
